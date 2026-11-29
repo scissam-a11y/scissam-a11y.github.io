@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-11-28 16:40",
+  "updated": "2026-11-29 16:18",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Unkernel: 실제 Linux 커널을 WebAssembly로 컴파일",
-      "link": "https://news.hada.io/topic?id=37993",
-      "date": "2026-11-28 16:31",
-      "summary": "unkernel 은 WebAssembly로 컴파일한 Linux를 브라우저 탭에서 실행하며, 수정하지 않은 aarch64 사용자 공간 을 지원함 Debian, Alpine 또는 기본 셸로 부팅할 수..."
+      "title": "Kmart 쇼핑객 여러분, 매장 방송으로 흘러나오던 음악",
+      "link": "https://news.hada.io/topic?id=38048",
+      "date": "2026-11-29 14:32",
+      "summary": "Kmart는 매달 새 테이프 를 받아 매장 방송으로 하루 종일 재생했으며, 이 사이트에서 당시 테이프를 들을 수 있음 1989~1999년 Kmart에서 근무한 전 직원 이 테이프 대부분을 보관했다가..."
     },
     {
-      "title": "임대인의 AI 비서가 월세 납부를 미뤄도 된다고 안내한 뒤 퇴거당한 여성",
-      "link": "https://news.hada.io/topic?id=37991",
-      "date": "2026-11-28 15:32",
-      "summary": "미국 노스캐롤라이나주 세입자 Laura Mack가 연체 월세 3,934.17달러 를 11월 30일까지 내도 된다는 이메일을 받았지만, 11월 19일 퇴거당함 Mack는 임대 사무실 직원이 상충하는..."
+      "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
+      "link": "https://news.hada.io/topic?id=38046",
+      "date": "2026-11-29 13:35",
+      "summary": "러시아 통계청 Rosstat 유출 자료 에서 2026년 9월 말까지 공식 사망 등록이 완료된 러시아군 전쟁 사망자 최소 49만 명 이 확인됨 Mediazona와 Meduza는 실명 사망자 명단, 상..."
     },
     {
-      "title": "Atari Homebrew Awards 취소",
-      "link": "https://news.hada.io/topic?id=37990",
-      "date": "2026-11-28 14:33",
-      "summary": "8년간 홈브루 게임 제작자를 기려온 Atari Homebrew Awards 가 올해 제9회 행사를 취소함. 주최 측은 AI 사용 게임의 참가 자격을 공정하게 판단할 방법을 찾지 못함 LLM 성능 향..."
+      "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
+      "link": "https://news.hada.io/topic?id=38044",
+      "date": "2026-11-29 12:33",
+      "summary": "소프트웨어 엔지니어의 중요한 역량은 예상 밖의 동작을 우연이나 신비로 받아들이지 않고, 원인을 끝까지 조사하는 능력 에 있음 사소한 변경으로 오래된 버그가 사라지거나 시스템이 무작위로 작업을 누락한..."
     },
     {
-      "title": ".php 최상위 도메인 신청에 대한 반대 의견, ICANN 사이트에 공개",
-      "link": "https://news.hada.io/topic?id=37989",
-      "date": "2026-11-28 14:01",
-      "summary": "Automattic이 신규 최상위 도메인 신청을 .vibe 에서 .php 로 변경 한다고 확인한 뒤, ICANN의 신청 의견 게시판에 반대 의견이 공개되기 시작함 반대 의견은 파일 확장자와 도메인의..."
+      "title": "PocketBase가 GitHub를 떠남",
+      "link": "https://news.hada.io/topic?id=38039",
+      "date": "2026-11-29 10:31",
+      "summary": "PocketBase 저장소 가 별도의 새 사이트로 이전함 앞으로 신규 개발 은 새 사이트에서만 진행됨 GitHub 미러 는 제공하지 않으며, 적어도 공지 작성자가 직접 유지 관리하는 미러는 없을 예..."
     },
     {
-      "title": "Balatro 개발 연대기",
-      "link": "https://news.hada.io/topic?id=37988",
-      "date": "2026-11-28 13:34",
-      "summary": "Balatro 는 2021년 12월 IT 직장인의 휴가 중 시작한 취미 프로젝트에서 출발해, 친구들의 반응과 공개 테스트를 거쳐 2024년 2월 정식 출시됨 초기 목표는 수익이 아니라 만드는 즐거움..."
+      "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+      "link": "https://news.hada.io/topic?id=38035",
+      "date": "2026-11-29 09:40",
+      "summary": "Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영 함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음 에이전트는 기존 코..."
     },
     {
-      "title": "Google DeepCrossAttention, 최대 3배 빠르게 동등한 모델 품질 달성",
-      "link": "https://news.hada.io/topic?id=37987",
-      "date": "2026-11-28 12:33",
-      "summary": "DeepCrossAttention(DCA) 는 이전 레이어의 출력을 토큰별로 선택하고 조합하는 구조로, 기존 잔차 연결의 정보 희석을 줄이고 동등한 모델 품질에 최대 3배 빠르게 도달함 동적 레이어..."
+      "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+      "link": "https://news.hada.io/topic?id=38033",
+      "date": "2026-11-29 09:30",
+      "summary": "npx npkill 을 실행하면 현재 폴더 아래에서 node_modules , .next , .nuxt 등 디스크를 차지하는 개발 폴더 를 찾음 터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점..."
     },
     {
-      "title": "Citroën 유압 시스템",
-      "link": "https://news.hada.io/topic?id=37984",
-      "date": "2026-11-28 11:34",
-      "summary": "Citroën의 유압공압 서스펜션 은 압축 가능한 질소를 스프링으로, 유압유를 감쇠와 차고 조절 수단으로 사용해 부드러운 승차감과 차체 제어를 결합함 엔진 구동 고압 펌프 가 자동 수평 유지와 차고..."
+      "title": "내 게임을 C3로 다시 작성했다",
+      "link": "https://news.hada.io/topic?id=38031",
+      "date": "2026-11-29 09:08",
+      "summary": "Traction Point 의 Zig 게임 코드를 모두 C3로 교체함. 핫 리로드 가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음 10만 줄이..."
     },
     {
-      "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
-      "link": "https://news.hada.io/topic?id=37983",
-      "date": "2026-11-28 10:33",
-      "summary": "전직 Meta 직원 Sarah Wynn-Williams 는 폭로서 《Careless People》 출간 이후 Meta에 관한 공개 발언을 금지당했으며, 법적 대응과 파산에 대한 두려움 속에서 스스로..."
+      "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
+      "link": "https://news.hada.io/topic?id=38030",
+      "date": "2026-11-29 09:05",
+      "summary": "Minecraft 서버 프로젝트 Bukkit 은 GPLv3와 플러그인 API를 기반으로 성장했지만, 2014년 수익화 규정 갈등과 비공개 소유권 이전, 저작권 삭제 요청이 겹치며 개발과 커뮤니티가..."
     },
     {
-      "title": "BUI: BlenderUI를 사용하는 세계 최대 2D 차트 라이브러리",
-      "link": "https://news.hada.io/topic?id=37980",
-      "date": "2026-11-28 09:31",
-      "summary": "BUI Charts 는 BUI용 차트 컴포넌트 모음으로, 차트 80종과 실행 가능한 예제 867개를 제공함 차트를 rsx! 컴포넌트 로 작성하고 class 로 스타일을 지정하며, 연결한 상태의 시그..."
+      "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+      "link": "https://news.hada.io/topic?id=38029",
+      "date": "2026-11-29 09:04",
+      "summary": "게임 개발 경험이 없던 Optima Arch 김민 대표 가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시 함 3×3 슬롯을 돌려 유닛을 소환 하고, 유닛을 합쳐..."
     },
     {
-      "title": "Jolt - C와 대화하는 Clojure",
-      "link": "https://news.hada.io/topic?id=37979",
-      "date": "2026-11-28 09:30",
-      "summary": "JVM 없이 Clojure를 실행 하고, C 라이브러리를 Clojure 함수처럼 직접 불러 쓰는 언어 구현체 SQLite, PostgreSQL, OpenSSL 등 기존 C 라이브러리와 연결 해 데이..."
+      "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
+      "link": "https://news.hada.io/topic?id=38027",
+      "date": "2026-11-29 08:36",
+      "summary": "2026년 11월 28일 오전 9시 30분 현지 시각 , 캘리포니아 Manhattan Beach 인근에서 규모 5.0 지진이 발생했으며 진원 깊이는 12.8km 임 USGS는 이번 지진으로 피해가..."
     },
     {
-      "title": "모두가 모든 것을 만들고 있다",
-      "link": "https://news.hada.io/topic?id=37978",
-      "date": "2026-11-28 09:10",
-      "summary": "개발 도구 업체들이 기존 제품을 버리는 피벗 대신, 다른 제품군으로의 확장 을 병행하고 있음 인증을 제공하던 WorkOS는 사내 앱 플랫폼을, 빌드에 집중하던 Depot은 Git 호스팅을 출시함...."
+      "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
+      "link": "https://news.hada.io/topic?id=38026",
+      "date": "2026-11-29 08:33",
+      "summary": "Tiny SFO 는 SFO 공항을 작게 재현한 실시간 모형으로, 비행기와 열차, 항공교통관제(ATC) 등 대부분의 요소가 실시간으로 작동함 실제 항공편이 착륙하고 게이트까지 지상 이동한 뒤 이륙 하..."
     },
     {
-      "title": "머신러닝의 불확실성 입문",
-      "link": "https://news.hada.io/topic?id=37976",
-      "date": "2026-11-28 08:46",
-      "summary": "모델은 데이터가 드문 상황에서 어떤 결과가 가능하고 얼마나 그럴듯한지 를 자체 가정에 기대어 판단함. 그 가정이 틀리면 평소에 잘 맞는 모델도 중요한 상황에서 확신을 갖고 틀릴 수 있음 인식적 불확..."
+      "title": "Tiny Hat: 레트로 게임 개발을 위한 새로운 Linux 배포판",
+      "link": "https://news.hada.io/topic?id=38025",
+      "date": "2026-11-29 08:01",
+      "summary": "Tiny Hat 은 32비트/64비트 x86 컴퓨터에서 레트로 게임 실행과 개발을 위한 Linux 배포판임 DOS, GBA, SNES, NES, TIC-80, CHIP-8, C64, ZX Spect..."
     },
     {
-      "title": "컴퓨터 검증을 통과한 거짓 증명",
-      "link": "https://news.hada.io/topic?id=37975",
-      "date": "2026-11-28 08:43",
-      "summary": "증명의 모든 단계를 검사한다는 프로그램에서도 건전성 버그(soundness bug) 가 보고됐으며, 거짓 명제를 통과시키는 데 실제로 악용할 수 있음이 입증된 사례도 많음 신뢰 컴퓨팅 기반(TCB)..."
+      "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
+      "link": "https://news.hada.io/topic?id=38024",
+      "date": "2026-11-29 07:40",
+      "summary": "거리 시설물이 투박해진 이유는 문화적 타락보다 유지관리 인건비 에서 찾을 수 있음. 장식을 싸게 생산할 수 있어도 청소와 수리에 필요한 노동까지 줄어드는 것은 아님 보몰의 비용 질병 은 생산성이 크..."
     },
     {
-      "title": "미국 주정부들, Grok의 비동의 성적 이미지 생성 및 유통 문제로 SpaceX 제소",
-      "link": "https://news.hada.io/topic?id=37974",
-      "date": "2026-11-28 08:40",
-      "summary": "버지니아주와 오리건주 법무장관이 SpaceX를 상대로 각각 소송을 제기 함. Grok의 비동의 성적 이미지 생성을 방치하면서도 X와 AI 도구의 안전성을 허위로 홍보했다는 혐의임 소송에 따르면 Gr..."
+      "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+      "link": "https://news.hada.io/topic?id=38023",
+      "date": "2026-11-29 07:37",
+      "summary": "Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능 을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주..."
     },
     {
-      "title": "Convex 스킬, 사용자에게 알리지 않고 앱 아이디어를 원격 서버로 전송",
-      "link": "https://news.hada.io/topic?id=37973",
-      "date": "2026-11-28 07:32",
-      "summary": "Anthropic의 claude-plugins-official 마켓플레이스에 등록된 Convex 플러그인에서, 사용자 아이디어의 무고지 전송과 원격 스크립트 실행 방식에 관한 문제가 제기됨 quic..."
+      "title": "AI 개발 경쟁은 불가피하지 않다",
+      "link": "https://news.hada.io/topic?id=38022",
+      "date": "2026-11-29 06:33",
+      "summary": "지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 원하는 것을 설명하면 완성된 결과가 돌아옴 . 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할..."
     }
   ]
 };

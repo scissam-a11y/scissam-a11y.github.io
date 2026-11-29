@@ -1,7 +1,13 @@
 window.NEWS_DATA = {
-  "updated": "2026-11-28 16:40",
+  "updated": "2026-11-29 16:18",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[플러스] 11/28(토) 미중회담 결국 미국이 졌다고? - 박정호 명지대 교수",
+      "date": "2026-11-28 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261128.mp3",
+      "description": "1,2부\n[역시나 박정호]\n미중회담 결국 미국이 졌다고? \n- 박정호 명지대 교수"
+    },
     {
       "title": "[플러스] 11/27(금) 고금리는 계속된다 - 김명실 연구위원 (iM증권)",
       "date": "2026-11-27 22:00",
@@ -55,12 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-11-24 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261124.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 젠슨 황 엔비디아 복귀…주가 30% 폭등\n2) 카카오 1.5조 국제중재…중복상장 갈등 확산?\n3) 삼성전자·SK하이닉스 급락…반도체 고점론?\n4) AI 부정행위 막는 데 48억…검증 비용 누가 내나?\n-김치형 경제뉴스 큐레이터\n-정지서 연합인포맥스 기자\n-이혜인 한국경제신문 기자"
-    },
-    {
-      "title": "[플러스] 11/23(월) AI 시대 시험의 변화 (김덕진 소장) | 中 황당한 방생 | 캐나다 주택 공동구매 | 美 사형 집행 실패 논란 (이혜인 기자)",
-      "date": "2026-11-23 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261123.mp3",
-      "description": "1부\n[텍코노미]\nAI 시대 시험\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌 리포트]\n죽지 않은 사형수\n- 이혜인 기자 (한국경제신문)"
     }
   ]
 };
