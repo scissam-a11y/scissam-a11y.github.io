@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-11-29 16:18",
+  "updated": "2026-11-30 17:08",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 11/30(월) 162조 미래대응기금｜야간근로 권고안",
+      "date": "2026-11-30 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261130.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 162조 미래대응기금 놓고 정부·학계 충돌.. 쟁점은?\n2) 정부, 연속 야간근무 '3일 이하' 권고.. 영향은?\n-조미현 한국경제신문 기자\n-김근희 머니투데이신문 기자\n\n[친절한 경제]\n기업의 자산가치보다 시가총액이 낮은 이유는?\n-청취자 이재호 씨"
+    },
+    {
+      "title": "[플러스] 11/29(일) 폭락장에서  진짜 고수들은 이렇게 움직인다 - 오동석 경제평론가 (알상무)",
+      "date": "2026-11-29 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261129.mp3",
+      "description": "1,2부\n폭락장에서 \n진짜 고수들은\n이렇게 움직인다\n-오동석 경제 평론가 (알상무)"
+    },
     {
       "title": "[플러스] 11/28(토) 미중회담 결국 미국이 졌다고? - 박정호 명지대 교수",
       "date": "2026-11-28 22:00",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-11-25 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261125.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 국내 코인 발행 허용 추진.. 가상자산 시장 변화는?\n2) 오르나 내리나 강달러.. ‘달러 스마일’이란?\n3) 일본서 쓸어가는 한국 굴.. 소매가는 오히려 하락\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n증시안정펀드, 누구 돈으로 만드나요?\n-청취자 이성옥 씨"
-    },
-    {
-      "title": "[플러스] 11/24(화) 호떡의 시작 한국 화교 140년 - 김재원 역사 커뮤니케이터",
-      "date": "2026-11-24 22:05",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261124.mp3",
-      "description": " 1,2부\n[쩐설의 김선생]\n호떡의 시작\n한국 화교 140년\n- 김재원 역사 커뮤니케이터"
-    },
-    {
-      "title": "[손경제] 11/24(화) 젠슨 황 복귀｜카카오 1.5조 국제중재｜반도체 고점론｜AI 부정행위 비용",
-      "date": "2026-11-24 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261124.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 젠슨 황 엔비디아 복귀…주가 30% 폭등\n2) 카카오 1.5조 국제중재…중복상장 갈등 확산?\n3) 삼성전자·SK하이닉스 급락…반도체 고점론?\n4) AI 부정행위 막는 데 48억…검증 비용 누가 내나?\n-김치형 경제뉴스 큐레이터\n-정지서 연합인포맥스 기자\n-이혜인 한국경제신문 기자"
     }
   ]
 };

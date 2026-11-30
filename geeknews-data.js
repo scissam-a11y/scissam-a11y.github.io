@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-11-29 16:18",
+  "updated": "2026-11-30 17:08",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Kmart 쇼핑객 여러분, 매장 방송으로 흘러나오던 음악",
-      "link": "https://news.hada.io/topic?id=38048",
-      "date": "2026-11-29 14:32",
-      "summary": "Kmart는 매달 새 테이프 를 받아 매장 방송으로 하루 종일 재생했으며, 이 사이트에서 당시 테이프를 들을 수 있음 1989~1999년 Kmart에서 근무한 전 직원 이 테이프 대부분을 보관했다가..."
+      "title": "Ozempic, 간접적으로 가임력을 높여 예상치 못한 임신으로 이어져",
+      "link": "https://news.hada.io/topic?id=38113",
+      "date": "2026-11-30 16:32",
+      "summary": "Ozempic과 GLP-1 작용제 를 본인이나 파트너가 사용한 뒤 임신하는 사례가 늘고 있음. 다만 가임력에 미치는 정확한 영향과 일정 기간 내 임신 확률은 아직 정량화되지 않음 체중 감소와 당뇨병..."
     },
     {
-      "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
-      "link": "https://news.hada.io/topic?id=38046",
-      "date": "2026-11-29 13:35",
-      "summary": "러시아 통계청 Rosstat 유출 자료 에서 2026년 9월 말까지 공식 사망 등록이 완료된 러시아군 전쟁 사망자 최소 49만 명 이 확인됨 Mediazona와 Meduza는 실명 사망자 명단, 상..."
+      "title": "NVIDIA, 4분기 게이밍 GPU 공급 20~30% 추가 감축설",
+      "link": "https://news.hada.io/topic?id=38111",
+      "date": "2026-11-30 15:32",
+      "summary": "중국 유통 포럼 Board Channels 에 따르면 NVIDIA가 그래픽카드 협력사에 4분기 게이밍 GPU 할당량을 20~30% 추가 축소 한다고 통보한 것으로 전해짐 해당 분기는 2026년 11..."
     },
     {
-      "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
-      "link": "https://news.hada.io/topic?id=38044",
-      "date": "2026-11-29 12:33",
-      "summary": "소프트웨어 엔지니어의 중요한 역량은 예상 밖의 동작을 우연이나 신비로 받아들이지 않고, 원인을 끝까지 조사하는 능력 에 있음 사소한 변경으로 오래된 버그가 사라지거나 시스템이 무작위로 작업을 누락한..."
+      "title": "Show GN: cq - 연구실 GPU 여러 대를 Claude 대화 하나로 돌리는 실험 도구",
+      "link": "https://news.hada.io/topic?id=38110",
+      "date": "2026-11-30 15:19",
+      "summary": "대학원 연구실에는 연산 서버가 여러 대 있었습니다. 컴퓨터마다 아이디와 비밀번호를 포스트잇으로 붙여 두고 원격으로 하나씩 접속해 실험을 돌렸었습니다. 지금도 3080, 4090, 5080 여러 대로..."
     },
     {
-      "title": "PocketBase가 GitHub를 떠남",
-      "link": "https://news.hada.io/topic?id=38039",
-      "date": "2026-11-29 10:31",
-      "summary": "PocketBase 저장소 가 별도의 새 사이트로 이전함 앞으로 신규 개발 은 새 사이트에서만 진행됨 GitHub 미러 는 제공하지 않으며, 적어도 공지 작성자가 직접 유지 관리하는 미러는 없을 예..."
+      "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
+      "link": "https://news.hada.io/topic?id=38109",
+      "date": "2026-11-30 14:31",
+      "summary": "개요 우리는 수년 동안 AI 에이전트가 작성한 모든 라인을 검토하는 방식을 고수해왔다. 다만 에이전트가 사람이 읽는 속도보다 훨씬 빠르게 많은 양을 생성하는 현재에 와서는 다른 접근 방식이 필요하다..."
     },
     {
-      "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
-      "link": "https://news.hada.io/topic?id=38035",
-      "date": "2026-11-29 09:40",
-      "summary": "Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영 함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음 에이전트는 기존 코..."
+      "title": "Show GN: Torsher - Docker 컨테이너 하나로 운영하는 TV 중심 셀프호스팅 미디어 센터",
+      "link": "https://news.hada.io/topic?id=38108",
+      "date": "2026-11-30 14:01",
+      "summary": "안녕하세요. 1인 개발로 만들고 있는 오픈소스(AGPL-3.0) 셀프호스팅 미디어 센터 Torsher를 소개합니다. Intel N150 미니 PC에 홈 서버를 꾸려 Jellyfin, Sonarr,..."
     },
     {
-      "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
-      "link": "https://news.hada.io/topic?id=38033",
-      "date": "2026-11-29 09:30",
-      "summary": "npx npkill 을 실행하면 현재 폴더 아래에서 node_modules , .next , .nuxt 등 디스크를 차지하는 개발 폴더 를 찾음 터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점..."
+      "title": "Show GN: Meshive - 에이전트로 GPU를 통한 ComfyUI, Task를 돌리는 GPU 클라우드",
+      "link": "https://news.hada.io/topic?id=38107",
+      "date": "2026-11-30 13:46",
+      "summary": "안녕하세요. GPU 클라우드 Meshive 를 만들고 있습니다. 요즘은 다들 개인 에이전트를 쓰고 있어서, GPU 도 바로 편하게 쓸 수 있도록 만들었습니다. ChatGPT 나 Codex, Clau..."
     },
     {
-      "title": "내 게임을 C3로 다시 작성했다",
-      "link": "https://news.hada.io/topic?id=38031",
-      "date": "2026-11-29 09:08",
-      "summary": "Traction Point 의 Zig 게임 코드를 모두 C3로 교체함. 핫 리로드 가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음 10만 줄이..."
+      "title": "ICE, 이민자 체포 위한 Flock 카메라 사용 급증",
+      "link": "https://news.hada.io/topic?id=38106",
+      "date": "2026-11-30 13:31",
+      "summary": "미국 이민세관단속국 ICE 가 이민자를 추적하기 위해 Flock Safety의 AI 통합 감시 카메라 활용을 늘리고 있음 ACLU의 Chad Marlow에 따르면, ICE는 주정부와 지방 경찰을 통..."
     },
     {
-      "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
-      "link": "https://news.hada.io/topic?id=38030",
-      "date": "2026-11-29 09:05",
-      "summary": "Minecraft 서버 프로젝트 Bukkit 은 GPLv3와 플러그인 API를 기반으로 성장했지만, 2014년 수익화 규정 갈등과 비공개 소유권 이전, 저작권 삭제 요청이 겹치며 개발과 커뮤니티가..."
+      "title": "양자내성 암호화 도입 현황",
+      "link": "https://news.hada.io/topic?id=38104",
+      "date": "2026-11-30 12:31",
+      "summary": "Cloudflare Radar 가 전 세계 양자내성 암호화 도입 현황을 HTTPS 요청 트래픽과 고객 원본 서버 지원 비율로 보여줌 트래픽 지표는 HTTPS 요청 중 양자내성 암호화가 적용된 비율..."
     },
     {
-      "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
-      "link": "https://news.hada.io/topic?id=38029",
-      "date": "2026-11-29 09:04",
-      "summary": "게임 개발 경험이 없던 Optima Arch 김민 대표 가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시 함 3×3 슬롯을 돌려 유닛을 소환 하고, 유닛을 합쳐..."
+      "title": "Show GN: AI 구독료 계산기 – 겹치는 AI 구독과 한 달에 줄일 수 있는 돈 (가입·저장 없음)",
+      "link": "https://news.hada.io/topic?id=38103",
+      "date": "2026-11-30 12:15",
+      "summary": "AI 코딩 에이전트(Claude Code)에게 '겹치는 AI 구독을 찾아 주는 계산기'를 맡겨 10월 25일에 올렸습니다. 9일 뒤 GA를 열어 보니 계산 이벤트가 40번 찍혀 있었는데, 실제로 계..."
     },
     {
-      "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
-      "link": "https://news.hada.io/topic?id=38027",
-      "date": "2026-11-29 08:36",
-      "summary": "2026년 11월 28일 오전 9시 30분 현지 시각 , 캘리포니아 Manhattan Beach 인근에서 규모 5.0 지진이 발생했으며 진원 깊이는 12.8km 임 USGS는 이번 지진으로 피해가..."
+      "title": "Claude와 내가 왜소행성 후보를 발견했다",
+      "link": "https://news.hada.io/topic?id=38101",
+      "date": "2026-11-30 11:31",
+      "summary": "Claude와 함께 발견한 왜소행성 후보 는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼 칠레 Rubin Observato..."
     },
     {
-      "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
-      "link": "https://news.hada.io/topic?id=38026",
-      "date": "2026-11-29 08:33",
-      "summary": "Tiny SFO 는 SFO 공항을 작게 재현한 실시간 모형으로, 비행기와 열차, 항공교통관제(ATC) 등 대부분의 요소가 실시간으로 작동함 실제 항공편이 착륙하고 게이트까지 지상 이동한 뒤 이륙 하..."
+      "title": "과소평가된 감사할 이유들 VI",
+      "link": "https://news.hada.io/topic?id=38099",
+      "date": "2026-11-30 10:33",
+      "summary": "일상의 안전, 몸의 조절 기능, 의료와 기반 시설처럼 당연하게 여기기 쉬운 조건들 이 감사할 이유가 됨 지루한 표준 모범 사례 를 찾아 합리적인 노력을 들여 따르는 것만으로도 많은 문제에서 좋은 결..."
     },
     {
-      "title": "Tiny Hat: 레트로 게임 개발을 위한 새로운 Linux 배포판",
-      "link": "https://news.hada.io/topic?id=38025",
-      "date": "2026-11-29 08:01",
-      "summary": "Tiny Hat 은 32비트/64비트 x86 컴퓨터에서 레트로 게임 실행과 개발을 위한 Linux 배포판임 DOS, GBA, SNES, NES, TIC-80, CHIP-8, C64, ZX Spect..."
+      "title": "집 안 먼지 속 미세플라스틱",
+      "link": "https://news.hada.io/topic?id=38094",
+      "date": "2026-11-30 09:37",
+      "summary": "네덜란드 위트레흐트와 인근 105가구의 먼지 시료 208개 를 분석한 결과, 도시화 정도와 관계없이 미세플라스틱과 나노플라스틱이 일관되게 높은 수준으로 검출됨 PET 는 시료의 99.5%에서 발견됐..."
     },
     {
-      "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
-      "link": "https://news.hada.io/topic?id=38024",
-      "date": "2026-11-29 07:40",
-      "summary": "거리 시설물이 투박해진 이유는 문화적 타락보다 유지관리 인건비 에서 찾을 수 있음. 장식을 싸게 생산할 수 있어도 청소와 수리에 필요한 노동까지 줄어드는 것은 아님 보몰의 비용 질병 은 생산성이 크..."
+      "title": "Google 계정이 차단됐나요?",
+      "link": "https://news.hada.io/topic?id=38093",
+      "date": "2026-11-30 09:34",
+      "summary": "bannedfromgoogle 은 Google 계정이 이미 차단됐거나 미리 대비하려는 사용자를 위해 Gmail, 로그인, 비밀번호, 사진 등 Google 서비스 의존성을 옮기는 단계별 가이드를 제공..."
     },
     {
-      "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
-      "link": "https://news.hada.io/topic?id=38023",
-      "date": "2026-11-29 07:37",
-      "summary": "Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능 을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주..."
+      "title": "AI가 바꾸는 일터에서 살아남기",
+      "link": "https://news.hada.io/topic?id=38092",
+      "date": "2026-11-30 09:31",
+      "summary": "AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음. 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함 AI 도입에 따른..."
     },
     {
-      "title": "AI 개발 경쟁은 불가피하지 않다",
-      "link": "https://news.hada.io/topic?id=38022",
-      "date": "2026-11-29 06:33",
-      "summary": "지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 원하는 것을 설명하면 완성된 결과가 돌아옴 . 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할..."
+      "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
+      "link": "https://news.hada.io/topic?id=38091",
+      "date": "2026-11-30 09:30",
+      "summary": "\" 에이전트를 위한 콘텐츠 엔진 \" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능 영수증/인보이스/랜딩페이지/소셜 카드를 React 컴포넌트로 한 번..."
     }
   ]
 };
