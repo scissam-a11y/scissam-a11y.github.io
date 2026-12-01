@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-11-30 17:08",
+  "updated": "2026-12-02 00:58",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/1(화) 원유 합의 실패｜서울 재건축 속도 조절｜日 미용병원 부담금",
+      "date": "2026-12-01 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261201.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) OPEC+ 원유 생산 합의 실패.. 국제유가 전망은?\n2) 서울시, 전세난 우려에 재건축·재개발 속도 조절\n3) 日, 미용병원에 부담금 검토.. 필수의료 해법 될까?\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-오찬종 매일경제신문 기자\n"
+    },
+    {
+      "title": "[플러스] 11/30(월) 앤트로픽의 진짜 가치 (김덕진 소장) | 스위스 중립국의 역설 | 두바이의 반전 | 日 갑질 승객 강제 하차 (이혜인 기자)",
+      "date": "2026-11-30 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261130.mp3",
+      "description": "1부\n[텍코노미]\n앤트로픽 투자설명서 읽어보기\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n중립지키려다 안보 흔들리는 스위스\n- 이혜인 기자 (한국경제신문)"
+    },
     {
       "title": "[손경제] 11/30(월) 162조 미래대응기금｜야간근로 권고안",
       "date": "2026-11-30 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-11-26 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261126.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 美, 과잉생산에 추가 관세.. 최대 25%↑ 경고\n2) 젠슨 황 사태 불똥 튄 ASML.. 韓 반도체 영향은?\n3) 한강뷰에 밀린 일조권.. 압구정 재건축의 딜레마\n-정지서 연합인포맥스 기자\n-하수정 경제 전문 기자\n-명지예 매일경제신문 기자\n"
-    },
-    {
-      "title": "[플러스] 11/25(수) 미국 인프라 마비 (하수정 경제전문기자) | 해킹 쓰나미 (노말틱)",
-      "date": "2026-11-25 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261125.mp3",
-      "description": "1부\n[업되는기업]\n미국 인프라 마비 공포\n-하수정 경제전문기자\n\n2부\n해킹 쓰나미가 온다\n- 노말틱 (해킹·보안 전문 유튜버)"
-    },
-    {
-      "title": "[손경제] 11/25(수) 국내 코인 발행 허용 추진｜달러 스마일｜굴 가격",
-      "date": "2026-11-25 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261125.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 국내 코인 발행 허용 추진.. 가상자산 시장 변화는?\n2) 오르나 내리나 강달러.. ‘달러 스마일’이란?\n3) 일본서 쓸어가는 한국 굴.. 소매가는 오히려 하락\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n증시안정펀드, 누구 돈으로 만드나요?\n-청취자 이성옥 씨"
     }
   ]
 };
