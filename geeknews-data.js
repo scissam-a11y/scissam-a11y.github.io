@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-02 00:58",
+  "updated": "2026-12-03 06:36",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: 순수 Swift HTML5·Readability 패키지 OozooHTML과 웹 리더에서 분리한 Swift 패키지 3종",
-      "link": "https://news.hada.io/topic?id=38195",
-      "date": "2026-12-01 23:29",
-      "summary": "웹에서 본 글을 아이폰에서 오프라인 Markdown으로 읽고 싶어 12일간 iOS·macOS 앱 Ribbonpage(https://oozoofrog.dev/ribbonpage/support/ko/)..."
+      "title": "경쟁 우위의 해자가 가라앉고 있다",
+      "link": "https://news.hada.io/topic?id=38261",
+      "date": "2026-12-03 02:37",
+      "summary": "개발자가 찾아내는 에이전트 조율 기법과 작업 흐름 은 자신의 장기적 경쟁력보다 Anthropic이 모델에 흡수할 아이디어를 제공하는 무급 실험이 될 수 있음 모델이 래퍼 제품의 경쟁 우위를 잠식한..."
     },
     {
-      "title": "Bob의 회사",
-      "link": "https://news.hada.io/topic?id=38194",
-      "date": "2026-12-01 22:32",
-      "summary": "자동차 분야 틈새 소프트웨어 회사를 운영하는 Bob이라는 가상의 사례 에서, 경영자는 Claude와 Codex에 몰입한 뒤 엔지니어 16명 중 3명만 남기고 해고함 Bob은 주말에 에이전트에 요구사..."
+      "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
+      "link": "https://news.hada.io/topic?id=38260",
+      "date": "2026-12-03 02:37",
+      "summary": "Folkbench 팀에서 썼습니다. 2026년 12월 1일까지의 공개 평가 방법 변경 기록과 강화학습 논문을 정리한 글입니다. 핵심은 이겁니다. 모델이 일곱 주 만에 추론 능력을 잃은 게 아니라,..."
     },
     {
-      "title": "Cloudflare, System One 추출 모델 Clairic의 가중치 공개",
-      "link": "https://news.hada.io/topic?id=38191",
-      "date": "2026-12-01 21:39",
-      "summary": "Cloudflare가 비정형 데이터 추출 모델 Clairic의 개선 버전 과 90억 매개변수 경량 모델 Clairic-flash 를 공개함. 두 모델 모두 Workers AI에서 사용할 수 있으며..."
+      "title": "NSA, 포스트 양자 암호로 즉각 전환 권고",
+      "link": "https://news.hada.io/topic?id=38259",
+      "date": "2026-12-03 02:34",
+      "summary": "NSA 가 국가안보시스템(NSS) 소유자, 운영자, 공급업체에 포스트 양자 암호(PQC) 전환을 즉시 가속하라고 권고함 Frontier SI 기업들의 최근 발견 은 기존 양자컴퓨팅 우려와 함께 민감..."
     },
     {
-      "title": "붉은 머리카락, 마취 저항성을 높이는 유전자 변이와 연관됨(2024)",
-      "link": "https://news.hada.io/topic?id=38190",
-      "date": "2026-12-01 21:36",
-      "summary": "자연적인 붉은 머리카락과 관련된 MC1R 유전자 변이 가 마취제 반응과 통증 민감도에도 영향을 줄 수 있으나, 연구 결과는 아직 일치하지 않음 2004년 소규모 연구에서는 붉은 머리카락과 해당 변이..."
+      "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+      "link": "https://news.hada.io/topic?id=38258",
+      "date": "2026-12-03 01:40",
+      "summary": "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스 가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함 복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전..."
     },
     {
-      "title": "Hetzner Inference API - EU에서 호스팅하는 OpenAI 호환 AI 추론 API",
-      "link": "https://news.hada.io/topic?id=38189",
-      "date": "2026-12-01 20:33",
-      "summary": "Hetzner Inference API 는 자체 EU 데이터센터에서 오픈 웨이트 모델을 실행하며, 구독료 없이 실제 사용량에 따라 과금함 데이터 무보관 정책으로 프롬프트와 응답을 저장하거나 모델 학..."
+      "title": "&quot;AI&quot;에 반대하는 이유",
+      "link": "https://news.hada.io/topic?id=38257",
+      "date": "2026-12-03 01:37",
+      "summary": "대규모 언어 모델(LLM) 의 사용과 생성물 소비에 대한 개인적 반대 이유를 윤리, 개인, 사회의 세 범주로 나눔 윤리적 반대의 핵심은 창작물의 무단 이용과 에너지 낭비 , 그리고 경제적 권력과 정..."
     },
     {
-      "title": "동형 암호화된 Llama 3.1 8B, 초당 1.7토큰으로 실행",
-      "link": "https://news.hada.io/topic?id=38188",
-      "date": "2026-12-01 19:49",
-      "summary": "Bel 은 질문을 암호화한 상태로 처리하고 답변을 생성하는 채팅 도우미임 입력한 메시지를 토큰으로 분할 한 뒤 각 토큰을 기기에서 암호화하고, Bel이 암호화된 토큰을 처리함 답변은 브라우저에서 복..."
+      "title": "ISP 공유기의 인증 정보 찾기",
+      "link": "https://news.hada.io/topic?id=38256",
+      "date": "2026-12-03 00:40",
+      "summary": "ISP 공유기를 직접 제어하는 PPPoE 서버 에 연결하고 PAP 인증을 요청하면, 공유기가 보내는 사용자 이름과 비밀번호를 캡처해 개인 공유기로 교체하는 데 사용할 수 있음 단순히 패킷을 수집하는..."
     },
     {
-      "title": "Netflix, GlowNet으로 저품질 미디어를 제작용 HDR로 변환",
-      "link": "https://news.hada.io/topic?id=38187",
-      "date": "2026-12-01 19:46",
-      "summary": "GlowNet 은 압축된 저품질 SDR 이미지와 영상을 비압축 고품질 장면 참조 데이터로 재구성하며, 압축 흔적 제거부터 16비트 변환, 다이내믹 레인지와 색역 확장, 4K 업스케일링까지 하나의 워..."
+      "title": "이런 식으로 말하는 사람들을 믿지 말라",
+      "link": "https://news.hada.io/topic?id=38255",
+      "date": "2026-12-03 00:37",
+      "summary": "예술을 ‘ 콘텐츠 엔진 ’과 ‘ 가치사슬 ’로만 다루는 경영 언어는 창작자와 창작 과정에 대한 존중을 밀어내고 있음 Warner Bros를 인수한 David Ellison 의 CNBC 발언은 좋은..."
     },
     {
-      "title": "보안은 늘 다음 차례였다 – AI 업무 환경 보안 점검표를 만들고 건네기까지",
-      "link": "https://news.hada.io/topic?id=38186",
-      "date": "2026-12-01 19:32",
-      "summary": "AI로 일하는 속도를 높이는 데 집중하는 동안 보안은 늘 새 기능 다음 순서로 밀림 Johann Rehberger가 말한 \"일탈의 정상화\"처럼, 임시 지름길이 기준이 되고 공격당한 적 없다는 사실을..."
+      "title": "Show GN: quiry - 바이브코딩으로 만든 서비스를 위한 고객 문의 채팅",
+      "link": "https://news.hada.io/topic?id=38254",
+      "date": "2026-12-03 00:00",
+      "summary": "채널톡에서 실제로 쓰는 기능, 몇 개나 되시나요? 저희는 적어 보고 나서야 알았습니다. 지난주에 채널톡을 해지했습니다. 메뉴에 070 번호를 만드는 칸이 있길래 별생각 없이 하나 만들어 뒀는데 한..."
     },
     {
-      "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
-      "link": "https://news.hada.io/topic?id=38185",
-      "date": "2026-12-01 17:37",
-      "summary": "최근 채용, 면접 과정을 지켜보면서 \"요즘 면접관들도 지원자 이력서를 검토하거나 질문을 정리할 때 LLM을 꽤 많이 쓰지 않을까?\" 하는 생각이 들었습니다. 그런데 막상 외부 LLM에 이력서를 그대..."
+      "title": "Squashfs: 다수의 AI 관련 문제와 AI 스타일 문제 수정",
+      "link": "https://news.hada.io/topic?id=38253",
+      "date": "2026-12-02 23:50",
+      "summary": "Squashfs의 23개 패치 시리즈 를 둘러싸고, Andrew Morton의 AI 보조 검토와 유지보수자 Phillip Lougher의 반발이 충돌함 Morton은 Claude Fable 검토에서..."
     },
     {
-      "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
-      "link": "https://news.hada.io/topic?id=38184",
-      "date": "2026-12-01 17:31",
-      "summary": "Advent of Puzzles 는 12월 1일부터 25일까지 매일 하나씩 즐기는 인터랙티브 논리 퍼즐 캘린더임 전체 일정은 25일간 25개 퍼즐 로 구성됨 첫날 퍼즐은 Connect Dots 이며..."
+      "title": "Michael Levin의 ‘플라톤적 공간 가설’, 창발적 행동의 설명을 목표로 함",
+      "link": "https://news.hada.io/topic?id=38252",
+      "date": "2026-12-02 23:47",
+      "summary": "Tufts University의 생물학자 Michael Levin 은 세포, 생물, AI 에이전트의 형태와 행동이 비물리적 ‘플라톤적 공간’ 에 존재하는 패턴에서 비롯된다는 가설을 제안함 인간 세포..."
     },
     {
-      "title": "논문 작성은 더 이상 능력의 신호가 아니다",
-      "link": "https://news.hada.io/topic?id=38183",
-      "date": "2026-12-01 15:32",
-      "summary": "AI 에이전트 로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함 Daniel Lemire는 어려운 문제를 연구할 때 그래프, 표, 논의를 갖..."
+      "title": "TinyGo 0.45.0 - reflect 런타임 타입 생성과 함수 호출 지원 확대",
+      "link": "https://news.hada.io/topic?id=38251",
+      "date": "2026-12-02 23:44",
+      "summary": "reflect 지원이 대폭 확대 되어 런타임에 타입을 생성하고 함수와 메서드를 호출하며 채널을 조작할 수 있음 이번 버전부터 Go 1.26 이상이 필수 이며, 0.44.0 이후 메인 저장소에 560..."
     },
     {
-      "title": "Show GN: 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다",
-      "link": "https://news.hada.io/topic?id=38182",
-      "date": "2026-12-01 15:09",
-      "summary": "안녕하세요 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다 brew install kecan0406/freepass-wifi/freepass-wifi freep..."
+      "title": "Tecolot - macOS 네이티브 터미널",
+      "link": "https://news.hada.io/topic?id=38250",
+      "date": "2026-12-02 23:01",
+      "summary": "Tecolot 은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함 C..."
     },
     {
-      "title": "트레이딩 주문 UI에서 찾은 위험한 동작 5가지와 고친 방법",
-      "link": "https://news.hada.io/topic?id=38181",
-      "date": "2026-12-01 15:03",
-      "summary": "트레이딩 화면의 주문 UI를 실제 브로커처럼 써 보며 찾은 문제 정리. 차트는 멀쩡하게 그려지지만 돈이 걸리면 위험한 동작들 기능별 테스트는 모두 통과했고, 문제는 종목 변경·연결 끊김·주문 거절처..."
+      "title": "OpenMono: 오픈 소스 고정폭 글꼴",
+      "link": "https://news.hada.io/topic?id=38249",
+      "date": "2026-12-02 22:38",
+      "summary": "OpenMono 는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함 Iosevka의 맞춤 빌드 이며, 기존 글자 형태 중..."
     },
     {
-      "title": "Show GN: Unmouse - 마우스 클릭을 대신해주는 MacOS 단축키 유틸",
-      "link": "https://news.hada.io/topic?id=38180",
-      "date": "2026-12-01 14:14",
-      "summary": "tl;dr: 활성 상태인 창 내에 클릭 가능한 요소들에 라벨을 생성하여, 키보드 단축키 입력으로 마우스 클릭을 대신하게 하는 앱 설치: brew install --cask gincheong/tap/..."
+      "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+      "link": "https://news.hada.io/topic?id=38246",
+      "date": "2026-12-02 20:33",
+      "summary": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함 Gemini 4 Neon으..."
     },
     {
-      "title": "usb2shell: USB 연결만으로 Linux에서 root 권한 획득",
-      "link": "https://news.hada.io/topic?id=38179",
-      "date": "2026-12-01 13:32",
-      "summary": "CVE-2026-98232 취약점은 Linux에서 조작된 USB 저장장치를 연결하면, 로그인이나 마운트 없이 자동 장치 인식 과정에서 root 권한으로 코드를 실행할 수 있음 패치하지 않은 Linu..."
+      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+      "link": "https://news.hada.io/topic?id=38242",
+      "date": "2026-12-02 18:07",
+      "summary": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니..."
     }
   ]
 };

@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-02 00:58",
+  "updated": "2026-12-03 06:36",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/2(수) 정유사 손실 보전 논란｜북한 물가 급등",
+      "date": "2026-12-02 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261202.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 석유 최고가격제 첫 보전액 1조674원.. 정유사는 반발\n2) 북한 쌀값 5.5배·환율 7배 급등.. 배경은?\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n한국은행은 통화량을 어떻게 조절하나요?\n- 청취자 양지민 씨"
+    },
+    {
+      "title": "[플러스] 12/1(화) 재난생존법 72시간 생존배낭 - 곽재식 작가",
+      "date": "2026-12-01 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261201.mp3",
+      "description": "1,2부\n재난 생존법\n72시간 생존배낭\n-곽재식 작가"
+    },
     {
       "title": "[손경제] 12/1(화) 원유 합의 실패｜서울 재건축 속도 조절｜日 미용병원 부담금",
       "date": "2026-12-01 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-11-27 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261127.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 10조 증안펀드 확대 논의.. 증시 구원투수 될까?\n2) 실손보험료 3000억 과다 징수 논란.. 환급 될까?\n3) 적자에 멈춰 선 경기도 버스.. 준공영제도 한계?\n4) 유럽에서도 카드 결제.. 속도내는 '디지털 유로'\n-이재연 한겨레신문 기자\n-조미현 한국경제신문 기자\n-오찬종 매일경제신문 기자"
-    },
-    {
-      "title": "[플러스] 11/26(목) AI 산업 붕괴될까? - 김학주 교수 (한동대 AI융합학부)",
-      "date": "2026-11-26 22:05",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261126.mp3",
-      "description": "1,2부\n꽉 막힌 미국 송전망 \nAI 산업 붕괴될까? \n- 김학주 한동대 AI융합학부 교수"
-    },
-    {
-      "title": "[손경제] 11/26(목) 美 과잉생산 관세｜ASML 불똥｜압구정 한강뷰",
-      "date": "2026-11-26 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261126.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 美, 과잉생산에 추가 관세.. 최대 25%↑ 경고\n2) 젠슨 황 사태 불똥 튄 ASML.. 韓 반도체 영향은?\n3) 한강뷰에 밀린 일조권.. 압구정 재건축의 딜레마\n-정지서 연합인포맥스 기자\n-하수정 경제 전문 기자\n-명지예 매일경제신문 기자\n"
     }
   ]
 };
