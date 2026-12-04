@@ -1,7 +1,31 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-03 06:36",
+  "updated": "2026-12-04 10:01",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/4(금) 다올투자증권 매각｜코인거래소 지분 제한｜19년 만의 엔저｜AI 쇼핑 비서 경쟁",
+      "date": "2026-12-04 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261204.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 유진그룹, 다올투자증권 인수.. 일반주주 차별 논란\n2) 코인거래소 지분 20% 제한 추진.. 위헌 논란\n3) 19년 만에 최저 원·엔 환율.. 엔저 배경은?\n4) AI 쇼핑 비서 '피클'.. 엇갈린 유통업계 대응\n-이재연 한겨레신문 기자\n-조미현 한국경제신문 기자\n-이희수 매일경제신문 기자"
+    },
+    {
+      "title": "[플러스] 12/3(목) 베트남 재벌이 전기차에 전재산 건 이유 - 고영경 연구교수 (연세대 디지털 통상 연구센터)",
+      "date": "2026-12-03 22:05",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261203.mp3",
+      "description": "1,2부\n베트남 재벌이 \n전기차에 전재산 건 이유 \n- 고영경 연구교수 (연세대 디지털 통상 연구센터)"
+    },
+    {
+      "title": "[손경제] 12/3(목) 825조 슈퍼예산｜공공매입임대 확대｜美 정부 엔비디아",
+      "date": "2026-12-03 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261203.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 825조 슈퍼예산 확정.. 내년 나라 살림은?\n2) 정부, 공공임대 공급 확대.. 전세난 해법 될까?\n3) 美 정부 엔비디아 주주 되나…트럼프, 지분 인수 검토\n-명지예 매일경제신문 기자\n-정지서 연합인포맥스 기자\n-하수정 경제 전문 기자"
+    },
+    {
+      "title": "[플러스] 12/2(수) SNS 중독 책임론 (하수정 기자) | 한국 자율주행의 현주소 (윤성로 대표)",
+      "date": "2026-12-02 22:05",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261202.mp3",
+      "description": "1부\n[업되는 기업] \nSNS 중독 청소년에 \n30억씩 주는 빅테크\n-하수정 경제 전문 기자\n\n2부\n한국 자율주행이 더딘 \n진짜 이유\n-윤성로 모트라인 대표\n"
+    },
     {
       "title": "[손경제] 12/2(수) 정유사 손실 보전 논란｜북한 물가 급등",
       "date": "2026-12-02 08:30",
@@ -37,30 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-11-29 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261129.mp3",
       "description": "1,2부\n폭락장에서 \n진짜 고수들은\n이렇게 움직인다\n-오동석 경제 평론가 (알상무)"
-    },
-    {
-      "title": "[플러스] 11/28(토) 미중회담 결국 미국이 졌다고? - 박정호 명지대 교수",
-      "date": "2026-11-28 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261128.mp3",
-      "description": "1,2부\n[역시나 박정호]\n미중회담 결국 미국이 졌다고? \n- 박정호 명지대 교수"
-    },
-    {
-      "title": "[플러스] 11/27(금) 고금리는 계속된다 - 김명실 연구위원 (iM증권)",
-      "date": "2026-11-27 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261127.mp3",
-      "description": "1,2부\n고금리는 계속된다\n-김명실 연구위원 (iM증권)"
-    },
-    {
-      "title": "커피타임 - 이진우 청문회",
-      "date": "2026-11-27 21:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1128.mp3",
-      "description": "커피타임 - 이진우 청문회"
-    },
-    {
-      "title": "[손경제] 11/27(금) 증안펀드 증액 논의｜실손보험료 환급｜경기도 버스 적자｜디지털 유로",
-      "date": "2026-11-27 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261127.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 10조 증안펀드 확대 논의.. 증시 구원투수 될까?\n2) 실손보험료 3000억 과다 징수 논란.. 환급 될까?\n3) 적자에 멈춰 선 경기도 버스.. 준공영제도 한계?\n4) 유럽에서도 카드 결제.. 속도내는 '디지털 유로'\n-이재연 한겨레신문 기자\n-조미현 한국경제신문 기자\n-오찬종 매일경제신문 기자"
     }
   ]
 };

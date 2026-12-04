@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-03 06:36",
+  "updated": "2026-12-04 10:01",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "경쟁 우위의 해자가 가라앉고 있다",
-      "link": "https://news.hada.io/topic?id=38261",
-      "date": "2026-12-03 02:37",
-      "summary": "개발자가 찾아내는 에이전트 조율 기법과 작업 흐름 은 자신의 장기적 경쟁력보다 Anthropic이 모델에 흡수할 아이디어를 제공하는 무급 실험이 될 수 있음 모델이 래퍼 제품의 경쟁 우위를 잠식한..."
+      "title": "macOS 27.3의 새로운 ‘손쉬운 사용’ 권한 경고는 지나치게 과도함",
+      "link": "https://news.hada.io/topic?id=38337",
+      "date": "2026-12-04 09:32",
+      "summary": "macOS 27.3은 기존 손쉬운 사용 권한을 System &amp; App Protection Override 로 바꾸고, 권한 부여에 9번의 클릭 이 필요한 새 절차를 도입함 이 권한은 키보드와..."
     },
     {
-      "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
-      "link": "https://news.hada.io/topic?id=38260",
-      "date": "2026-12-03 02:37",
-      "summary": "Folkbench 팀에서 썼습니다. 2026년 12월 1일까지의 공개 평가 방법 변경 기록과 강화학습 논문을 정리한 글입니다. 핵심은 이겁니다. 모델이 일곱 주 만에 추론 능력을 잃은 게 아니라,..."
+      "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+      "link": "https://news.hada.io/topic?id=38335",
+      "date": "2026-12-04 09:30",
+      "summary": "화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언 하는 UI 전용 언어. 버튼을 눌렀을 때의 처리나 데이터 계산은 TypeScript로 작성 화면 요소가 어떤 값에 따라 바뀌는지 적어두면..."
     },
     {
-      "title": "NSA, 포스트 양자 암호로 즉각 전환 권고",
-      "link": "https://news.hada.io/topic?id=38259",
-      "date": "2026-12-03 02:34",
-      "summary": "NSA 가 국가안보시스템(NSS) 소유자, 운영자, 공급업체에 포스트 양자 암호(PQC) 전환을 즉시 가속하라고 권고함 Frontier SI 기업들의 최근 발견 은 기존 양자컴퓨팅 우려와 함께 민감..."
+      "title": "1.1.1.1은 회문이다",
+      "link": "https://news.hada.io/topic?id=38334",
+      "date": "2026-12-04 09:02",
+      "summary": "Rust 네트워크 라이브러리 nmrs 의 바이트 순서 버그로, COSMIC Settings에서 WireGuard 설정을 가져오면 터널 연결과 핸드셰이크는 성공하지만 DNS 조회가 실패 하는 문제가..."
     },
     {
-      "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
-      "link": "https://news.hada.io/topic?id=38258",
-      "date": "2026-12-03 01:40",
-      "summary": "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스 가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함 복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전..."
+      "title": "모든 소프트웨어는 형편없다 (2007)",
+      "link": "https://news.hada.io/topic?id=38333",
+      "date": "2026-12-04 08:38",
+      "summary": "복잡성은 소프트웨어의 적이며 단순성이 가장 중요한 품질 이라는 기준으로, 여러 기술을 ‘해로운 것’과 ‘덜 해로운 대안’으로 분류함 신뢰성은 돈이 아니라 극도의 단순성으로 얻을 수 있다 는 C.A...."
     },
     {
-      "title": "&quot;AI&quot;에 반대하는 이유",
-      "link": "https://news.hada.io/topic?id=38257",
-      "date": "2026-12-03 01:37",
-      "summary": "대규모 언어 모델(LLM) 의 사용과 생성물 소비에 대한 개인적 반대 이유를 윤리, 개인, 사회의 세 범주로 나눔 윤리적 반대의 핵심은 창작물의 무단 이용과 에너지 낭비 , 그리고 경제적 권력과 정..."
+      "title": "워싱턴주 Redmond 경찰, AI 대규모 감시를 비밀리에 도입",
+      "link": "https://news.hada.io/topic?id=38332",
+      "date": "2026-12-04 08:35",
+      "summary": "Redmond 경찰이 115대 이상의 카메라 를 AXON FUSUS의 24시간 AI 감시 플랫폼에 연결했으며, 도입 과정에서 시민에게 제대로 알리지 않고 자체 투명성 정책을 어김 고해상도 실시간 영..."
     },
     {
-      "title": "ISP 공유기의 인증 정보 찾기",
-      "link": "https://news.hada.io/topic?id=38256",
-      "date": "2026-12-03 00:40",
-      "summary": "ISP 공유기를 직접 제어하는 PPPoE 서버 에 연결하고 PAP 인증을 요청하면, 공유기가 보내는 사용자 이름과 비밀번호를 캡처해 개인 공유기로 교체하는 데 사용할 수 있음 단순히 패킷을 수집하는..."
+      "title": "1분 미만의 CI",
+      "link": "https://news.hada.io/topic?id=38331",
+      "date": "2026-12-04 07:37",
+      "summary": "Moab은 전체 코드베이스를 모노레포로 전환 하면서 CI 소요 시간 중앙값을 1분 미만으로 줄였으며, 테스트 수가 크게 늘어난 뒤에도 이를 유지함 최적화는 병렬화, 캐싱, 하드웨어, 불필요한 작업..."
     },
     {
-      "title": "이런 식으로 말하는 사람들을 믿지 말라",
-      "link": "https://news.hada.io/topic?id=38255",
-      "date": "2026-12-03 00:37",
-      "summary": "예술을 ‘ 콘텐츠 엔진 ’과 ‘ 가치사슬 ’로만 다루는 경영 언어는 창작자와 창작 과정에 대한 존중을 밀어내고 있음 Warner Bros를 인수한 David Ellison 의 CNBC 발언은 좋은..."
+      "title": "Tailscale v1.106의 양자내성 키 교환",
+      "link": "https://news.hada.io/topic?id=38330",
+      "date": "2026-12-04 07:34",
+      "summary": "Tailscale v1.106은 기존 WireGuard 키 교환에 양자내성 방식인 ML-KEM-768 을 추가함. 지금 수집한 암호화 트래픽을 미래에 복호화하는 공격에 대비하기 위한 변경임 양쪽 기..."
     },
     {
-      "title": "Show GN: quiry - 바이브코딩으로 만든 서비스를 위한 고객 문의 채팅",
-      "link": "https://news.hada.io/topic?id=38254",
-      "date": "2026-12-03 00:00",
-      "summary": "채널톡에서 실제로 쓰는 기능, 몇 개나 되시나요? 저희는 적어 보고 나서야 알았습니다. 지난주에 채널톡을 해지했습니다. 메뉴에 070 번호를 만드는 칸이 있길래 별생각 없이 하나 만들어 뒀는데 한..."
+      "title": "NixOS 26.11 - GNOME 51과 GCC 16을 도입한 Linux 배포판 릴리스",
+      "link": "https://news.hada.io/topic?id=38328",
+      "date": "2026-12-04 06:31",
+      "summary": "Linux 배포판 NixOS 26.11 “Zokor” 가 공개됐으며, 2027년 6월 30일까지 7개월간 버그 수정과 보안 업데이트를 받음 이전 버전 26.05 “Yarara” 는 공식적으로 사용..."
     },
     {
-      "title": "Squashfs: 다수의 AI 관련 문제와 AI 스타일 문제 수정",
-      "link": "https://news.hada.io/topic?id=38253",
-      "date": "2026-12-02 23:50",
-      "summary": "Squashfs의 23개 패치 시리즈 를 둘러싸고, Andrew Morton의 AI 보조 검토와 유지보수자 Phillip Lougher의 반발이 충돌함 Morton은 Claude Fable 검토에서..."
+      "title": "인간의 생각을 Qwen으로 전달하기",
+      "link": "https://news.hada.io/topic?id=38327",
+      "date": "2026-12-04 05:33",
+      "summary": "공개된 뇌 신호 기록을 작은 어댑터로 Qwen2.5-7B에 주입 해, 참가자가 머릿속으로 말한 문장을 복원함. 한 참가자의 테스트 기록 100개 중 21개를 단어까지 정확히 재현함 어댑터는 뇌 신호..."
     },
     {
-      "title": "Michael Levin의 ‘플라톤적 공간 가설’, 창발적 행동의 설명을 목표로 함",
-      "link": "https://news.hada.io/topic?id=38252",
-      "date": "2026-12-02 23:47",
-      "summary": "Tufts University의 생물학자 Michael Levin 은 세포, 생물, AI 에이전트의 형태와 행동이 비물리적 ‘플라톤적 공간’ 에 존재하는 패턴에서 비롯된다는 가설을 제안함 인간 세포..."
+      "title": "Show HN: 스템 추출과 NAM 리그를 지원하는 오픈소스 기타 연습 스튜디오",
+      "link": "https://news.hada.io/topic?id=38326",
+      "date": "2026-12-04 04:52",
+      "summary": "guitarist.tools 는 곡의 악기별 트랙 분리, 기타 타브 악보 작성, NAM 리그를 통한 재생을 결합한 무료 오픈소스 연습 스튜디오임 웹 버전 은 브라우저에서 타브 악보, 뉴럴 앰프, 연..."
     },
     {
-      "title": "TinyGo 0.45.0 - reflect 런타임 타입 생성과 함수 호출 지원 확대",
-      "link": "https://news.hada.io/topic?id=38251",
-      "date": "2026-12-02 23:44",
-      "summary": "reflect 지원이 대폭 확대 되어 런타임에 타입을 생성하고 함수와 메서드를 호출하며 채널을 조작할 수 있음 이번 버전부터 Go 1.26 이상이 필수 이며, 0.44.0 이후 메인 저장소에 560..."
+      "title": "Adobe Acrobat Pro 2020 영구 라이선스, 더 이상 지원되지 않음",
+      "link": "https://news.hada.io/topic?id=38325",
+      "date": "2026-12-04 04:49",
+      "summary": "Acrobat Pro 2020 영구 라이선스 사용자들이 12월 2일부터 실행과 정품 인증에 실패한다고 보고함. 계정에 등록된 일련번호를 다시 입력해도 인증되지 않는 사례가 있음 Adobe 커뮤니티..."
     },
     {
-      "title": "Tecolot - macOS 네이티브 터미널",
-      "link": "https://news.hada.io/topic?id=38250",
-      "date": "2026-12-02 23:01",
-      "summary": "Tecolot 은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함 C..."
+      "title": "Superlogical의 터미널 앱 Rex, 초대 없이 무료로 이용 가능",
+      "link": "https://news.hada.io/topic?id=38324",
+      "date": "2026-12-04 04:46",
+      "summary": "Superlogical이 예고했던 첫 제품 인 터미널 멀티플렉서 Rex가 전면 공개됨 . macOS와 iPhone/iPad 앱, Linux/Windows/FreeBSD용 서버를 초대나 계정 없이 무..."
     },
     {
-      "title": "OpenMono: 오픈 소스 고정폭 글꼴",
-      "link": "https://news.hada.io/topic?id=38249",
-      "date": "2026-12-02 22:38",
-      "summary": "OpenMono 는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함 Iosevka의 맞춤 빌드 이며, 기존 글자 형태 중..."
+      "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+      "link": "https://news.hada.io/topic?id=38323",
+      "date": "2026-12-04 04:43",
+      "summary": "주요 오픈 웨이트 모델 여러 개는 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록함 비교에는 Artificial Analysis Progress Index v1 을 사용하며,..."
     },
     {
-      "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
-      "link": "https://news.hada.io/topic?id=38246",
-      "date": "2026-12-02 20:33",
-      "summary": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함 Gemini 4 Neon으..."
+      "title": "Prelude 9B - 유럽의 개방형 모델",
+      "link": "https://news.hada.io/topic?id=38322",
+      "date": "2026-12-04 04:40",
+      "summary": "OpenEuroLLM 이 첫 공식 모델 Prelude 9B를 공개함. 새로운 모델 제품군의 시작인 밀집형 텍스트 전용 기반 모델임 기반 모델과 체크포인트, 학습 데이터, 코드, 로그, 평가 결과를..."
     },
     {
-      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
-      "link": "https://news.hada.io/topic?id=38242",
-      "date": "2026-12-02 18:07",
-      "summary": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니..."
+      "title": "기사 한 편의 비용, 그리고 페이월을 없앤 뒤의 변화",
+      "link": "https://news.hada.io/topic?id=38321",
+      "date": "2026-12-04 03:47",
+      "summary": "The Salt Lake Tribune이 2026년 5월 페이월을 폐지하고 자발적 기부로 전환 한 뒤, 기존 구독자의 90%가 10월까지 후원을 유지함 일반 기사 한 편의 제작비는 약 1,300달러..."
     }
   ]
 };
