@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-04 10:01",
+  "updated": "2026-12-05 16:37",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "macOS 27.3의 새로운 ‘손쉬운 사용’ 권한 경고는 지나치게 과도함",
-      "link": "https://news.hada.io/topic?id=38337",
-      "date": "2026-12-04 09:32",
-      "summary": "macOS 27.3은 기존 손쉬운 사용 권한을 System &amp; App Protection Override 로 바꾸고, 권한 부여에 9번의 클릭 이 필요한 새 절차를 도입함 이 권한은 키보드와..."
+      "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
+      "link": "https://news.hada.io/topic?id=38406",
+      "date": "2026-12-05 15:11",
+      "summary": "작업하다가 가사 보려고 플레이어 창을 왔다 갔다 하는 게 귀찮아서 만든 맥 앱입니다. 지금 재생 중인 곡의 가사를 자동으로 찾아서 메뉴바, 노치 아래, 다른 창 위에 띄워 줍니다. 찾아보니 맥용 가..."
     },
     {
-      "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
-      "link": "https://news.hada.io/topic?id=38335",
-      "date": "2026-12-04 09:30",
-      "summary": "화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언 하는 UI 전용 언어. 버튼을 눌렀을 때의 처리나 데이터 계산은 TypeScript로 작성 화면 요소가 어떤 값에 따라 바뀌는지 적어두면..."
+      "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
+      "link": "https://news.hada.io/topic?id=38405",
+      "date": "2026-12-05 14:32",
+      "summary": "장기 사용 SSH 및 PGP 키 가운데 256비트 타원곡선을 사용하는 키를 점검하고 교체할 것을 권고함. 즉시 모든 일을 중단하기보다는 향후 3개월 안에 대응하는 것이 신중함 Google은 2027..."
     },
     {
-      "title": "1.1.1.1은 회문이다",
-      "link": "https://news.hada.io/topic?id=38334",
-      "date": "2026-12-04 09:02",
-      "summary": "Rust 네트워크 라이브러리 nmrs 의 바이트 순서 버그로, COSMIC Settings에서 WireGuard 설정을 가져오면 터널 연결과 핸드셰이크는 성공하지만 DNS 조회가 실패 하는 문제가..."
+      "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
+      "link": "https://news.hada.io/topic?id=38403",
+      "date": "2026-12-05 13:44",
+      "summary": "ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다. DevUtils의 유료 라이선스를 보면서,..."
     },
     {
-      "title": "모든 소프트웨어는 형편없다 (2007)",
-      "link": "https://news.hada.io/topic?id=38333",
-      "date": "2026-12-04 08:38",
-      "summary": "복잡성은 소프트웨어의 적이며 단순성이 가장 중요한 품질 이라는 기준으로, 여러 기술을 ‘해로운 것’과 ‘덜 해로운 대안’으로 분류함 신뢰성은 돈이 아니라 극도의 단순성으로 얻을 수 있다 는 C.A...."
+      "title": "GitHub SSH의 포스트 양자 암호 대응",
+      "link": "https://news.hada.io/topic?id=38402",
+      "date": "2026-12-05 13:01",
+      "summary": "GitHub SSH 연결은 키 교환과 인증을 따로 점검 해 하이브리드 포스트 양자 키 교환을 적용하고 인증 키를 교체할 것을 권고함 GitHub은 mlkem768x25519-sha256 키 교환을..."
     },
     {
-      "title": "워싱턴주 Redmond 경찰, AI 대규모 감시를 비밀리에 도입",
-      "link": "https://news.hada.io/topic?id=38332",
-      "date": "2026-12-04 08:35",
-      "summary": "Redmond 경찰이 115대 이상의 카메라 를 AXON FUSUS의 24시간 AI 감시 플랫폼에 연결했으며, 도입 과정에서 시민에게 제대로 알리지 않고 자체 투명성 정책을 어김 고해상도 실시간 영..."
+      "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
+      "link": "https://news.hada.io/topic?id=38401",
+      "date": "2026-12-05 12:32",
+      "summary": "관심 있는 수학 문제의 새 소식을 모니터링하도록 맡겨둔 OpenAI Dot 이, 별도의 탐색 요청 없이 기존 정중량 부호를 개선한 결과를 보내옴 Dot은 A(32,12,15) 에 대해 기존 630개..."
     },
     {
-      "title": "1분 미만의 CI",
-      "link": "https://news.hada.io/topic?id=38331",
-      "date": "2026-12-04 07:37",
-      "summary": "Moab은 전체 코드베이스를 모노레포로 전환 하면서 CI 소요 시간 중앙값을 1분 미만으로 줄였으며, 테스트 수가 크게 늘어난 뒤에도 이를 유지함 최적화는 병렬화, 캐싱, 하드웨어, 불필요한 작업..."
+      "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
+      "link": "https://news.hada.io/topic?id=38400",
+      "date": "2026-12-05 11:33",
+      "summary": "Thunderbird 운영 법인 MZLA Technologies Corporation 이 Thunderbird Technologies Corporation 으로 이름을 변경함 새 이름은 데스크톱 이..."
     },
     {
-      "title": "Tailscale v1.106의 양자내성 키 교환",
-      "link": "https://news.hada.io/topic?id=38330",
-      "date": "2026-12-04 07:34",
-      "summary": "Tailscale v1.106은 기존 WireGuard 키 교환에 양자내성 방식인 ML-KEM-768 을 추가함. 지금 수집한 암호화 트래픽을 미래에 복호화하는 공격에 대비하기 위한 변경임 양쪽 기..."
+      "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
+      "link": "https://news.hada.io/topic?id=38399",
+      "date": "2026-12-05 10:31",
+      "summary": "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, secp256k1을 펜 플로터로 그리는 앱 을 만듦 Claude Opus 4.6 으로 논문을 읽고 코드를 작성했으며, Blender를..."
     },
     {
-      "title": "NixOS 26.11 - GNOME 51과 GCC 16을 도입한 Linux 배포판 릴리스",
-      "link": "https://news.hada.io/topic?id=38328",
-      "date": "2026-12-04 06:31",
-      "summary": "Linux 배포판 NixOS 26.11 “Zokor” 가 공개됐으며, 2027년 6월 30일까지 7개월간 버그 수정과 보안 업데이트를 받음 이전 버전 26.05 “Yarara” 는 공식적으로 사용..."
+      "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
+      "link": "https://news.hada.io/topic?id=38398",
+      "date": "2026-12-05 10:04",
+      "summary": "유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다...."
     },
     {
-      "title": "인간의 생각을 Qwen으로 전달하기",
-      "link": "https://news.hada.io/topic?id=38327",
-      "date": "2026-12-04 05:33",
-      "summary": "공개된 뇌 신호 기록을 작은 어댑터로 Qwen2.5-7B에 주입 해, 참가자가 머릿속으로 말한 문장을 복원함. 한 참가자의 테스트 기록 100개 중 21개를 단어까지 정확히 재현함 어댑터는 뇌 신호..."
+      "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+      "link": "https://news.hada.io/topic?id=38396",
+      "date": "2026-12-05 09:32",
+      "summary": "Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다 는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할..."
     },
     {
-      "title": "Show HN: 스템 추출과 NAM 리그를 지원하는 오픈소스 기타 연습 스튜디오",
-      "link": "https://news.hada.io/topic?id=38326",
-      "date": "2026-12-04 04:52",
-      "summary": "guitarist.tools 는 곡의 악기별 트랙 분리, 기타 타브 악보 작성, NAM 리그를 통한 재생을 결합한 무료 오픈소스 연습 스튜디오임 웹 버전 은 브라우저에서 타브 악보, 뉴럴 앰프, 연..."
+      "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
+      "link": "https://news.hada.io/topic?id=38395",
+      "date": "2026-12-05 09:30",
+      "summary": "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행 할 수 있게 하는 동적 라이브러리 가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한..."
     },
     {
-      "title": "Adobe Acrobat Pro 2020 영구 라이선스, 더 이상 지원되지 않음",
-      "link": "https://news.hada.io/topic?id=38325",
-      "date": "2026-12-04 04:49",
-      "summary": "Acrobat Pro 2020 영구 라이선스 사용자들이 12월 2일부터 실행과 정품 인증에 실패한다고 보고함. 계정에 등록된 일련번호를 다시 입력해도 인증되지 않는 사례가 있음 Adobe 커뮤니티..."
+      "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
+      "link": "https://news.hada.io/topic?id=38394",
+      "date": "2026-12-05 08:32",
+      "summary": "희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 11월 5일 전복 되면서, 도서 판매와 이주 계획이 무너짐 퇴거 위기에 놓인 Pratum은 희귀 도서 1만 3,000..."
     },
     {
-      "title": "Superlogical의 터미널 앱 Rex, 초대 없이 무료로 이용 가능",
-      "link": "https://news.hada.io/topic?id=38324",
-      "date": "2026-12-04 04:46",
-      "summary": "Superlogical이 예고했던 첫 제품 인 터미널 멀티플렉서 Rex가 전면 공개됨 . macOS와 iPhone/iPad 앱, Linux/Windows/FreeBSD용 서버를 초대나 계정 없이 무..."
+      "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+      "link": "https://news.hada.io/topic?id=38393",
+      "date": "2026-12-05 07:50",
+      "summary": "Mistral이 차량의 정면충돌 변형을 수초 내 예측 하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임 차량..."
     },
     {
-      "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
-      "link": "https://news.hada.io/topic?id=38323",
-      "date": "2026-12-04 04:43",
-      "summary": "주요 오픈 웨이트 모델 여러 개는 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록함 비교에는 Artificial Analysis Progress Index v1 을 사용하며,..."
+      "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
+      "link": "https://news.hada.io/topic?id=38392",
+      "date": "2026-12-05 07:47",
+      "summary": "개발자로서 실력을 의심하는 순간에는 익숙한 영역 밖에서의 성장 을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님 잘하고 싶은 일에는 연습 이 필요하며, Code Katas와 Projec..."
     },
     {
-      "title": "Prelude 9B - 유럽의 개방형 모델",
-      "link": "https://news.hada.io/topic?id=38322",
-      "date": "2026-12-04 04:40",
-      "summary": "OpenEuroLLM 이 첫 공식 모델 Prelude 9B를 공개함. 새로운 모델 제품군의 시작인 밀집형 텍스트 전용 기반 모델임 기반 모델과 체크포인트, 학습 데이터, 코드, 로그, 평가 결과를..."
+      "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+      "link": "https://news.hada.io/topic?id=38391",
+      "date": "2026-12-05 07:44",
+      "summary": "Black Forest Labs가 FLUX 3.1 Image 를 공개함. 대규모 이미지 생성과 편집을 위한 모델로, 1 MP 이미지는 3초, 16 MP 이미지는 15초 미만에 생성함 제3자 Elo..."
     },
     {
-      "title": "기사 한 편의 비용, 그리고 페이월을 없앤 뒤의 변화",
-      "link": "https://news.hada.io/topic?id=38321",
-      "date": "2026-12-04 03:47",
-      "summary": "The Salt Lake Tribune이 2026년 5월 페이월을 폐지하고 자발적 기부로 전환 한 뒤, 기존 구독자의 90%가 10월까지 후원을 유지함 일반 기사 한 편의 제작비는 약 1,300달러..."
+      "title": "Show HN: Weavon, 9.3MB Rust 바이너리로 Pandoc 99.93% 호환, 15~50배 빠르고 TeX 없이 PDF 생성",
+      "link": "https://news.hada.io/topic?id=38390",
+      "date": "2026-12-05 07:41",
+      "summary": "Weavon 은 Markdown, HTML, Word, LaTeX 등을 변환하는 Rust 기반 Pandoc 3.13 대체 도구로, pandoc 이라는 이름으로 실행하면 기존 스크립트와 필터를 호환..."
     }
   ]
 };
