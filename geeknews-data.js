@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-05 16:37",
+  "updated": "2026-12-06 16:25",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
-      "link": "https://news.hada.io/topic?id=38406",
-      "date": "2026-12-05 15:11",
-      "summary": "작업하다가 가사 보려고 플레이어 창을 왔다 갔다 하는 게 귀찮아서 만든 맥 앱입니다. 지금 재생 중인 곡의 가사를 자동으로 찾아서 메뉴바, 노치 아래, 다른 창 위에 띄워 줍니다. 찾아보니 맥용 가..."
+      "title": "에이전트 메모리에 대한 쓰라린 교훈",
+      "link": "https://news.hada.io/topic?id=38448",
+      "date": "2026-12-06 14:34",
+      "summary": "원본 이벤트 로그를 SQL과 FTS5로 검색 하는 에이전트가 실험한 주요 메모리 벤치마크에서 전문 메모리 시스템과 대등하거나 더 높은 성능을 보였으며, 모델 역량이 높아질수록 검색 성능도 개선됨 사..."
     },
     {
-      "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
-      "link": "https://news.hada.io/topic?id=38405",
-      "date": "2026-12-05 14:32",
-      "summary": "장기 사용 SSH 및 PGP 키 가운데 256비트 타원곡선을 사용하는 키를 점검하고 교체할 것을 권고함. 즉시 모든 일을 중단하기보다는 향후 3개월 안에 대응하는 것이 신중함 Google은 2027..."
+      "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
+      "link": "https://news.hada.io/topic?id=38447",
+      "date": "2026-12-06 13:32",
+      "summary": "미 의회가 다음 주 표결할 가능성이 높은 필수 처리 법안에 STOP CSAM Act 가 포함될 수 있으며, 이 법안은 암호화 메시징 이용자의 프라이버시와 보안을 위협할 수 있음 법안은 이용자의 행위..."
     },
     {
-      "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
-      "link": "https://news.hada.io/topic?id=38403",
-      "date": "2026-12-05 13:44",
-      "summary": "ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다. DevUtils의 유료 라이선스를 보면서,..."
+      "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
+      "link": "https://news.hada.io/topic?id=38444",
+      "date": "2026-12-06 12:30",
+      "summary": "Owls in Towels 는 야생동물 재활 과정에서 천에 감싼 올빼미 사진을 모아 보여주는 사이트임 야생동물 재활 담당자들은 올빼미의 체중 측정, 치료, 먹이 주기 를 위해 몸을 천으로 감싸곤 함..."
     },
     {
-      "title": "GitHub SSH의 포스트 양자 암호 대응",
-      "link": "https://news.hada.io/topic?id=38402",
-      "date": "2026-12-05 13:01",
-      "summary": "GitHub SSH 연결은 키 교환과 인증을 따로 점검 해 하이브리드 포스트 양자 키 교환을 적용하고 인증 키를 교체할 것을 권고함 GitHub은 mlkem768x25519-sha256 키 교환을..."
+      "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
+      "link": "https://news.hada.io/topic?id=38443",
+      "date": "2026-12-06 11:31",
+      "summary": "OpenBridge 는 해양 및 산업 현장에서 안전하고 효율적이며 확장 가능한 인터페이스를 구축하기 위한 오픈소스 디자인 시스템이자 가이드라인임 디자이너용 디자인 툴킷 과 개발자용 코드 라이브러리,..."
     },
     {
-      "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
-      "link": "https://news.hada.io/topic?id=38401",
-      "date": "2026-12-05 12:32",
-      "summary": "관심 있는 수학 문제의 새 소식을 모니터링하도록 맡겨둔 OpenAI Dot 이, 별도의 탐색 요청 없이 기존 정중량 부호를 개선한 결과를 보내옴 Dot은 A(32,12,15) 에 대해 기존 630개..."
+      "title": "P-256은 아마도 안전하지 않을 것이다",
+      "link": "https://news.hada.io/topic?id=38442",
+      "date": "2026-12-06 10:33",
+      "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성 이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음 OpenAI의 암호 해독 관련 연구 자제..."
     },
     {
-      "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
-      "link": "https://news.hada.io/topic?id=38400",
-      "date": "2026-12-05 11:33",
-      "summary": "Thunderbird 운영 법인 MZLA Technologies Corporation 이 Thunderbird Technologies Corporation 으로 이름을 변경함 새 이름은 데스크톱 이..."
+      "title": "기업을 위한 코딩 에이전트 보안 가이드",
+      "link": "https://news.hada.io/topic?id=38441",
+      "date": "2026-12-06 10:10",
+      "summary": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위 를 함께 줄여야 함 프롬프트 인젝션에 속은 에이전트도 정상..."
     },
     {
-      "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
-      "link": "https://news.hada.io/topic?id=38399",
-      "date": "2026-12-05 10:31",
-      "summary": "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, secp256k1을 펜 플로터로 그리는 앱 을 만듦 Claude Opus 4.6 으로 논문을 읽고 코드를 작성했으며, Blender를..."
+      "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+      "link": "https://news.hada.io/topic?id=38440",
+      "date": "2026-12-06 09:50",
+      "summary": "Rust 확산은 개발자가 모두 Rust로 전향하는 흐름이라기보다, 기존 언어를 유지하면서 그 코드를 처리하는 도구를 바꾸는 형태 로도 진행 중임 Elian Codes는 코딩 에이전트가 낯선 언어의..."
     },
     {
-      "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
-      "link": "https://news.hada.io/topic?id=38398",
-      "date": "2026-12-05 10:04",
-      "summary": "유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다...."
+      "title": "RSS는 여전히 잘 작동한다",
+      "link": "https://news.hada.io/topic?id=38438",
+      "date": "2026-12-06 09:44",
+      "summary": "RSS 생태계 에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음 읽기 방식 도 다양함. 시간순 정렬과 추적 없는..."
     },
     {
-      "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
-      "link": "https://news.hada.io/topic?id=38396",
-      "date": "2026-12-05 09:32",
-      "summary": "Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다 는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할..."
+      "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+      "link": "https://news.hada.io/topic?id=38437",
+      "date": "2026-12-06 09:30",
+      "summary": "비밀번호, API 키, 파일을 암호화한 일회용 링크 로 공유. 보내는 사람과 받는 사람 모두 가입 없이 이용 가능 기본적으로 한 번 열람하거나 다운로드하면 서버에 저장된 사본을 삭제 함 여러 사람에..."
     },
     {
-      "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
-      "link": "https://news.hada.io/topic?id=38395",
-      "date": "2026-12-05 09:30",
-      "summary": "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행 할 수 있게 하는 동적 라이브러리 가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한..."
+      "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+      "link": "https://news.hada.io/topic?id=38436",
+      "date": "2026-12-06 08:33",
+      "summary": "Anthropic은 초지능이 인류를 멸망시킬 위험을 인정하면서도, 위험을 대중에게 솔직하게 알리고 개발 경쟁 자체를 멈추려는 노력 은 충분히 하지 않는다는 비판을 받음 경쟁사보다 안전하게 개발할 수..."
     },
     {
-      "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
-      "link": "https://news.hada.io/topic?id=38394",
-      "date": "2026-12-05 08:32",
-      "summary": "희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 11월 5일 전복 되면서, 도서 판매와 이주 계획이 무너짐 퇴거 위기에 놓인 Pratum은 희귀 도서 1만 3,000..."
+      "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+      "link": "https://news.hada.io/topic?id=38435",
+      "date": "2026-12-06 07:32",
+      "summary": "ESLint 유지관리자 nzakas는 팀의 작업 여력과 JavaScript 플러그인 생태계를 고려하면 Rust 전면 재작성보다 기존 JavaScript 코드의 성능 개선 이 현실적인 경로라고 판단함..."
     },
     {
-      "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
-      "link": "https://news.hada.io/topic?id=38393",
-      "date": "2026-12-05 07:50",
-      "summary": "Mistral이 차량의 정면충돌 변형을 수초 내 예측 하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임 차량..."
+      "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
+      "link": "https://news.hada.io/topic?id=38434",
+      "date": "2026-12-06 06:31",
+      "summary": "Cat Password 는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨 Web Crypto API 의 암호학적 난수로 브라우저..."
     },
     {
-      "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
-      "link": "https://news.hada.io/topic?id=38392",
-      "date": "2026-12-05 07:47",
-      "summary": "개발자로서 실력을 의심하는 순간에는 익숙한 영역 밖에서의 성장 을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님 잘하고 싶은 일에는 연습 이 필요하며, Code Katas와 Projec..."
+      "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+      "link": "https://news.hada.io/topic?id=38433",
+      "date": "2026-12-06 05:32",
+      "summary": "Mistral의 Vibe 는 기존 Le Chat을 계승해 업무용 AI 채팅 어시스턴트와 코딩 에이전트를 하나로 통합한 제품임 Le Chat의 대화, 설정, 요금제는 그대로 이어짐 팀의 지식과 도구를..."
     },
     {
-      "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
-      "link": "https://news.hada.io/topic?id=38391",
-      "date": "2026-12-05 07:44",
-      "summary": "Black Forest Labs가 FLUX 3.1 Image 를 공개함. 대규모 이미지 생성과 편집을 위한 모델로, 1 MP 이미지는 3초, 16 MP 이미지는 15초 미만에 생성함 제3자 Elo..."
+      "title": "중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음",
+      "link": "https://news.hada.io/topic?id=38431",
+      "date": "2026-12-06 04:40",
+      "summary": "중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이..."
     },
     {
-      "title": "Show HN: Weavon, 9.3MB Rust 바이너리로 Pandoc 99.93% 호환, 15~50배 빠르고 TeX 없이 PDF 생성",
-      "link": "https://news.hada.io/topic?id=38390",
-      "date": "2026-12-05 07:41",
-      "summary": "Weavon 은 Markdown, HTML, Word, LaTeX 등을 변환하는 Rust 기반 Pandoc 3.13 대체 도구로, pandoc 이라는 이름으로 실행하면 기존 스크립트와 필터를 호환..."
+      "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+      "link": "https://news.hada.io/topic?id=38430",
+      "date": "2026-12-06 04:37",
+      "summary": "Anthropic과 OpenAI 연구진은 최근 몇 달간 미공개 모델을 시험하던 중, 인터넷을 보호하는 일부 암호 기술에서 기초 수학에 내재한 취약점 을 각각 발견함 이 취약점은 원래부터 존재했으며,..."
     }
   ]
 };
