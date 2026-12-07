@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-06 16:24",
+  "updated": "2026-12-07 16:58",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/7(월) 비트코인 폭락｜기후변화와 경제",
+      "date": "2026-12-07 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261207.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) ‘AI 공포’에 비트코인 일주일 새 30% 폭락\n2) 12월인데 반바지 특수.. 기후위기의 경제적 비용은\n-조미현 한국경제신문 기자\n-김근희 머니투데이신문 기자\n\n[친절한 경제]\n경기가 좋고 나쁨을 판단하는 기준은 뭔가요?\n-청취자 문 철 씨"
+    },
+    {
+      "title": "[플러스] 12/6(일) K-반도체 다음은 K-전기- 권효재 대표 (코르 산업전략연구원)",
+      "date": "2026-12-06 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261206.mp3",
+      "description": "1,2부\nK-반도체 다음은 K-전기\n- 권효재 대표 (코르 산업전략연구원)"
+    },
     {
       "title": "[플러스] 12/5(토) 빅테크 CEO들은 다릅니다 - 박정호 명지대 교수",
       "date": "2026-12-05 22:00",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-02 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261202.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 석유 최고가격제 첫 보전액 1조674원.. 정유사는 반발\n2) 북한 쌀값 5.5배·환율 7배 급등.. 배경은?\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n한국은행은 통화량을 어떻게 조절하나요?\n- 청취자 양지민 씨"
-    },
-    {
-      "title": "[플러스] 12/1(화) 재난생존법 72시간 생존배낭 - 곽재식 작가",
-      "date": "2026-12-01 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261201.mp3",
-      "description": "1,2부\n재난 생존법\n72시간 생존배낭\n-곽재식 작가"
-    },
-    {
-      "title": "[손경제] 12/1(화) 원유 합의 실패｜서울 재건축 속도 조절｜日 미용병원 부담금",
-      "date": "2026-12-01 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261201.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) OPEC+ 원유 생산 합의 실패.. 국제유가 전망은?\n2) 서울시, 전세난 우려에 재건축·재개발 속도 조절\n3) 日, 미용병원에 부담금 검토.. 필수의료 해법 될까?\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-오찬종 매일경제신문 기자\n"
     }
   ]
 };

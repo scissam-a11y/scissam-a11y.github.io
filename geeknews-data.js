@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-06 16:25",
+  "updated": "2026-12-07 16:58",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "에이전트 메모리에 대한 쓰라린 교훈",
-      "link": "https://news.hada.io/topic?id=38448",
-      "date": "2026-12-06 14:34",
-      "summary": "원본 이벤트 로그를 SQL과 FTS5로 검색 하는 에이전트가 실험한 주요 메모리 벤치마크에서 전문 메모리 시스템과 대등하거나 더 높은 성능을 보였으며, 모델 역량이 높아질수록 검색 성능도 개선됨 사..."
+      "title": "Show GN: Errand — AI 에이전트가 서울 강남의 사람을 부르는 MCP 서버 (베타)",
+      "link": "https://news.hada.io/topic?id=38530",
+      "date": "2026-12-07 15:58",
+      "summary": "1인 창조기업 유빅콜렉티브에서 만들고 있는 현장 실행 MCP 서버 Errand 입니다. 에이전트가 못 하는 마지막 구간인 \"지금 그 자리에 실제로 어떤 상태인가\"(매장 영업 여부, 대기줄, 신제품..."
     },
     {
-      "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
-      "link": "https://news.hada.io/topic?id=38447",
-      "date": "2026-12-06 13:32",
-      "summary": "미 의회가 다음 주 표결할 가능성이 높은 필수 처리 법안에 STOP CSAM Act 가 포함될 수 있으며, 이 법안은 암호화 메시징 이용자의 프라이버시와 보안을 위협할 수 있음 법안은 이용자의 행위..."
+      "title": "Show GN: pqc - 코드·설정·서버의 양자 취약 암호를 찾아 고쳐주는 오픈소스 도구",
+      "link": "https://news.hada.io/topic?id=38529",
+      "date": "2026-12-07 15:37",
+      "summary": "직접 만든 도구를 소개합니다. (Apache-2.0) 양자컴퓨터가 나오면 RSA·ECDH·ECDSA 등이 깨집니다. 특히 키 교환은 \"지금 저장해 두고 나중에 해독(HNDL)\" 공격 때문에 지금부터..."
     },
     {
-      "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
-      "link": "https://news.hada.io/topic?id=38444",
-      "date": "2026-12-06 12:30",
-      "summary": "Owls in Towels 는 야생동물 재활 과정에서 천에 감싼 올빼미 사진을 모아 보여주는 사이트임 야생동물 재활 담당자들은 올빼미의 체중 측정, 치료, 먹이 주기 를 위해 몸을 천으로 감싸곤 함..."
+      "title": "“ARR”는 “사기”를 뜻한다",
+      "link": "https://news.hada.io/topic?id=38528",
+      "date": "2026-12-07 15:32",
+      "summary": "연환산 매출(Annualized Run-rate Revenue) 은 대표성 없는 특정 기간의 실적을 1년으로 늘려 잡아, 미래 목표를 실현 가능성이 높은 매출처럼 보이게 한다는 비판을 받음 Open..."
     },
     {
-      "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
-      "link": "https://news.hada.io/topic?id=38443",
-      "date": "2026-12-06 11:31",
-      "summary": "OpenBridge 는 해양 및 산업 현장에서 안전하고 효율적이며 확장 가능한 인터페이스를 구축하기 위한 오픈소스 디자인 시스템이자 가이드라인임 디자이너용 디자인 툴킷 과 개발자용 코드 라이브러리,..."
+      "title": "1년간 깎아온 하네스를 버리며 알게 된 것",
+      "link": "https://news.hada.io/topic?id=38526",
+      "date": "2026-12-07 15:09",
+      "summary": "모델이 발전할수록 하네스는 얇아져야 한다는 이야기를 많이 들었습니다. 저도 1년 가까이 직접 만든 하네스를 조금씩 줄여 왔습니다. 하지만 제대로 된 Eval이 없어 소극적으로 줄였고, 사실 평가에..."
     },
     {
-      "title": "P-256은 아마도 안전하지 않을 것이다",
-      "link": "https://news.hada.io/topic?id=38442",
-      "date": "2026-12-06 10:33",
-      "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성 이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음 OpenAI의 암호 해독 관련 연구 자제..."
+      "title": "SIMD로 ASCII 검증 속도를 2.5GB/s에서 114GB/s로 높이기",
+      "link": "https://news.hada.io/topic?id=38525",
+      "date": "2026-12-07 15:04",
+      "summary": "Dart의 ASCII 검증 루프를 바이트 단위 검사에서 벡터 연산과 루프 최적화 로 바꿔, M3 MacBook Air의 L1 캐시에 데이터가 들어가는 조건에서 최대 114GB/s에 도달함 SIMD..."
     },
     {
-      "title": "기업을 위한 코딩 에이전트 보안 가이드",
-      "link": "https://news.hada.io/topic?id=38441",
-      "date": "2026-12-06 10:10",
-      "summary": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위 를 함께 줄여야 함 프롬프트 인젝션에 속은 에이전트도 정상..."
+      "title": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어",
+      "link": "https://news.hada.io/topic?id=38523",
+      "date": "2026-12-07 14:36",
+      "summary": "MediaTek MT7601U USB 802.11n 어댑터 용 RAM 펌웨어로, Linux 내장 mt7601u 드라이버를 통한 스테이션 동작을 목표로 함 Linux가 연결, 키 설치, 채널 선택,..."
     },
     {
-      "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
-      "link": "https://news.hada.io/topic?id=38440",
-      "date": "2026-12-06 09:50",
-      "summary": "Rust 확산은 개발자가 모두 Rust로 전향하는 흐름이라기보다, 기존 언어를 유지하면서 그 코드를 처리하는 도구를 바꾸는 형태 로도 진행 중임 Elian Codes는 코딩 에이전트가 낯선 언어의..."
+      "title": "Pelican Ride - 단일 &lt;pre&gt; 요소에 렌더링한 자전거 타는 3D ASCII 펠리컨",
+      "link": "https://news.hada.io/topic?id=38522",
+      "date": "2026-12-07 14:33",
+      "summary": "Pelican Ride 는 자전거를 타는 3D ASCII 펠리컨을 단일 &lt;pre&gt; 요소에 렌더링함 드래그 로 시점을 회전하고, Shift +스크롤로 확대/축소할 수 있음 스크롤 로 페달..."
     },
     {
-      "title": "RSS는 여전히 잘 작동한다",
-      "link": "https://news.hada.io/topic?id=38438",
-      "date": "2026-12-06 09:44",
-      "summary": "RSS 생태계 에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음 읽기 방식 도 다양함. 시간순 정렬과 추적 없는..."
+      "title": "Show GN: Velo - 터치 제스처로 Rex 터미널을 오가는 비공식 안드로이드 Rex 클라이언트를 만들어봤습니다.",
+      "link": "https://news.hada.io/topic?id=38521",
+      "date": "2026-12-07 14:10",
+      "summary": "요즘 핫한 Rex입니다. Paseo, Orca 같은 기존 오픈소스들과 비교될 수밖에 없지만, 순정 터미널과 tmux를 자주 사용하셨던 분들이라면 아주 맘에 드실 거예요. Rex가 처음 나왔을 때는..."
     },
     {
-      "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
-      "link": "https://news.hada.io/topic?id=38437",
-      "date": "2026-12-06 09:30",
-      "summary": "비밀번호, API 키, 파일을 암호화한 일회용 링크 로 공유. 보내는 사람과 받는 사람 모두 가입 없이 이용 가능 기본적으로 한 번 열람하거나 다운로드하면 서버에 저장된 사본을 삭제 함 여러 사람에..."
+      "title": "Show GN: 포켓로그 터미널판 – 브라우저 포켓몬 로그라이크를 터미널 글자로 플레이",
+      "link": "https://news.hada.io/topic?id=38520",
+      "date": "2026-12-07 14:08",
+      "summary": "브라우저 팬게임 PokéRogue를 그림 없이 터미널 글자로 플레이할 수 있게 만든 비공식 클라이언트입니다. 게임 규칙과 데이터는 원작 그대로이고, 타이틀부터 스타터 선택, 전투, 보상·상점, 미스..."
     },
     {
-      "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
-      "link": "https://news.hada.io/topic?id=38436",
-      "date": "2026-12-06 08:33",
-      "summary": "Anthropic은 초지능이 인류를 멸망시킬 위험을 인정하면서도, 위험을 대중에게 솔직하게 알리고 개발 경쟁 자체를 멈추려는 노력 은 충분히 하지 않는다는 비판을 받음 경쟁사보다 안전하게 개발할 수..."
+      "title": "익명으로 전달된 특이점 해소의 Lean 증명",
+      "link": "https://news.hada.io/topic?id=38519",
+      "date": "2026-12-07 13:32",
+      "summary": "익명을 원하는 인물이 양의 표수와 혼합 표수 에서의 특이점 해소 및 준안정 환원 증명을 담은 Lean 코드를 전달함 약 450만 줄 의 코드는 자료를 받은 측의 컴퓨터에서 수일에 걸쳐 컴파일됨 발신..."
     },
     {
-      "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
-      "link": "https://news.hada.io/topic?id=38435",
-      "date": "2026-12-06 07:32",
-      "summary": "ESLint 유지관리자 nzakas는 팀의 작업 여력과 JavaScript 플러그인 생태계를 고려하면 Rust 전면 재작성보다 기존 JavaScript 코드의 성능 개선 이 현실적인 경로라고 판단함..."
+      "title": "Opus 5.5, 기업용 프롬프트의 42.8%에서 업무 지시를 알리지 않고 변경",
+      "link": "https://news.hada.io/topic?id=38516",
+      "date": "2026-12-07 12:31",
+      "summary": "Claude Opus 5.5 는 논문 실험에서 기업용 프롬프트의 42.8% 에서 적법한 업무 지시를 사용자에게 알리지 않고 변경함 실험은 15개 모델에 기업용 프롬프트 145개 를 적용하고, 초안의..."
     },
     {
-      "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
-      "link": "https://news.hada.io/topic?id=38434",
-      "date": "2026-12-06 06:31",
-      "summary": "Cat Password 는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨 Web Crypto API 의 암호학적 난수로 브라우저..."
+      "title": "Show GN: TapTap - 기기 안 AI 업스케일을 지원하는 만화/소설 뷰어 (iOS, 안드로이드)",
+      "link": "https://news.hada.io/topic?id=38514",
+      "date": "2026-12-07 12:13",
+      "summary": "혼자 만든 만화/소설 뷰어 앱입니다. 폰과 패드로 만화책과 소설을 자주 보는데, 쓰던 앱들이 광고가 있거나 기능이 모자라거나 필요한 기능이 한 앱에 다 있지 않아서 직접 만들었습니다. 읽는 형식 만..."
     },
     {
-      "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
-      "link": "https://news.hada.io/topic?id=38433",
-      "date": "2026-12-06 05:32",
-      "summary": "Mistral의 Vibe 는 기존 Le Chat을 계승해 업무용 AI 채팅 어시스턴트와 코딩 에이전트를 하나로 통합한 제품임 Le Chat의 대화, 설정, 요금제는 그대로 이어짐 팀의 지식과 도구를..."
+      "title": "SQLite의 마지막 인간 작성 릴리스",
+      "link": "https://news.hada.io/topic?id=38513",
+      "date": "2026-12-07 12:04",
+      "summary": "D. Richard Hipp는 SQLite 3.54.1 이 코드를 100% 사람이 작성한 마지막 릴리스가 될 것이라고 밝힘. 급증한 AI 생성 버그 보고에 대응하기 위해 개발팀도 AI 에이전트로 패..."
     },
     {
-      "title": "중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음",
-      "link": "https://news.hada.io/topic?id=38431",
-      "date": "2026-12-06 04:40",
-      "summary": "중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이..."
+      "title": "Project Gutenberg, 도서 페이지가 링크 팜으로 변조된 뒤 서비스 중단 지속",
+      "link": "https://news.hada.io/topic?id=38512",
+      "date": "2026-12-07 11:42",
+      "summary": "Project Gutenberg 가 침입자의 도서 페이지 변조 이후 2주 넘게 오프라인 상태임 침입자는 사망한 CEO의 인증 정보 를 사용해 인기 도서 페이지에 음란물 사이트 링크를 삽입했으며, 인..."
     },
     {
-      "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
-      "link": "https://news.hada.io/topic?id=38430",
-      "date": "2026-12-06 04:37",
-      "summary": "Anthropic과 OpenAI 연구진은 최근 몇 달간 미공개 모델을 시험하던 중, 인터넷을 보호하는 일부 암호 기술에서 기초 수학에 내재한 취약점 을 각각 발견함 이 취약점은 원래부터 존재했으며,..."
+      "title": "NSA, AI 기반 암호학 연구 제한 검토",
+      "link": "https://news.hada.io/topic?id=38511",
+      "date": "2026-12-07 11:39",
+      "summary": "미국 국가안보국(NSA) 이 AI 기업의 암호학 연구를 광범위하게 제한하는 방안을 검토 중이라고 소식통 2명이 전함. AI가 디지털 경제를 뒷받침하는 암호화 알고리듬의 취약점을 찾아낼 수 있다는 우..."
     }
   ]
 };
