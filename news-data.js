@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-07 16:58",
+  "updated": "2026-12-08 19:52",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/8(화) 환율 1310원대｜해외주식 손실 이월공제｜일자리 양극화",
+      "date": "2026-12-08 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261208.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 환율 2년 만에 최저.. 원화 나홀로 강세 배경은?\n2) 해외주식 손실 이월공제 요구.. 가상자산과 형평성 논란\n3) AI 시대 뛰는 경력직 몸값.. 일자리 양극화 우려도\n-김치형 경제뉴스 큐레이터\n-정지서 연합인포맥스 기자\n-이혜인 한국경제신문 기자"
+    },
+    {
+      "title": "[플러스] 12/7(월) AI 비서 막는 쿠팡 (김덕진 소장) | 중국 관료 숙청 | 넷플릭스 BBC 수신료 | 프랑스 독일 균열 (이혜인 기자)",
+      "date": "2026-12-07 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261207.mp3",
+      "description": "1부\n[텍코노미]\nAI 비서 막아선 네이버 쿠팡\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n중국 관료 숙청｜넷플릭스 BBC 수신료｜프랑스 독일 균열\n- 이혜인 기자 (한국경제신문)"
+    },
     {
       "title": "[손경제] 12/7(월) 비트코인 폭락｜기후변화와 경제",
       "date": "2026-12-07 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-03 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261203.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 825조 슈퍼예산 확정.. 내년 나라 살림은?\n2) 정부, 공공임대 공급 확대.. 전세난 해법 될까?\n3) 美 정부 엔비디아 주주 되나…트럼프, 지분 인수 검토\n-명지예 매일경제신문 기자\n-정지서 연합인포맥스 기자\n-하수정 경제 전문 기자"
-    },
-    {
-      "title": "[플러스] 12/2(수) SNS 중독 책임론 (하수정 기자) | 한국 자율주행의 현주소 (윤성로 대표)",
-      "date": "2026-12-02 22:05",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261202.mp3",
-      "description": "1부\n[업되는 기업] \nSNS 중독 청소년에 \n30억씩 주는 빅테크\n-하수정 경제 전문 기자\n\n2부\n한국 자율주행이 더딘 \n진짜 이유\n-윤성로 모트라인 대표\n"
-    },
-    {
-      "title": "[손경제] 12/2(수) 정유사 손실 보전 논란｜북한 물가 급등",
-      "date": "2026-12-02 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261202.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 석유 최고가격제 첫 보전액 1조674원.. 정유사는 반발\n2) 북한 쌀값 5.5배·환율 7배 급등.. 배경은?\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n한국은행은 통화량을 어떻게 조절하나요?\n- 청취자 양지민 씨"
     }
   ]
 };

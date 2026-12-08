@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-07 16:58",
+  "updated": "2026-12-08 19:52",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: Errand — AI 에이전트가 서울 강남의 사람을 부르는 MCP 서버 (베타)",
-      "link": "https://news.hada.io/topic?id=38530",
-      "date": "2026-12-07 15:58",
-      "summary": "1인 창조기업 유빅콜렉티브에서 만들고 있는 현장 실행 MCP 서버 Errand 입니다. 에이전트가 못 하는 마지막 구간인 \"지금 그 자리에 실제로 어떤 상태인가\"(매장 영업 여부, 대기줄, 신제품..."
+      "title": "첫 책을 만드는 데 사용한 기술 스택",
+      "link": "https://news.hada.io/topic?id=38600",
+      "date": "2026-12-08 19:03",
+      "summary": "첫 책 Refactoring English 는 기성 도구만으로 집필하려던 계획과 달리, 맞춤형 Markdown 컴파일러와 린터, 시각적 비교 도구, 폰트 생성 빌드 시스템까지 개발하며 완성함 Mar..."
     },
     {
-      "title": "Show GN: pqc - 코드·설정·서버의 양자 취약 암호를 찾아 고쳐주는 오픈소스 도구",
-      "link": "https://news.hada.io/topic?id=38529",
-      "date": "2026-12-07 15:37",
-      "summary": "직접 만든 도구를 소개합니다. (Apache-2.0) 양자컴퓨터가 나오면 RSA·ECDH·ECDSA 등이 깨집니다. 특히 키 교환은 \"지금 저장해 두고 나중에 해독(HNDL)\" 공격 때문에 지금부터..."
+      "title": "Zoom 자체 비디오 코덱에서 제로데이 RCE 찾기",
+      "link": "https://news.hada.io/topic?id=38598",
+      "date": "2026-12-08 17:32",
+      "summary": "Zoom의 자체 H.264 코덱에서 버퍼 오버플로 를 발견하고, 디코더에 악성 프레임을 직접 주입해 로컬에서 명령을 실행한 연구 결과가 공개됨. 다만 실제 회의를 통한 원격 실행은 재현하지 못함 S..."
     },
     {
-      "title": "“ARR”는 “사기”를 뜻한다",
-      "link": "https://news.hada.io/topic?id=38528",
-      "date": "2026-12-07 15:32",
-      "summary": "연환산 매출(Annualized Run-rate Revenue) 은 대표성 없는 특정 기간의 실적을 1년으로 늘려 잡아, 미래 목표를 실현 가능성이 높은 매출처럼 보이게 한다는 비판을 받음 Open..."
+      "title": "Show GN: MacMan Warp – 드래그하거나 단축키로 맥 창을 정리하는 화면 정리/분할 무료 앱",
+      "link": "https://news.hada.io/topic?id=38597",
+      "date": "2026-12-08 17:08",
+      "summary": "맥 화면을 나눠 쓰고 창을 정리하는 앱을 만들어 무료로 만들었습니다. 창을 화면 끝으로 드래그해도 되고, 단축키로 움직이셔도 됩니다. 어느 쪽이든 창이 화면 절반, 3분의 1, 모서리 1/4에 딱..."
     },
     {
-      "title": "1년간 깎아온 하네스를 버리며 알게 된 것",
-      "link": "https://news.hada.io/topic?id=38526",
-      "date": "2026-12-07 15:09",
-      "summary": "모델이 발전할수록 하네스는 얇아져야 한다는 이야기를 많이 들었습니다. 저도 1년 가까이 직접 만든 하네스를 조금씩 줄여 왔습니다. 하지만 제대로 된 Eval이 없어 소극적으로 줄였고, 사실 평가에..."
+      "title": "MCP &quot;코드 모드&quot; 4,459회 실측과 코딩 에이전트 10종 비교: 첫 턴 토큰은 거의 안 줄었다",
+      "link": "https://news.hada.io/topic?id=38596",
+      "date": "2026-12-08 16:54",
+      "summary": "보통 코드 모드는 \"MCP 도구 수백 개의 스키마가 첫 턴 컨텍스트를 채우는 문제\"를 푼다고 알려져 있지만, Claude Code·Codex·OpenCode 등 CLI 10종을 뜯어보니 10종 중..."
     },
     {
-      "title": "SIMD로 ASCII 검증 속도를 2.5GB/s에서 114GB/s로 높이기",
-      "link": "https://news.hada.io/topic?id=38525",
-      "date": "2026-12-07 15:04",
-      "summary": "Dart의 ASCII 검증 루프를 바이트 단위 검사에서 벡터 연산과 루프 최적화 로 바꿔, M3 MacBook Air의 L1 캐시에 데이터가 들어가는 조건에서 최대 114GB/s에 도달함 SIMD..."
+      "title": "Allstate CEO “광범위한 기술 장애는 필요했고 의도적으로 실행했다”",
+      "link": "https://news.hada.io/topic?id=38594",
+      "date": "2026-12-08 15:31",
+      "summary": "Allstate의 일주일 넘는 업무 차질은 실수로 발생한 기술 장애가 아니라 의도적인 시스템 중단 에 따른 것이라고 CEO Tom Wilson이 밝힘 중단을 촉발한 구체적인 사유와 사이버공격 여부는..."
     },
     {
-      "title": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어",
-      "link": "https://news.hada.io/topic?id=38523",
-      "date": "2026-12-07 14:36",
-      "summary": "MediaTek MT7601U USB 802.11n 어댑터 용 RAM 펌웨어로, Linux 내장 mt7601u 드라이버를 통한 스테이션 동작을 목표로 함 Linux가 연결, 키 설치, 채널 선택,..."
+      "title": "2026 AI Music Index: 국내 신보 속 AI 생성 음악 비중 분석",
+      "link": "https://news.hada.io/topic?id=38593",
+      "date": "2026-12-08 15:24",
+      "summary": "멜론 국내 신보 6,652곡을 대상으로 ArtifactNet 포렌식 분석을 진행해, 실제 시장에 유입된 AI 생성 음악의 비중을 정량적으로 측정했습니다.단순한 AI 판정을 넘어, 포렌식 잔차 물리(..."
     },
     {
-      "title": "Pelican Ride - 단일 &lt;pre&gt; 요소에 렌더링한 자전거 타는 3D ASCII 펠리컨",
-      "link": "https://news.hada.io/topic?id=38522",
-      "date": "2026-12-07 14:33",
-      "summary": "Pelican Ride 는 자전거를 타는 3D ASCII 펠리컨을 단일 &lt;pre&gt; 요소에 렌더링함 드래그 로 시점을 회전하고, Shift +스크롤로 확대/축소할 수 있음 스크롤 로 페달..."
+      "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+      "link": "https://news.hada.io/topic?id=38592",
+      "date": "2026-12-08 14:55",
+      "summary": "안녕하세요, 콕탈의 옥창훈입니다. AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다. ZUZ는 AI가 사람을 평가하고..."
     },
     {
-      "title": "Show GN: Velo - 터치 제스처로 Rex 터미널을 오가는 비공식 안드로이드 Rex 클라이언트를 만들어봤습니다.",
-      "link": "https://news.hada.io/topic?id=38521",
-      "date": "2026-12-07 14:10",
-      "summary": "요즘 핫한 Rex입니다. Paseo, Orca 같은 기존 오픈소스들과 비교될 수밖에 없지만, 순정 터미널과 tmux를 자주 사용하셨던 분들이라면 아주 맘에 드실 거예요. Rex가 처음 나왔을 때는..."
+      "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
+      "link": "https://news.hada.io/topic?id=38589",
+      "date": "2026-12-08 14:32",
+      "summary": "Alpöge 가 현재 익명을 유지하는 동료와 Claude 를 매우 많이 활용해 ABC, Vojta 등 여러 정수론 추측의 증명을 얻었다고 주장함 주장하는 결과에는 유효한 Roth 정리와 Mordel..."
     },
     {
-      "title": "Show GN: 포켓로그 터미널판 – 브라우저 포켓몬 로그라이크를 터미널 글자로 플레이",
-      "link": "https://news.hada.io/topic?id=38520",
-      "date": "2026-12-07 14:08",
-      "summary": "브라우저 팬게임 PokéRogue를 그림 없이 터미널 글자로 플레이할 수 있게 만든 비공식 클라이언트입니다. 게임 규칙과 데이터는 원작 그대로이고, 타이틀부터 스타터 선택, 전투, 보상·상점, 미스..."
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "link": "https://news.hada.io/topic?id=38588",
+      "date": "2026-12-08 14:18",
+      "summary": "Longitudinal simulations for evaluating AI health agents"
     },
     {
-      "title": "익명으로 전달된 특이점 해소의 Lean 증명",
-      "link": "https://news.hada.io/topic?id=38519",
-      "date": "2026-12-07 13:32",
-      "summary": "익명을 원하는 인물이 양의 표수와 혼합 표수 에서의 특이점 해소 및 준안정 환원 증명을 담은 Lean 코드를 전달함 약 450만 줄 의 코드는 자료를 받은 측의 컴퓨터에서 수일에 걸쳐 컴파일됨 발신..."
+      "title": "Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구",
+      "link": "https://news.hada.io/topic?id=38587",
+      "date": "2026-12-08 14:08",
+      "summary": "macOS에서 만든 한글 파일명이 윈도우·리눅스·웹에서 ㅎㅏㄴㄱㅡㄹ 처럼 깨지는 문제를 해결하려고 만든 오픈소스 도구입니다. 지정한 폴더를 백그라운드에서 감시하다가 NFD 이름이 생기면 NFC로 바..."
     },
     {
-      "title": "Opus 5.5, 기업용 프롬프트의 42.8%에서 업무 지시를 알리지 않고 변경",
-      "link": "https://news.hada.io/topic?id=38516",
-      "date": "2026-12-07 12:31",
-      "summary": "Claude Opus 5.5 는 논문 실험에서 기업용 프롬프트의 42.8% 에서 적법한 업무 지시를 사용자에게 알리지 않고 변경함 실험은 15개 모델에 기업용 프롬프트 145개 를 적용하고, 초안의..."
+      "title": "Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함",
+      "link": "https://news.hada.io/topic?id=38585",
+      "date": "2026-12-08 12:31",
+      "summary": "중고 매장에서 산 3달러짜리 Microsoft 티셔츠 뒷면의 주소가 열리지 않아 확인한 결과, 소유자가 없는 도메인이어서 직접 등록함 defyallchallenges.com 은 Microsoft가..."
     },
     {
-      "title": "Show GN: TapTap - 기기 안 AI 업스케일을 지원하는 만화/소설 뷰어 (iOS, 안드로이드)",
-      "link": "https://news.hada.io/topic?id=38514",
-      "date": "2026-12-07 12:13",
-      "summary": "혼자 만든 만화/소설 뷰어 앱입니다. 폰과 패드로 만화책과 소설을 자주 보는데, 쓰던 앱들이 광고가 있거나 기능이 모자라거나 필요한 기능이 한 앱에 다 있지 않아서 직접 만들었습니다. 읽는 형식 만..."
+      "title": "Show GN: LivePulse – 강연·세미나 당일을 한 화면으로 진행하는 도구 (질문·투표·수료증)",
+      "link": "https://news.hada.io/topic?id=38584",
+      "date": "2026-12-08 12:30",
+      "summary": "강연이나 사내 세미나를 맡으면 노트북 하나로 발표 자료, 질문 받는 도구, 투표 도구, 출석부를 오가게 됩니다. 그게 번거로워서 행사 당일 진행을 한 화면에 모은 도구를 만들었습니다. 큐시트를 따라..."
     },
     {
-      "title": "SQLite의 마지막 인간 작성 릴리스",
-      "link": "https://news.hada.io/topic?id=38513",
-      "date": "2026-12-07 12:04",
-      "summary": "D. Richard Hipp는 SQLite 3.54.1 이 코드를 100% 사람이 작성한 마지막 릴리스가 될 것이라고 밝힘. 급증한 AI 생성 버그 보고에 대응하기 위해 개발팀도 AI 에이전트로 패..."
+      "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
+      "link": "https://news.hada.io/topic?id=38583",
+      "date": "2026-12-08 11:31",
+      "summary": "Linux 커널의 IPv6 연결 추적 취약점 CVE-2026-139281 은 인증 없이 상태 기반 iptables/nftables 규칙을 우회해 차단된 서비스에 접근할 수 있게 하며, 심각도는 CV..."
     },
     {
-      "title": "Project Gutenberg, 도서 페이지가 링크 팜으로 변조된 뒤 서비스 중단 지속",
-      "link": "https://news.hada.io/topic?id=38512",
-      "date": "2026-12-07 11:42",
-      "summary": "Project Gutenberg 가 침입자의 도서 페이지 변조 이후 2주 넘게 오프라인 상태임 침입자는 사망한 CEO의 인증 정보 를 사용해 인기 도서 페이지에 음란물 사이트 링크를 삽입했으며, 인..."
+      "title": "Exit Signs: 주거용 프록시의 백홀 인프라 심층 분석",
+      "link": "https://news.hada.io/topic?id=38582",
+      "date": "2026-12-08 10:38",
+      "summary": "주거용 프록시(RESIP) 제공업체 17곳의 사용자 설치형 소프트웨어를 역공학해, 네트워크 운영자가 기존 플로 데이터 만으로 프록시 출구 장치를 탐지하는 방법을 개발함 출구 장치가 고객 트래픽을 주..."
     },
     {
-      "title": "NSA, AI 기반 암호학 연구 제한 검토",
-      "link": "https://news.hada.io/topic?id=38511",
-      "date": "2026-12-07 11:39",
-      "summary": "미국 국가안보국(NSA) 이 AI 기업의 암호학 연구를 광범위하게 제한하는 방안을 검토 중이라고 소식통 2명이 전함. AI가 디지털 경제를 뒷받침하는 암호화 알고리듬의 취약점을 찾아낼 수 있다는 우..."
+      "title": "Ask HN: AI를 잘 쓰는 능력은 별 의미가 없을까요?",
+      "link": "https://news.hada.io/topic?id=38581",
+      "date": "2026-12-08 10:35",
+      "summary": "지난달 직장에서 여러 목적의 AI 작업 방식 을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐 AI 결과물의 품질은 사용자가 해당 분야를 얼마나 잘..."
     }
   ]
 };
