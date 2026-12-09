@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-08 19:52",
+  "updated": "2026-12-09 20:11",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/9(수) 중국 무역흑자｜中 엔비디아 칩 우회 수입｜소고기 가격 급등",
+      "date": "2026-12-09 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261209.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 中 무역흑자 신기록 눈앞.. 내수 침체는 여전\n2) 中 엔비디아 칩 우회 수입.. 동남아 막히자 유럽으로\n3) 한우 가격 5년 만에 최고.. 수입산도 동반 상승\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한경제]\n캐시백 포인트 회사는 어떻게 돈을 버나요?\n-청취자 박서범 씨\n\n◈ 방송시간: 평일 아침 08시 30분 ~ 08시 56분"
+    },
+    {
+      "title": "[플러스] 12/8(화) 암 치료의 새로운 공식 - 박현우 교수 (연세대 생화학과)",
+      "date": "2026-12-08 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261208.mp3",
+      "description": "1,2부\n암 치료 새 공식\n전이 막아야 산다\n- 박현우 교수 (연세대 생화학과)"
+    },
     {
       "title": "[손경제] 12/8(화) 환율 1310원대｜해외주식 손실 이월공제｜일자리 양극화",
       "date": "2026-12-08 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-04 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261204.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 유진그룹, 다올투자증권 인수.. 일반주주 차별 논란\n2) 코인거래소 지분 20% 제한 추진.. 위헌 논란\n3) 19년 만에 최저 원·엔 환율.. 엔저 배경은?\n4) AI 쇼핑 비서 '피클'.. 엇갈린 유통업계 대응\n-이재연 한겨레신문 기자\n-조미현 한국경제신문 기자\n-이희수 매일경제신문 기자"
-    },
-    {
-      "title": "[플러스] 12/3(목) 베트남 재벌이 전기차에 전재산 건 이유 - 고영경 연구교수 (연세대 디지털 통상 연구센터)",
-      "date": "2026-12-03 22:05",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261203.mp3",
-      "description": "1,2부\n베트남 재벌이 \n전기차에 전재산 건 이유 \n- 고영경 연구교수 (연세대 디지털 통상 연구센터)"
-    },
-    {
-      "title": "[손경제] 12/3(목) 825조 슈퍼예산｜공공매입임대 확대｜美 정부 엔비디아",
-      "date": "2026-12-03 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261203.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 825조 슈퍼예산 확정.. 내년 나라 살림은?\n2) 정부, 공공임대 공급 확대.. 전세난 해법 될까?\n3) 美 정부 엔비디아 주주 되나…트럼프, 지분 인수 검토\n-명지예 매일경제신문 기자\n-정지서 연합인포맥스 기자\n-하수정 경제 전문 기자"
     }
   ]
 };
