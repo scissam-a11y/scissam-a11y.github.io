@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-09 20:11",
+  "updated": "2026-12-10 23:23",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/10(목) 美 기준금리 0.25%p 인상｜2차 차이나 쇼크 우려｜앤트로픽 AI 암호 해독 금지",
+      "date": "2026-12-10 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261210.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 美 기준금리 0.25%p 인상.. 내년 추가 인상 전망\n2) 중국 수출 공세에 선진국 비상.. 2차 차이나 쇼크?\n3) 앤트로픽, AI로 암호 해독 연구 금지.. 실효성은?\n-하수정 경제 전문 기자\n-명지예 매일경제신문 기자\n-라예진 이코노미스트 기자"
+    },
+    {
+      "title": "[플러스] 12/9(수) 솔리다임 美 60조 투자 멈춘 이유 (하수정 기자)｜아우디의 추락 (권용주 교수)",
+      "date": "2026-12-09 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261209.mp3",
+      "description": "1부\n[업되는기업]\n솔리다임 60조 투자 멈춰선 이유\n-하수정 경제 전문 기자\n\n2부\nBMW 추격하던 아우디, 왜 밀려났나?\n-권용주 교수 (국민대)"
+    },
     {
       "title": "[손경제] 12/9(수) 중국 무역흑자｜中 엔비디아 칩 우회 수입｜소고기 가격 급등",
       "date": "2026-12-09 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-04 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261204.mp3",
       "description": "1,2부\n흑자내고도 무너진 건설사\n한국 부동산 금융의 함정\n-박선영 동국대 교수"
-    },
-    {
-      "title": "커피타임 - 전국 매출 3등인데 직원이 더 잘 법니다",
-      "date": "2026-12-04 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1205.mp3",
-      "description": "커피타임 - 전국 매출 3등인데 직원이 더 잘 법니다"
-    },
-    {
-      "title": "[손경제] 12/4(금) 다올투자증권 매각｜코인거래소 지분 제한｜19년 만의 엔저｜AI 쇼핑 비서 경쟁",
-      "date": "2026-12-04 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261204.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 유진그룹, 다올투자증권 인수.. 일반주주 차별 논란\n2) 코인거래소 지분 20% 제한 추진.. 위헌 논란\n3) 19년 만에 최저 원·엔 환율.. 엔저 배경은?\n4) AI 쇼핑 비서 '피클'.. 엇갈린 유통업계 대응\n-이재연 한겨레신문 기자\n-조미현 한국경제신문 기자\n-이희수 매일경제신문 기자"
     }
   ]
 };
