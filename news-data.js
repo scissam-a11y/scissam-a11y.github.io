@@ -1,7 +1,25 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-10 23:23",
+  "updated": "2026-12-11 23:58",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트",
+      "date": "2026-12-11 21:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1212.mp3",
+      "description": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트"
+    },
+    {
+      "title": "[손경제] 12/11(금) 반도체발 경상수지 흑자｜LH 미분양 매입 확대｜AI 개발사 매출 성장 둔화",
+      "date": "2026-12-11 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261211.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) '반도체 호황'에 이례적 경상흑자…한은 \"기업저축 주목\"\n2) LH 미분양 매입 확대·주담대 규제 강화.. 영향은?\n3) AI 사용량 급증에도 매출 성장 둔화.. 배경은?\n-이재연 한겨레신문 기자\n-이희수 매일경제신문 기자\n-조미현 한국경제신문 기자"
+    },
+    {
+      "title": "[플러스] 12/10(목) 미국 증시 100년사 지금은 어느 구간일까? - 김학균 신영증권 리서치센터장",
+      "date": "2026-12-10 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261210.mp3",
+      "description": "1,2부\n미국 증시 100년사 \n지금은 어느 구간일까? \n- 김학균 신영증권 리서치센터장"
+    },
     {
       "title": "[손경제] 12/10(목) 美 기준금리 0.25%p 인상｜2차 차이나 쇼크 우려｜앤트로픽 AI 암호 해독 금지",
       "date": "2026-12-10 08:30",
@@ -43,24 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-07 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261207.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) ‘AI 공포’에 비트코인 일주일 새 30% 폭락\n2) 12월인데 반바지 특수.. 기후위기의 경제적 비용은\n-조미현 한국경제신문 기자\n-김근희 머니투데이신문 기자\n\n[친절한 경제]\n경기가 좋고 나쁨을 판단하는 기준은 뭔가요?\n-청취자 문 철 씨"
-    },
-    {
-      "title": "[플러스] 12/6(일) K-반도체 다음은 K-전기- 권효재 대표 (코르 산업전략연구원)",
-      "date": "2026-12-06 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261206.mp3",
-      "description": "1,2부\nK-반도체 다음은 K-전기\n- 권효재 대표 (코르 산업전략연구원)"
-    },
-    {
-      "title": "[플러스] 12/5(토) 빅테크 CEO들은 다릅니다 - 박정호 명지대 교수",
-      "date": "2026-12-05 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261205.mp3",
-      "description": "1,2부\n[역시나 박정호]\n빅테크 CEO들은 \n다릅니다\n-박정호 명지대 교수"
-    },
-    {
-      "title": "[플러스] 12/4(금) 흑자 내고도 무너진 건설사 - 박선영 교수 (동국대)",
-      "date": "2026-12-04 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261204.mp3",
-      "description": "1,2부\n흑자내고도 무너진 건설사\n한국 부동산 금융의 함정\n-박선영 동국대 교수"
     }
   ]
 };
