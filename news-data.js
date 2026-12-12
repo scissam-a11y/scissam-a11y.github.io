@@ -1,7 +1,13 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-11 23:58",
+  "updated": "2026-12-12 23:43",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[플러스] 12/11(금)",
+      "date": "2026-12-11 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
+      "description": " "
+    },
     {
       "title": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트",
       "date": "2026-12-11 21:00",
@@ -55,12 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-07 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261207.mp3",
       "description": "1부\n[텍코노미]\nAI 비서 막아선 네이버 쿠팡\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n중국 관료 숙청｜넷플릭스 BBC 수신료｜프랑스 독일 균열\n- 이혜인 기자 (한국경제신문)"
-    },
-    {
-      "title": "[손경제] 12/7(월) 비트코인 폭락｜기후변화와 경제",
-      "date": "2026-12-07 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261207.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) ‘AI 공포’에 비트코인 일주일 새 30% 폭락\n2) 12월인데 반바지 특수.. 기후위기의 경제적 비용은\n-조미현 한국경제신문 기자\n-김근희 머니투데이신문 기자\n\n[친절한 경제]\n경기가 좋고 나쁨을 판단하는 기준은 뭔가요?\n-청취자 문 철 씨"
     }
   ]
 };

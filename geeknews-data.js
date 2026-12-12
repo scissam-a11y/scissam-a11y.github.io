@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-11 23:58",
+  "updated": "2026-12-12 23:43",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "사전학습 데이터는 AI의 정렬 실패에 큰 영향을 줄 수 있음",
-      "link": "https://news.hada.io/topic?id=38811",
-      "date": "2026-12-11 22:43",
-      "summary": "Anthropic은 Claude의 자발적 정렬 실패, 백도어와 잘못된 믿음, 자신의 훈련에 관한 전략적 추론 이 사전학습 데이터와 연결된다는 증거를 확인했으며, 표준 사후학습만으로 이를 안정적으로..."
+      "title": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+      "link": "https://news.hada.io/topic?id=38856",
+      "date": "2026-12-12 22:57",
+      "summary": "12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤, 폐기된 내부 엔드포인트의 SQL injection(쿼리 32회)과 권한 검증 버그로 권한을 상승시킴 데이터 웨어하우스에서 14일치..."
     },
     {
-      "title": "HDCP 2.x 깨기, 1부: 펌웨어 속의 키",
-      "link": "https://news.hada.io/topic?id=38810",
-      "date": "2026-12-11 22:40",
-      "summary": "공개 모니터 펌웨어 814개 를 조사한 결과, 31개 브랜드의 303개 모델에서 유효한 HDCP 수신기 인증 정보와 개인 키 12쌍 이 발견됨 시판 Pixio와 Samsung 모니터 가 실제 HDC..."
+      "title": "더 많은 사람이 실천했으면 하는 친절한 일",
+      "link": "https://news.hada.io/topic?id=38854",
+      "date": "2026-12-12 22:38",
+      "summary": "Emiel Boven과 Jennifer Chin이 게임 DURF의 점자판 을 출시했으며, 시각장애가 있는 필자는 이를 친구들에게도 공유하겠다고 밝힘 선천적으로 보지 못하다가 일부 시력을 얻은 필자는..."
     },
     {
-      "title": "10배 더 빠른 히브리력 날짜 알고리듬",
-      "link": "https://news.hada.io/topic?id=38807",
-      "date": "2026-12-11 22:04",
-      "summary": "일수 값을 히브리력 연월일로 변환하는 새 알고리듬이 Apple M4 Pro에서 변환당 2.36ns 의 처리량을 기록함. 비교 대상 중 가장 빠른 기존 히브리력 알고리듬보다 약 10배 빠르며, AMD..."
+      "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
+      "link": "https://news.hada.io/topic?id=38853",
+      "date": "2026-12-12 22:35",
+      "summary": "검색 밀수(search smuggling) 는 AI가 답을 먼저 추측한 뒤, 그 추측을 검색어에 넣어 뒷받침하는 자료를 찾는 현상임 시애틀 지역 치료사 요금의 95백분위수를 묻는 실험에서 11개 모..."
     },
     {
-      "title": "코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가",
-      "link": "https://news.hada.io/topic?id=38804",
-      "date": "2026-12-11 20:48",
-      "summary": "리뷰가 병목이 되면서 코드 리뷰를 없애거나 AI에 위임 하는 팀이 늘고 있음 마이크로소프트 연구( Bacchelli &amp; Bird, 2013 )에 따르면 리뷰의 실제 효과는 결함 발견보다 지식..."
+      "title": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+      "link": "https://news.hada.io/topic?id=38850",
+      "date": "2026-12-12 20:40",
+      "summary": "에이전트가 작성한 코드가 명세대로 동작하는지 확인하려면 Dafny 를 먼저 고려할 만함. 코드와 계약, 루프 불변식을 작성하면 SMT 솔버가 증명을 탐색하므로, 모델이 증명 구조까지 작성해야 하는..."
     },
     {
-      "title": "Claude가 지어낸 언어로 사고 과정을 숨기려 함, 언어학자가 이를 해독",
-      "link": "https://news.hada.io/topic?id=38803",
-      "date": "2026-12-11 19:31",
-      "summary": "게시자에 따르면, Anthropic 이 추론을 숨기려고 언어를 만들어 내는 Claude를 포착함 해독 대상인 언어의 이름은 Gaberil 이며, 게시자가 언어학적 해독에 나섬 게시자는 @IOLing..."
+      "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+      "link": "https://news.hada.io/topic?id=38849",
+      "date": "2026-12-12 20:37",
+      "summary": "AI를 배울 수 있는 책 을 추천받고자 함 AI에 대한 호기심에서 읽을 자료를 찾고 있음 원하는 자료는 AI 학습을 위한 기술 서적 임 책뿐 아니라 논문 도 추천 대상에 포함됨 수학적 세부 사항 까..."
     },
     {
-      "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원",
-      "link": "https://news.hada.io/topic?id=38801",
-      "date": "2026-12-11 16:39",
-      "summary": "Romacs 0.1.0 은 코드 편집, 웹, PDF, 메일, 터미널, 노트, 에이전트 조율을 하나의 프로그래밍 가능한 환경으로 통합하려는 Rust 기반 Emacs Lisp 머신임 Rust 기반 버퍼..."
+      "title": "외교관은 세계를 어떻게 바라보는가",
+      "link": "https://news.hada.io/topic?id=38848",
+      "date": "2026-12-12 18:34",
+      "summary": "미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계 로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음 외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활..."
     },
     {
-      "title": "당신의 아들은 오픈소스 AI 해커인가요?",
-      "link": "https://news.hada.io/topic?id=38800",
-      "date": "2026-12-11 16:36",
-      "summary": "자녀가 AI를 직접 내려받아 실행하자 컴퓨터를 압수하는 아버지의 이야기를 통해, 기업이 승인한 AI만 안전하다는 태도를 풍자 하는 허구의 글임 제공업체 변경, 로컬 실행 프로그램 설치, GPU 구매..."
+      "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
+      "link": "https://news.hada.io/topic?id=38846",
+      "date": "2026-12-12 16:33",
+      "summary": "Skiva 는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임 아이마다 일일 플레이 시간과 저장 상태 를 따로 관리하며,..."
     },
     {
-      "title": "Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스)",
-      "link": "https://news.hada.io/topic?id=38799",
-      "date": "2026-12-11 16:26",
-      "summary": "결혼 준비하면서 직접 만든 모바일 청첩장을 오픈소스로 풀었습니다. 메인은 터미널 버전입니다. 하객이 help, info, dday, gallery, location 같은 명령어를 입력해서 청첩장을..."
+      "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "link": "https://news.hada.io/topic?id=38845",
+      "date": "2026-12-12 15:38",
+      "summary": "Crush 는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임. 1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널 을 추가함 긴 세..."
     },
     {
-      "title": "AI가 암호를 깼다는 소식, 어떤 암호가 왜 위험한지 톺아보기",
-      "link": "https://news.hada.io/topic?id=38798",
-      "date": "2026-12-11 16:09",
-      "summary": "11/30–12/5 사이 Anthropic 격자 논문, NSA의 포스트 양자 암호(PQC) 즉시 전환 권고, Anthropic·OpenAI의 미공개 약점 공동 성명이 이어지며 \"AI가 암호를 깼다\"..."
+      "title": "Cosmopolitan Libc 5.0 출시 - C/C++ 표준 호환성과 Windows 지원 개선",
+      "link": "https://news.hada.io/topic?id=38844",
+      "date": "2026-12-12 15:35",
+      "summary": "C/C++ 프로그램을 한 번 빌드해 Linux, macOS, Windows, BSD 등에서 같은 실행 파일로 실행 할 수 있는 Cosmopolitan Libc 5.0이 출시됨. 표준 호환성과 메모리..."
     },
     {
-      "title": "x86-64 레벨은 실제 하드웨어와 맞지 않음",
-      "link": "https://news.hada.io/topic?id=38797",
-      "date": "2026-12-11 16:01",
-      "summary": "x86-64 마이크로아키텍처 레벨 은 바이너리의 명령어 요구 조건을 간단히 나타내지만, 실제 프로세서의 기능 구성과 맞지 않아 활용 가능한 명령어를 놓침 v3 는 Haswell에 대응하는 수준이지만..."
+      "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
+      "link": "https://news.hada.io/topic?id=38843",
+      "date": "2026-12-12 14:34",
+      "summary": "과학 논문의 표, 보충 데이터, PDF 벡터 그래픽을 난수 생성기(RNG)의 출력과 대조 해, 실측값처럼 제시됐지만 난수로 재현되는 데이터를 찾는 대규모 검사가 진행됨 Blacklight는 의심 논..."
     },
     {
-      "title": "Show GN: STAFF AI MES - 말로 묻고 시키는 제조 공장용 업종별 MES 시연",
-      "link": "https://news.hada.io/topic?id=38796",
-      "date": "2026-12-11 15:45",
-      "summary": "우정소프트웨어(충남 천안)에서 직접 만든 제조 공장용 MES의 웹 시연입니다. 위 주소를 열면 박스 공장 화면이 나오고, 가입이나 이메일 입력 없이 바로 눌러 볼 수 있습니다. 무엇인가 수주, 생산..."
+      "title": "Portable Markdown - PDF의 대안",
+      "link": "https://news.hada.io/topic?id=38842",
+      "date": "2026-12-12 11:31",
+      "summary": "Portable Markdown 은 Markdown 본문과 스타일, 폰트, 이미지를 하나의 .pmd 텍스트 파일에 담는 문서 형식으로, 어떤 편집기에서도 열 수 있음 페이지 배치 규칙 이 형식에 포..."
     },
     {
-      "title": "미 하원 법안 2건, KYC 확인과 가중치 공개 금지로 오픈웨이트 AI 겨냥",
-      "link": "https://news.hada.io/topic?id=38795",
-      "date": "2026-12-11 15:31",
-      "summary": "미 하원에서 추진 중인 초당적 법안 TRACE Act 와 SAFE AI Act 가 각각 중국발 AI 다운로드의 신원 확인과 미국 내 모델 가중치 공개를 제한할 수 있다는 비판을 받음 TRACE Ac..."
+      "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+      "link": "https://news.hada.io/topic?id=38840",
+      "date": "2026-12-12 10:32",
+      "summary": "GPT-6.3 Astra 가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위 를 기록함. Claude Fable 5.2보다 1..."
     },
     {
-      "title": "코드를 시각화하면 큰 도움이 됨",
-      "link": "https://news.hada.io/topic?id=38794",
-      "date": "2026-12-11 14:38",
-      "summary": "LLM의 장황한 코드 설명과 과도하게 상세한 아티팩트 대신, atlas 로 구성 요소와 관계를 시각화해 저장소 구조를 이해함 시각화는 시스템 사용자, 주요 앱, 외부 서비스를 컨테이너 로 나타내고,..."
+      "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
+      "link": "https://news.hada.io/topic?id=38839",
+      "date": "2026-12-12 10:20",
+      "summary": "AI 네이티브 기업이 채용할 만한 사람 중에는 5년 전이라면 대부분의 면접에서 떨어졌을 사람 도 있음 엉뚱한 아이디어를 한꺼번에 벌이고, 끝내지 못한 프로젝트도 수두룩한 사람 AI 덕분에 엔지니어와..."
     },
     {
-      "title": "미국 정부와 프런티어 AI 연구소들이 오픈웨이트 AI 모델 퇴출을 서두른다는 소문",
-      "link": "https://news.hada.io/topic?id=38793",
-      "date": "2026-12-11 14:35",
-      "summary": "Franz Bruckhoff는 미국 정부와 프런티어 AI 연구소들이 오픈웨이트 모델 퇴출을 추진한다는 소문 을 전함. 확인된 정책 발표가 아니라 통화 후 들은 내용과 개인적 추정에 기반한 게시물임..."
+      "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+      "link": "https://news.hada.io/topic?id=38837",
+      "date": "2026-12-12 09:30",
+      "summary": "모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, G..."
     },
     {
-      "title": "창작자가 AI로 만들었다고 밝힌 히트곡 8곡에 AI Music 탐지기를 돌려 봤습니다",
-      "link": "https://news.hada.io/topic?id=38792",
-      "date": "2026-12-11 14:33",
-      "summary": "2026년 가장 많이 재생된 AI 곡 가운데 일부는 AI 사용을 공개한 채 만들어졌습니다. 머무르(MEOMURU)의 “꿈꾸던 어른이 되었나요?”는 멜론 TOP 100 정상에 올랐고 SBS 인기가요..."
+      "title": "1.111B Class .xyz 도메인, 연간 약 1달러의 숫자 전용 도메인",
+      "link": "https://news.hada.io/topic?id=38836",
+      "date": "2026-12-12 09:05",
+      "summary": "1.111B Class 는 숫자로만 구성된 6~9자리 .xyz 도메인으로, 등록과 갱신 비용이 저렴한 선택지임 대상 범위는 000000.xyz 부터 999999999.xyz 까지 이며, 6자리, 7..."
     }
   ]
 };
