@@ -1,7 +1,13 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-12 23:43",
+  "updated": "2026-12-13 22:19",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[플러스] 12/12(토) 앤트로픽의 선언, 우린 AI가 두렵다 - 박정호 명지대 교수",
+      "date": "2026-12-12 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/MBCURISORI_20261212.mp3",
+      "description": "1,2부\n[역시나 박정호]\n앤트로픽의 선언\n우린 AI가 두렵다\n-박정호 교수 (명지대)"
+    },
     {
       "title": "[플러스] 12/11(금)",
       "date": "2026-12-11 22:00",
@@ -55,12 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-08 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261208.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 환율 2년 만에 최저.. 원화 나홀로 강세 배경은?\n2) 해외주식 손실 이월공제 요구.. 가상자산과 형평성 논란\n3) AI 시대 뛰는 경력직 몸값.. 일자리 양극화 우려도\n-김치형 경제뉴스 큐레이터\n-정지서 연합인포맥스 기자\n-이혜인 한국경제신문 기자"
-    },
-    {
-      "title": "[플러스] 12/7(월) AI 비서 막는 쿠팡 (김덕진 소장) | 중국 관료 숙청 | 넷플릭스 BBC 수신료 | 프랑스 독일 균열 (이혜인 기자)",
-      "date": "2026-12-07 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261207.mp3",
-      "description": "1부\n[텍코노미]\nAI 비서 막아선 네이버 쿠팡\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n중국 관료 숙청｜넷플릭스 BBC 수신료｜프랑스 독일 균열\n- 이혜인 기자 (한국경제신문)"
     }
   ]
 };

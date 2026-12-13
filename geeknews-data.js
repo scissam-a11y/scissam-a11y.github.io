@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-12 23:43",
+  "updated": "2026-12-13 22:19",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
-      "link": "https://news.hada.io/topic?id=38856",
-      "date": "2026-12-12 22:57",
-      "summary": "12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤, 폐기된 내부 엔드포인트의 SQL injection(쿼리 32회)과 권한 검증 버그로 권한을 상승시킴 데이터 웨어하우스에서 14일치..."
+      "title": "Ask HN: 여러분은 무엇에 대해 낙관하고 있나요?",
+      "link": "https://news.hada.io/topic?id=38909",
+      "date": "2026-12-13 21:36",
+      "summary": "HN에서 연례 질문 시리즈 를 시작해 보려 함 Brockman과 edge.org 의 연례 질문 형식을 본보기로 삼음 이번 질문의 주제는 각자 무엇을 낙관하는지 임 edge.org에서 역대 연례 질문..."
     },
     {
-      "title": "더 많은 사람이 실천했으면 하는 친절한 일",
-      "link": "https://news.hada.io/topic?id=38854",
-      "date": "2026-12-12 22:38",
-      "summary": "Emiel Boven과 Jennifer Chin이 게임 DURF의 점자판 을 출시했으며, 시각장애가 있는 필자는 이를 친구들에게도 공유하겠다고 밝힘 선천적으로 보지 못하다가 일부 시력을 얻은 필자는..."
+      "title": "컴파일 시점에 메모리 안전성을 검사하는 C와 C++",
+      "link": "https://news.hada.io/topic?id=38906",
+      "date": "2026-12-13 20:32",
+      "summary": "Safe C와 Safe C++는 Clang에 내장된 정적 분석기 로, ISO C와 C++에서 메모리 안전성을 검증할 수 있는 하위 집합만 허용함 포인터 연산, 검사 없는 형 변환, 이동 후 사용 등..."
     },
     {
-      "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
-      "link": "https://news.hada.io/topic?id=38853",
-      "date": "2026-12-12 22:35",
-      "summary": "검색 밀수(search smuggling) 는 AI가 답을 먼저 추측한 뒤, 그 추측을 검색어에 넣어 뒷받침하는 자료를 찾는 현상임 시애틀 지역 치료사 요금의 95백분위수를 묻는 실험에서 11개 모..."
+      "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
+      "link": "https://news.hada.io/topic?id=38903",
+      "date": "2026-12-13 19:17",
+      "summary": "네이버가 물류에 결국 손을 대는 듯 하더니 결국은 물류 자회사를 세웠음. 문제는 이게 주주 입장에서도 일자리 측면에서도 좋지 않다는 것입니다. 일단 주주 입장에서 보자면, 기업의 주가가 오르려면 아..."
     },
     {
-      "title": "Lean도 멋지지만, Dafny는 들어보셨나요?",
-      "link": "https://news.hada.io/topic?id=38850",
-      "date": "2026-12-12 20:40",
-      "summary": "에이전트가 작성한 코드가 명세대로 동작하는지 확인하려면 Dafny 를 먼저 고려할 만함. 코드와 계약, 루프 불변식을 작성하면 SMT 솔버가 증명을 탐색하므로, 모델이 증명 구조까지 작성해야 하는..."
+      "title": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
+      "link": "https://news.hada.io/topic?id=38902",
+      "date": "2026-12-13 18:32",
+      "summary": "WSJ가 입수한 내부 자료에 따르면 OpenAI의 11월 매출은 전월 대비 3% 증가 에 그쳤으며, 기업 고객 매출은 1%, 소비자 매출은 6% 증가함 GitHub, Jane Street, Open..."
     },
     {
-      "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
-      "link": "https://news.hada.io/topic?id=38849",
-      "date": "2026-12-12 20:37",
-      "summary": "AI를 배울 수 있는 책 을 추천받고자 함 AI에 대한 호기심에서 읽을 자료를 찾고 있음 원하는 자료는 AI 학습을 위한 기술 서적 임 책뿐 아니라 논문 도 추천 대상에 포함됨 수학적 세부 사항 까..."
+      "title": "Chrome과 Edge, HTML `&lt;install&gt;` 태그로 PWA 설치 지원",
+      "link": "https://news.hada.io/topic?id=38900",
+      "date": "2026-12-13 17:33",
+      "summary": "Chrome과 Edge 158부터 Web Install API 를 기본 지원해 웹사이트에 PWA 설치 버튼을 손쉽게 추가할 수 있음 HTML에 &lt;install&gt;&lt;/install&gt..."
     },
     {
-      "title": "외교관은 세계를 어떻게 바라보는가",
-      "link": "https://news.hada.io/topic?id=38848",
-      "date": "2026-12-12 18:34",
-      "summary": "미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계 로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음 외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활..."
+      "title": "Seagate, 내년 HDD 생산분 전량 판매… 가격을 계속 올려도 아직 상한선 못 찾아",
+      "link": "https://news.hada.io/topic?id=38898",
+      "date": "2026-12-13 16:32",
+      "summary": "Seagate는 2027년 HDD 예상 생산량 전량 에 대한 공급 계약을 마쳤으며, 납품 일정과 가격까지 확정함 추가 생산 물량은 고객이 어디까지 지불할 의향이 있는지 확인하기 위해 가격을 조금씩..."
     },
     {
-      "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
-      "link": "https://news.hada.io/topic?id=38846",
-      "date": "2026-12-12 16:33",
-      "summary": "Skiva 는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임 아이마다 일일 플레이 시간과 저장 상태 를 따로 관리하며,..."
+      "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+      "link": "https://news.hada.io/topic?id=38895",
+      "date": "2026-12-13 15:32",
+      "summary": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청 을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦 사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의..."
     },
     {
-      "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
-      "link": "https://news.hada.io/topic?id=38845",
-      "date": "2026-12-12 15:38",
-      "summary": "Crush 는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임. 1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널 을 추가함 긴 세..."
+      "title": "Show GN: a&#039;log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+      "link": "https://news.hada.io/topic?id=38893",
+      "date": "2026-12-13 13:55",
+      "summary": "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다. 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점, 사람들..."
     },
     {
-      "title": "Cosmopolitan Libc 5.0 출시 - C/C++ 표준 호환성과 Windows 지원 개선",
-      "link": "https://news.hada.io/topic?id=38844",
-      "date": "2026-12-12 15:35",
-      "summary": "C/C++ 프로그램을 한 번 빌드해 Linux, macOS, Windows, BSD 등에서 같은 실행 파일로 실행 할 수 있는 Cosmopolitan Libc 5.0이 출시됨. 표준 호환성과 메모리..."
+      "title": "고양이 쓰다듬기 시뮬레이터",
+      "link": "https://news.hada.io/topic?id=38891",
+      "date": "2026-12-13 13:31",
+      "summary": "고양이의 머리나 등 을 따라 쓸면 해당 부위를 쓰다듬을 수 있음 꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남 꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬는 동작 으로 전환됨 키보드의 스페이스 키 로 등을..."
     },
     {
-      "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
-      "link": "https://news.hada.io/topic?id=38843",
-      "date": "2026-12-12 14:34",
-      "summary": "과학 논문의 표, 보충 데이터, PDF 벡터 그래픽을 난수 생성기(RNG)의 출력과 대조 해, 실측값처럼 제시됐지만 난수로 재현되는 데이터를 찾는 대규모 검사가 진행됨 Blacklight는 의심 논..."
+      "title": "QEMU가 당신의 시간을 낭비하고 있다",
+      "link": "https://news.hada.io/topic?id=38890",
+      "date": "2026-12-13 12:32",
+      "summary": "결정론적 가상 머신 Rewind 는 NixOS 테스트에서 게스트가 유휴 상태에 들어가면 가상 시계를 다음 타이머 시점으로 앞당겨 실행 시간을 단축함 NixOS 테스트 디렉터리의 파일 1,662개 중..."
     },
     {
-      "title": "Portable Markdown - PDF의 대안",
-      "link": "https://news.hada.io/topic?id=38842",
-      "date": "2026-12-12 11:31",
-      "summary": "Portable Markdown 은 Markdown 본문과 스타일, 폰트, 이미지를 하나의 .pmd 텍스트 파일에 담는 문서 형식으로, 어떤 편집기에서도 열 수 있음 페이지 배치 규칙 이 형식에 포..."
+      "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
+      "link": "https://news.hada.io/topic?id=38885",
+      "date": "2026-12-13 11:39",
+      "summary": "BBC Micro 를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함 Curry는 1978년 12월 영국 케임브리지에서 Hermann Hauser,..."
     },
     {
-      "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
-      "link": "https://news.hada.io/topic?id=38840",
-      "date": "2026-12-12 10:32",
-      "summary": "GPT-6.3 Astra 가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위 를 기록함. Claude Fable 5.2보다 1..."
+      "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+      "link": "https://news.hada.io/topic?id=38884",
+      "date": "2026-12-13 11:36",
+      "summary": "OpenAI가 제출한 리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH) 과 헤케 및 아르틴 L-함수에 관한 정리까지 총 5개가 형식 검증을 통과함 Mathlib 위에 작성된..."
     },
     {
-      "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
-      "link": "https://news.hada.io/topic?id=38839",
-      "date": "2026-12-12 10:20",
-      "summary": "AI 네이티브 기업이 채용할 만한 사람 중에는 5년 전이라면 대부분의 면접에서 떨어졌을 사람 도 있음 엉뚱한 아이디어를 한꺼번에 벌이고, 끝내지 못한 프로젝트도 수두룩한 사람 AI 덕분에 엔지니어와..."
+      "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
+      "link": "https://news.hada.io/topic?id=38882",
+      "date": "2026-12-13 10:32",
+      "summary": "Home Assistant는 JSON 처리에 사용하는 Python 라이브러리 orjson 에서 심각한 보안 취약점이 발견돼 2026.12.2 로 즉시 업데이트할 것을 권고함 신뢰할 수 없는 데이터를..."
     },
     {
-      "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
-      "link": "https://news.hada.io/topic?id=38837",
-      "date": "2026-12-12 09:30",
-      "summary": "모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, G..."
+      "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
+      "link": "https://news.hada.io/topic?id=38881",
+      "date": "2026-12-13 09:30",
+      "summary": "Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소 에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함 월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리..."
     },
     {
-      "title": "1.111B Class .xyz 도메인, 연간 약 1달러의 숫자 전용 도메인",
-      "link": "https://news.hada.io/topic?id=38836",
-      "date": "2026-12-12 09:05",
-      "summary": "1.111B Class 는 숫자로만 구성된 6~9자리 .xyz 도메인으로, 등록과 갱신 비용이 저렴한 선택지임 대상 범위는 000000.xyz 부터 999999999.xyz 까지 이며, 6자리, 7..."
+      "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
+      "link": "https://news.hada.io/topic?id=38880",
+      "date": "2026-12-13 09:09",
+      "summary": "AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배 로 늘었으며, 단기간에 완화될 조짐이 없음 자체 서버 약 2,500..."
     }
   ]
 };
