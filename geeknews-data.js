@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-13 22:19",
+  "updated": "2026-12-14 22:57",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Ask HN: 여러분은 무엇에 대해 낙관하고 있나요?",
-      "link": "https://news.hada.io/topic?id=38909",
-      "date": "2026-12-13 21:36",
-      "summary": "HN에서 연례 질문 시리즈 를 시작해 보려 함 Brockman과 edge.org 의 연례 질문 형식을 본보기로 삼음 이번 질문의 주제는 각자 무엇을 낙관하는지 임 edge.org에서 역대 연례 질문..."
+      "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+      "link": "https://news.hada.io/topic?id=38975",
+      "date": "2026-12-14 16:43",
+      "summary": "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다. 테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있..."
     },
     {
-      "title": "컴파일 시점에 메모리 안전성을 검사하는 C와 C++",
-      "link": "https://news.hada.io/topic?id=38906",
-      "date": "2026-12-13 20:32",
-      "summary": "Safe C와 Safe C++는 Clang에 내장된 정적 분석기 로, ISO C와 C++에서 메모리 안전성을 검증할 수 있는 하위 집합만 허용함 포인터 연산, 검사 없는 형 변환, 이동 후 사용 등..."
+      "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+      "link": "https://news.hada.io/topic?id=38974",
+      "date": "2026-12-14 16:02",
+      "summary": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아..."
     },
     {
-      "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
-      "link": "https://news.hada.io/topic?id=38903",
-      "date": "2026-12-13 19:17",
-      "summary": "네이버가 물류에 결국 손을 대는 듯 하더니 결국은 물류 자회사를 세웠음. 문제는 이게 주주 입장에서도 일자리 측면에서도 좋지 않다는 것입니다. 일단 주주 입장에서 보자면, 기업의 주가가 오르려면 아..."
+      "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
+      "link": "https://news.hada.io/topic?id=38973",
+      "date": "2026-12-14 15:33",
+      "summary": "Free Law Project가 변호사 없는 소송 당사자의 사건 파악부터 서류 준비, 기한 관리까지 돕는 Litigant Portal 을 미국 4개 주의 법원과 함께 개발하고 있음 미국 주 법원의..."
     },
     {
-      "title": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
-      "link": "https://news.hada.io/topic?id=38902",
-      "date": "2026-12-13 18:32",
-      "summary": "WSJ가 입수한 내부 자료에 따르면 OpenAI의 11월 매출은 전월 대비 3% 증가 에 그쳤으며, 기업 고객 매출은 1%, 소비자 매출은 6% 증가함 GitHub, Jane Street, Open..."
+      "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+      "link": "https://news.hada.io/topic?id=38972",
+      "date": "2026-12-14 15:21",
+      "summary": "본문: 24년 차 게임 기획자가 실제로 쓰는 하네스에서 개인정보와 회사 자료만 걷어 낸 공개판을 만들어 보았습니다. 만든 계기: 게임 기획은 규칙이 전부라, 규칙 파일이 5만 자를 넘자 주입 상한(..."
     },
     {
-      "title": "Chrome과 Edge, HTML `&lt;install&gt;` 태그로 PWA 설치 지원",
-      "link": "https://news.hada.io/topic?id=38900",
-      "date": "2026-12-13 17:33",
-      "summary": "Chrome과 Edge 158부터 Web Install API 를 기본 지원해 웹사이트에 PWA 설치 버튼을 손쉽게 추가할 수 있음 HTML에 &lt;install&gt;&lt;/install&gt..."
+      "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
+      "link": "https://news.hada.io/topic?id=38971",
+      "date": "2026-12-14 14:24",
+      "summary": "Andreessen Horowitz(a16z)는 벤처캐피털 업계가 마케팅을 꺼리던 2009년부터 창업자를 대상으로 투자사 자체를 제품처럼 마케팅 하고, 15년에 걸쳐 사내 미디어 조직을 구축함 펀드..."
     },
     {
-      "title": "Seagate, 내년 HDD 생산분 전량 판매… 가격을 계속 올려도 아직 상한선 못 찾아",
-      "link": "https://news.hada.io/topic?id=38898",
-      "date": "2026-12-13 16:32",
-      "summary": "Seagate는 2027년 HDD 예상 생산량 전량 에 대한 공급 계약을 마쳤으며, 납품 일정과 가격까지 확정함 추가 생산 물량은 고객이 어디까지 지불할 의향이 있는지 확인하기 위해 가격을 조금씩..."
+      "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+      "link": "https://news.hada.io/topic?id=38970",
+      "date": "2026-12-14 13:37",
+      "summary": "최상위 모델을 쓰는 코딩 에이전트라면 Superpowers 같은 스킬을 제거 하고 결과를 검증하는 스크립트만 남길 것을 권장함 실제 이슈 42건을 대상으로 한 Codex 벤치마크에서 Superpow..."
     },
     {
-      "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
-      "link": "https://news.hada.io/topic?id=38895",
-      "date": "2026-12-13 15:32",
-      "summary": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청 을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦 사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의..."
+      "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
+      "link": "https://news.hada.io/topic?id=38969",
+      "date": "2026-12-14 13:34",
+      "summary": "미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐 AI가 각본을 썼다는 사실을 알았을 때 시청 의향이..."
     },
     {
-      "title": "Show GN: a&#039;log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
-      "link": "https://news.hada.io/topic?id=38893",
-      "date": "2026-12-13 13:55",
-      "summary": "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다. 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점, 사람들..."
+      "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
+      "link": "https://news.hada.io/topic?id=38968",
+      "date": "2026-12-14 13:28",
+      "summary": "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다. 기존 OCR 라이브러리를 사용하려면 Python 환경이나 별..."
     },
     {
-      "title": "고양이 쓰다듬기 시뮬레이터",
-      "link": "https://news.hada.io/topic?id=38891",
-      "date": "2026-12-13 13:31",
-      "summary": "고양이의 머리나 등 을 따라 쓸면 해당 부위를 쓰다듬을 수 있음 꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남 꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬는 동작 으로 전환됨 키보드의 스페이스 키 로 등을..."
+      "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
+      "link": "https://news.hada.io/topic?id=38967",
+      "date": "2026-12-14 12:37",
+      "summary": "XNU 커널 이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임 Snapdragon 8 Elite 의 코어 8개를 모두 활용해 Appl..."
     },
     {
-      "title": "QEMU가 당신의 시간을 낭비하고 있다",
-      "link": "https://news.hada.io/topic?id=38890",
-      "date": "2026-12-13 12:32",
-      "summary": "결정론적 가상 머신 Rewind 는 NixOS 테스트에서 게스트가 유휴 상태에 들어가면 가상 시계를 다음 타이머 시점으로 앞당겨 실행 시간을 단축함 NixOS 테스트 디렉터리의 파일 1,662개 중..."
+      "title": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+      "link": "https://news.hada.io/topic?id=38966",
+      "date": "2026-12-14 12:34",
+      "summary": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능"
     },
     {
-      "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
-      "link": "https://news.hada.io/topic?id=38885",
-      "date": "2026-12-13 11:39",
-      "summary": "BBC Micro 를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함 Curry는 1978년 12월 영국 케임브리지에서 Hermann Hauser,..."
+      "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+      "link": "https://news.hada.io/topic?id=38964",
+      "date": "2026-12-14 12:04",
+      "summary": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT..."
     },
     {
-      "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
-      "link": "https://news.hada.io/topic?id=38884",
-      "date": "2026-12-13 11:36",
-      "summary": "OpenAI가 제출한 리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH) 과 헤케 및 아르틴 L-함수에 관한 정리까지 총 5개가 형식 검증을 통과함 Mathlib 위에 작성된..."
+      "title": "랍스터에 대한 고찰(2004) [PDF]",
+      "link": "https://news.hada.io/topic?id=38962",
+      "date": "2026-12-14 11:36",
+      "summary": "랍스터에 대한 고찰(2004) [PDF]"
     },
     {
-      "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
-      "link": "https://news.hada.io/topic?id=38882",
-      "date": "2026-12-13 10:32",
-      "summary": "Home Assistant는 JSON 처리에 사용하는 Python 라이브러리 orjson 에서 심각한 보안 취약점이 발견돼 2026.12.2 로 즉시 업데이트할 것을 권고함 신뢰할 수 없는 데이터를..."
+      "title": "내가 Canonical을 떠나는 이유",
+      "link": "https://news.hada.io/topic?id=38961",
+      "date": "2026-12-14 11:33",
+      "summary": "Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 2026년 12월 31일 퇴사 하고, 2027년에는 나미비아의 오픈소스 활동 에 전념할 계획임 재직 기간 전체 직원..."
     },
     {
-      "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
-      "link": "https://news.hada.io/topic?id=38881",
-      "date": "2026-12-13 09:30",
-      "summary": "Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소 에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함 월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리..."
+      "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
+      "link": "https://news.hada.io/topic?id=38958",
+      "date": "2026-12-14 10:40",
+      "summary": "Ghostty와 Rex 같은 좋은 개발 도구 는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목 이 드러남 AI와 함..."
     },
     {
-      "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
-      "link": "https://news.hada.io/topic?id=38880",
-      "date": "2026-12-13 09:09",
-      "summary": "AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배 로 늘었으며, 단기간에 완화될 조짐이 없음 자체 서버 약 2,500..."
+      "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
+      "link": "https://news.hada.io/topic?id=38957",
+      "date": "2026-12-14 10:31",
+      "summary": "360MHz 듀얼 코어 RISC-V 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할..."
     }
   ]
 };

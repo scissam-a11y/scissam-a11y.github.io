@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-13 22:19",
+  "updated": "2026-12-14 22:57",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/14(월) 가계부채 비율 뚝｜재산 관련 세금 비중 높다｜슈퍼 엘니뇨",
+      "date": "2026-12-14 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261214.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 가계부채 비율 10년 만에 최저.. 반도체 호황 효과?\n2) 재산 관련 세금 비중 OECD 1위.. 한국 세제 특징은\n3) 슈퍼 엘니뇨의 나비효과.. 물가·산업에 미칠 영향은?\n-조미현 한국경제신문 기자\n-김근희 머니투데이신문 기자\n\n[친절한 경제]\n바코드와 QR코드의 경제적 효과가 궁금해요\n- 청취자 김유미 씨"
+    },
+    {
+      "title": "[플러스] 12/13(일) 돈이 녹고 있는 튀르키예 - 오종진 교수 (한국외대)",
+      "date": "2026-12-13 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261213.mp3",
+      "description": "1,2부\n돈이 녹고 있는 \n튀르키예 미친 물가\n- 오종진 교수 (한국외대)"
+    },
     {
       "title": "[플러스] 12/12(토) 앤트로픽의 선언, 우린 AI가 두렵다 - 박정호 명지대 교수",
       "date": "2026-12-12 22:00",
@@ -9,10 +21,10 @@ window.NEWS_DATA = {
       "description": "1,2부\n[역시나 박정호]\n앤트로픽의 선언\n우린 AI가 두렵다\n-박정호 교수 (명지대)"
     },
     {
-      "title": "[플러스] 12/11(금)",
+      "title": "[플러스] 12/11(금) 슈퍼 엘니뇨 맞힌 서울대 AI - 함유근 교수 (서울대 환경대학원)",
       "date": "2026-12-11 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
-      "description": " "
+      "description": "1,2부\n슈퍼 엘니뇨 맞힌 서울대 AI\n내년 역대급 폭염 온다?\n- 함유근 교수 (서울대 환경대학원)"
     },
     {
       "title": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-09 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261209.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 中 무역흑자 신기록 눈앞.. 내수 침체는 여전\n2) 中 엔비디아 칩 우회 수입.. 동남아 막히자 유럽으로\n3) 한우 가격 5년 만에 최고.. 수입산도 동반 상승\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한경제]\n캐시백 포인트 회사는 어떻게 돈을 버나요?\n-청취자 박서범 씨\n\n◈ 방송시간: 평일 아침 08시 30분 ~ 08시 56분"
-    },
-    {
-      "title": "[플러스] 12/8(화) 암 치료의 새로운 공식 - 박현우 교수 (연세대 생화학과)",
-      "date": "2026-12-08 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261208.mp3",
-      "description": "1,2부\n암 치료 새 공식\n전이 막아야 산다\n- 박현우 교수 (연세대 생화학과)"
-    },
-    {
-      "title": "[손경제] 12/8(화) 환율 1310원대｜해외주식 손실 이월공제｜일자리 양극화",
-      "date": "2026-12-08 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261208.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 환율 2년 만에 최저.. 원화 나홀로 강세 배경은?\n2) 해외주식 손실 이월공제 요구.. 가상자산과 형평성 논란\n3) AI 시대 뛰는 경력직 몸값.. 일자리 양극화 우려도\n-김치형 경제뉴스 큐레이터\n-정지서 연합인포맥스 기자\n-이혜인 한국경제신문 기자"
     }
   ]
 };
