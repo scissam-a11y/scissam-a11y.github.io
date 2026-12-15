@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-14 22:57",
+  "updated": "2026-12-16 04:29",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
-      "link": "https://news.hada.io/topic?id=38975",
-      "date": "2026-12-14 16:43",
-      "summary": "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다. 테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있..."
+      "title": "Ask HN: 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
+      "link": "https://news.hada.io/topic?id=39063",
+      "date": "2026-12-16 02:35",
+      "summary": "주니어 개발자로서 최근 AI 기술의 발전으로 생산성 이 크게 높아졌지만, 이 정도 성장은 당연히 기대되는 수준이기도 함 AI 로그 를 대충 훑고 넘어가고, 새로 접한 정보가 머리에 거의 남지 않음..."
     },
     {
-      "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
-      "link": "https://news.hada.io/topic?id=38974",
-      "date": "2026-12-14 16:02",
-      "summary": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아..."
+      "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
+      "link": "https://news.hada.io/topic?id=39062",
+      "date": "2026-12-16 01:31",
+      "summary": "Hotd0g 은 iOS 15.0부터 27.3(RC)까지 영향을 미치는 샌드박스 탈출 취약점으로, 공개 시점까지 패치되지 않음 단축어 앱의 실행과 동기화를 담당하는 siriactionsd 서비스에서..."
     },
     {
-      "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
-      "link": "https://news.hada.io/topic?id=38973",
-      "date": "2026-12-14 15:33",
-      "summary": "Free Law Project가 변호사 없는 소송 당사자의 사건 파악부터 서류 준비, 기한 관리까지 돕는 Litigant Portal 을 미국 4개 주의 법원과 함께 개발하고 있음 미국 주 법원의..."
+      "title": "“NDA 시대는 끝났다” 압박에 한발 물러선 기술 기업들",
+      "link": "https://news.hada.io/topic?id=39061",
+      "date": "2026-12-16 00:44",
+      "summary": "미국 대형 기술 기업들이 주정부와 연방정부의 압박으로 데이터센터 개발 과정에서 정부 관계자와 맺던 비밀유지계약 (NDA)을 잇달아 폐지하고 있음 데이터센터 개발에 대한 반발 여론이 커지면서 미국 여..."
     },
     {
-      "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
-      "link": "https://news.hada.io/topic?id=38972",
-      "date": "2026-12-14 15:21",
-      "summary": "본문: 24년 차 게임 기획자가 실제로 쓰는 하네스에서 개인정보와 회사 자료만 걷어 낸 공개판을 만들어 보았습니다. 만든 계기: 게임 기획은 규칙이 전부라, 규칙 파일이 5만 자를 넘자 주입 상한(..."
+      "title": "WebAssembly 활용 방식 다시 따져보기",
+      "link": "https://news.hada.io/topic?id=39060",
+      "date": "2026-12-16 00:41",
+      "summary": "AI가 WebAssembly 개발에 필요한 툴체인 설정과 외부 함수 인터페이스(FFI) 바인딩 작업 의 부담을 크게 줄이는 동시에, 빠르고 이식성 높은 샌드박스에 대한 수요를 키움 브라우저 성능 최..."
     },
     {
-      "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
-      "link": "https://news.hada.io/topic?id=38971",
-      "date": "2026-12-14 14:24",
-      "summary": "Andreessen Horowitz(a16z)는 벤처캐피털 업계가 마케팅을 꺼리던 2009년부터 창업자를 대상으로 투자사 자체를 제품처럼 마케팅 하고, 15년에 걸쳐 사내 미디어 조직을 구축함 펀드..."
+      "title": "고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관",
+      "link": "https://news.hada.io/topic?id=39059",
+      "date": "2026-12-16 00:38",
+      "summary": "베트남전 참전 군인 30만 명 이상을 대상으로 한 연구에서 Agent Orange 노출을 보고한 군인은 그렇지 않은 군인보다 골수형성이상증후군(MDS) 발병 오즈(odds)가 약 30% 높았음 미국..."
     },
     {
-      "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
-      "link": "https://news.hada.io/topic?id=38970",
-      "date": "2026-12-14 13:37",
-      "summary": "최상위 모델을 쓰는 코딩 에이전트라면 Superpowers 같은 스킬을 제거 하고 결과를 검증하는 스크립트만 남길 것을 권장함 실제 이슈 42건을 대상으로 한 Codex 벤치마크에서 Superpow..."
+      "title": "NIST P-256 키를 겨냥한 세제곱근 공격",
+      "link": "https://news.hada.io/topic?id=39057",
+      "date": "2026-12-16 00:01",
+      "summary": "AI가 타원곡선 연산 2⁸⁶회 로 임의의 NIST P-256 키를 깨는 장비의 설계법을 찾아냈다는 소문이 퍼졌지만, 키당 연산 횟수가 같은 장비의 설계법은 이미 2012년 논문에 나옴 2012년 설..."
     },
     {
-      "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
-      "link": "https://news.hada.io/topic?id=38969",
-      "date": "2026-12-14 13:34",
-      "summary": "미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐 AI가 각본을 썼다는 사실을 알았을 때 시청 의향이..."
+      "title": "x2c - C와 Lisp 사이에서 슈퍼 베이비가 태어난다면?",
+      "link": "https://news.hada.io/topic?id=39055",
+      "date": "2026-12-15 23:50",
+      "summary": "x2c 는 C의 타입, 메모리 레이아웃, 헤더, 라이브러리, ABI, 개발 도구를 그대로 활용하면서 반복 코드를 줄이는 C의 상위 집합 으로, C 코드로 컴파일됨 정적/동적 타입, 가변/불변 데이터..."
     },
     {
-      "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
-      "link": "https://news.hada.io/topic?id=38968",
-      "date": "2026-12-14 13:28",
-      "summary": "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다. 기존 OCR 라이브러리를 사용하려면 Python 환경이나 별..."
+      "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
+      "link": "https://news.hada.io/topic?id=39054",
+      "date": "2026-12-15 23:47",
+      "summary": "15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두 의 증명을 승인함 검증 대상은 Mathlib을 제외하..."
     },
     {
-      "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
-      "link": "https://news.hada.io/topic?id=38967",
-      "date": "2026-12-14 12:37",
-      "summary": "XNU 커널 이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임 Snapdragon 8 Elite 의 코어 8개를 모두 활용해 Appl..."
+      "title": "AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙",
+      "link": "https://news.hada.io/topic?id=39053",
+      "date": "2026-12-15 23:44",
+      "summary": "루프 엔지니어링(Loop Engineering) 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용 가능한 성능 저하 범위를 먼저 정해..."
     },
     {
-      "title": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
-      "link": "https://news.hada.io/topic?id=38966",
-      "date": "2026-12-14 12:34",
-      "summary": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능"
+      "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+      "link": "https://news.hada.io/topic?id=39052",
+      "date": "2026-12-15 22:30",
+      "summary": "안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT (MIT)를 공개합니다. GitHub: https://..."
     },
     {
-      "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
-      "link": "https://news.hada.io/topic?id=38964",
-      "date": "2026-12-14 12:04",
-      "summary": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT..."
+      "title": "LLM 메모리 계산기",
+      "link": "https://news.hada.io/topic?id=39051",
+      "date": "2026-12-15 21:32",
+      "summary": "모델의 가중치와 KV 캐시 가 차지하는 메모리를 합산해 LLM 추론에 필요한 GPU 메모리를 추정함 GPU 메모리 용량과 예비 공간을 지정하면, 해당 조건에 맞는 모델 중 선택한 평가 지표에서 점수..."
     },
     {
-      "title": "랍스터에 대한 고찰(2004) [PDF]",
-      "link": "https://news.hada.io/topic?id=38962",
-      "date": "2026-12-14 11:36",
-      "summary": "랍스터에 대한 고찰(2004) [PDF]"
+      "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
+      "link": "https://news.hada.io/topic?id=39050",
+      "date": "2026-12-15 20:33",
+      "summary": "취약점 발견과 공격이 자동화되면서 기업은 기존 네트워크 경계에 의존하는 대신 외부에 노출된 서비스와 VPN 포털 을 최소화해야 함 고객용 공개 서비스는 사내망과 완전히 분리된 인프라 에 구축해 네트..."
     },
     {
-      "title": "내가 Canonical을 떠나는 이유",
-      "link": "https://news.hada.io/topic?id=38961",
-      "date": "2026-12-14 11:33",
-      "summary": "Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 2026년 12월 31일 퇴사 하고, 2027년에는 나미비아의 오픈소스 활동 에 전념할 계획임 재직 기간 전체 직원..."
+      "title": "Show GN: 모두다AI (모두다아이) - &#039;모두의 AI&#039;의 이음큐브·에이닷올·톡톡박사를 한 번에 질문하는 Chrome 확장도구",
+      "link": "https://news.hada.io/topic?id=39049",
+      "date": "2026-12-15 19:32",
+      "summary": "모두다아이는 오늘 출시된 '모두의 AI'의 세 서비스(KT 이음큐브, SKT 에이닷올, 카카오 톡톡박사)에 같은 질문을 보내고, 세 답변을 한 화면에서 나란히 비교하는 Chrome 확장 프로그램입니..."
     },
     {
-      "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
-      "link": "https://news.hada.io/topic?id=38958",
-      "date": "2026-12-14 10:40",
-      "summary": "Ghostty와 Rex 같은 좋은 개발 도구 는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목 이 드러남 AI와 함..."
+      "title": "Show GN: Native Screen - Mac과 Windows용 무료 오픈소스 화면 녹화 및 데모 영상 편집기",
+      "link": "https://news.hada.io/topic?id=39048",
+      "date": "2026-12-15 19:10",
+      "summary": "제가 직접 만든 화면 녹화 및 데모 영상 편집 앱입니다. 녹화하면 자동 줌과 부드러운 커서가 적용된 데모 영상이 바로 만들어집니다. macOS(SwiftUI + Metal)와 Windows(WinU..."
     },
     {
-      "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
-      "link": "https://news.hada.io/topic?id=38957",
-      "date": "2026-12-14 10:31",
-      "summary": "360MHz 듀얼 코어 RISC-V 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할..."
+      "title": "AI 에이전트에게 &#039;망상적(Delusional)&#039; 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
+      "link": "https://news.hada.io/topic?id=39046",
+      "date": "2026-12-15 18:16",
+      "summary": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가 기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이..."
     }
   ]
 };

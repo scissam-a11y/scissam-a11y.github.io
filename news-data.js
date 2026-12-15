@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-14 22:57",
+  "updated": "2026-12-16 04:29",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/15(화) 국민연금 자동조정장치 논의｜65세 정년 연장｜AI 물가 착시｜가계부채",
+      "date": "2026-12-15 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261215.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 국민연금 자동조정장치 도입 논의.. 수령액 줄어드나?\n2) 65세 정년 연장 놓고 노사 충돌.. 핵심 쟁점은?\n3) 美 물가 상승세.. AI가 불러온 착시 효과?\n4) 가계부채 비율 80% 아래로…반도체 호황 영향\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-이재연 한겨레신문 기자"
+    },
+    {
+      "title": "[플러스] 12/14(월) AI 비서 대전 (김덕진 소장) | 아시안 혐오범죄 논란 | 日 우체국 부동산 진출 | 뺨 맞은 프랑스 재벌 (이혜인 기자)",
+      "date": "2026-12-14 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261214.mp3",
+      "description": "1부\n[텍코노미]\n쏟아지는 AI 비서, 어디까지 맡길 수 있나?\n-김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n美 아시안 혐오범죄 논란 | 日 우체국 부동산 진출 | 뺨 맞은 프랑스 재벌\n-이혜인 기자 (한국경제신문)"
+    },
     {
       "title": "[손경제] 12/14(월) 가계부채 비율 뚝｜재산 관련 세금 비중 높다｜슈퍼 엘니뇨",
       "date": "2026-12-14 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-10 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261210.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 美 기준금리 0.25%p 인상.. 내년 추가 인상 전망\n2) 중국 수출 공세에 선진국 비상.. 2차 차이나 쇼크?\n3) 앤트로픽, AI로 암호 해독 연구 금지.. 실효성은?\n-하수정 경제 전문 기자\n-명지예 매일경제신문 기자\n-라예진 이코노미스트 기자"
-    },
-    {
-      "title": "[플러스] 12/9(수) 솔리다임 美 60조 투자 멈춘 이유 (하수정 기자)｜아우디의 추락 (권용주 교수)",
-      "date": "2026-12-09 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261209.mp3",
-      "description": "1부\n[업되는기업]\n솔리다임 60조 투자 멈춰선 이유\n-하수정 경제 전문 기자\n\n2부\nBMW 추격하던 아우디, 왜 밀려났나?\n-권용주 교수 (국민대)"
-    },
-    {
-      "title": "[손경제] 12/9(수) 중국 무역흑자｜中 엔비디아 칩 우회 수입｜소고기 가격 급등",
-      "date": "2026-12-09 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261209.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 中 무역흑자 신기록 눈앞.. 내수 침체는 여전\n2) 中 엔비디아 칩 우회 수입.. 동남아 막히자 유럽으로\n3) 한우 가격 5년 만에 최고.. 수입산도 동반 상승\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한경제]\n캐시백 포인트 회사는 어떻게 돈을 버나요?\n-청취자 박서범 씨\n\n◈ 방송시간: 평일 아침 08시 30분 ~ 08시 56분"
     }
   ]
 };
