@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-16 04:29",
+  "updated": "2026-12-16 20:42",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Ask HN: 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
-      "link": "https://news.hada.io/topic?id=39063",
-      "date": "2026-12-16 02:35",
-      "summary": "주니어 개발자로서 최근 AI 기술의 발전으로 생산성 이 크게 높아졌지만, 이 정도 성장은 당연히 기대되는 수준이기도 함 AI 로그 를 대충 훑고 넘어가고, 새로 접한 정보가 머리에 거의 남지 않음..."
+      "title": "Show GN: BtoB-GoGo - 글로벌 100개 항로 표준 운임·오차 범위 비교 및 체화료·디텐션 계산기",
+      "link": "https://news.hada.io/topic?id=39107",
+      "date": "2026-12-16 18:27",
+      "summary": "수출입 화주와 물류 실무자가 포워더 견적을 받기 전에 기준 운임과 체화료(Demurrage·Detention) 리스크를 먼저 가늠할 수 있도록 만든 B2B 복합물류 데이터 플랫폼입니다. [주요 기능..."
     },
     {
-      "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
-      "link": "https://news.hada.io/topic?id=39062",
-      "date": "2026-12-16 01:31",
-      "summary": "Hotd0g 은 iOS 15.0부터 27.3(RC)까지 영향을 미치는 샌드박스 탈출 취약점으로, 공개 시점까지 패치되지 않음 단축어 앱의 실행과 동기화를 담당하는 siriactionsd 서비스에서..."
+      "title": "apfmt: 표현력이 풍부한 Rust 포매터",
+      "link": "https://news.hada.io/topic?id=39106",
+      "date": "2026-12-16 18:06",
+      "summary": "apfmt 는 코드의 각 부분을 순서대로 포매팅하는 대신, 여러 레이아웃의 전체 비용을 비교 해 더 나은 배치를 선택하는 실험적 Rust 포매터임 Rust 포매팅 규칙과 레이아웃 선택을 분리하고,..."
     },
     {
-      "title": "“NDA 시대는 끝났다” 압박에 한발 물러선 기술 기업들",
-      "link": "https://news.hada.io/topic?id=39061",
-      "date": "2026-12-16 00:44",
-      "summary": "미국 대형 기술 기업들이 주정부와 연방정부의 압박으로 데이터센터 개발 과정에서 정부 관계자와 맺던 비밀유지계약 (NDA)을 잇달아 폐지하고 있음 데이터센터 개발에 대한 반발 여론이 커지면서 미국 여..."
+      "title": "AI 공격 도구, 기술 부채에 마진콜을 걸다",
+      "link": "https://news.hada.io/topic?id=39105",
+      "date": "2026-12-16 17:39",
+      "summary": "AI 기반 자율 공격 도구 가 제로데이 취약점을 새로 찾기보다 조직이 오랫동안 방치한 보안 허점을 빠르게 찾아내면서 미국 기업과 정부 기관에서 데이터 유출과 서비스 장애가 잇따르고 있음 ARTEX..."
     },
     {
-      "title": "WebAssembly 활용 방식 다시 따져보기",
-      "link": "https://news.hada.io/topic?id=39060",
-      "date": "2026-12-16 00:41",
-      "summary": "AI가 WebAssembly 개발에 필요한 툴체인 설정과 외부 함수 인터페이스(FFI) 바인딩 작업 의 부담을 크게 줄이는 동시에, 빠르고 이식성 높은 샌드박스에 대한 수요를 키움 브라우저 성능 최..."
+      "title": "자랑하려는 건 아니지만, 교실에서 휴대폰 문제를 해결했습니다",
+      "link": "https://news.hada.io/topic?id=39104",
+      "date": "2026-12-16 17:36",
+      "summary": "한 중학교 교사가 자기 휴대폰부터 교실 앞 보관함에 넣고 학생들에게도 함께 해보자고 권하자 자발적으로 휴대폰을 맡기는 학생이 크게 늘어남 휴대폰 사용을 학생 자율에 맡기거나 보관함 이용을 강제하려는..."
     },
     {
-      "title": "고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관",
-      "link": "https://news.hada.io/topic?id=39059",
-      "date": "2026-12-16 00:38",
-      "summary": "베트남전 참전 군인 30만 명 이상을 대상으로 한 연구에서 Agent Orange 노출을 보고한 군인은 그렇지 않은 군인보다 골수형성이상증후군(MDS) 발병 오즈(odds)가 약 30% 높았음 미국..."
+      "title": "Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임",
+      "link": "https://news.hada.io/topic?id=39100",
+      "date": "2026-12-16 14:32",
+      "summary": "AMDA는 Linux의 /dev/kfd 에 직접 접근 해 기존 10~25GB 규모의 ROCm 스택을 대체하며, Rust 표준 라이브러리만으로 구현한 코어 런타임의 크기는 10.04MiB 임 CUDA..."
     },
     {
-      "title": "NIST P-256 키를 겨냥한 세제곱근 공격",
-      "link": "https://news.hada.io/topic?id=39057",
-      "date": "2026-12-16 00:01",
-      "summary": "AI가 타원곡선 연산 2⁸⁶회 로 임의의 NIST P-256 키를 깨는 장비의 설계법을 찾아냈다는 소문이 퍼졌지만, 키당 연산 횟수가 같은 장비의 설계법은 이미 2012년 논문에 나옴 2012년 설..."
+      "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
+      "link": "https://news.hada.io/topic?id=39096",
+      "date": "2026-12-16 13:36",
+      "summary": "AI 서비스가 여러 기능의 사용 한도를 통합하고 연산량에 따라 사용량을 차감 하면서, 월 구독료가 그대로여도 같은 업무를 처리하는 비용은 달라질 수 있음 OpenAI의 컴퓨터 조작 에이전트 Skyd..."
     },
     {
-      "title": "x2c - C와 Lisp 사이에서 슈퍼 베이비가 태어난다면?",
-      "link": "https://news.hada.io/topic?id=39055",
-      "date": "2026-12-15 23:50",
-      "summary": "x2c 는 C의 타입, 메모리 레이아웃, 헤더, 라이브러리, ABI, 개발 도구를 그대로 활용하면서 반복 코드를 줄이는 C의 상위 집합 으로, C 코드로 컴파일됨 정적/동적 타입, 가변/불변 데이터..."
+      "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+      "link": "https://news.hada.io/topic?id=39095",
+      "date": "2026-12-16 12:32",
+      "summary": "Nubank 계좌를 AI에 연결하면 대화로 계좌와 카드 정보를 조회 하고 온라인 쇼핑몰에서 Pix 결제를 요청 할 수 있게 됨 개방형 표준 MCP 를 지원하는 ChatGPT, Claude, Grok..."
     },
     {
-      "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
-      "link": "https://news.hada.io/topic?id=39054",
-      "date": "2026-12-15 23:47",
-      "summary": "15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두 의 증명을 승인함 검증 대상은 Mathlib을 제외하..."
+      "title": "RTINGS, TV 펌웨어에서 자사 이름을 명시하고 테스트 때만 성능을 높이는 코드 발견 [영상]",
+      "link": "https://news.hada.io/topic?id=39094",
+      "date": "2026-12-16 11:32",
+      "summary": "RTINGS가 LG, Samsung, TCL, Hisense 의 TV 펌웨어에서 자사 테스트를 참조하는 코드를 발견했으며, 실제 영상에서도 성능이 개선되는지는 제조사마다 달랐음 LG G6 는 RTI..."
     },
     {
-      "title": "AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙",
-      "link": "https://news.hada.io/topic?id=39053",
-      "date": "2026-12-15 23:44",
-      "summary": "루프 엔지니어링(Loop Engineering) 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용 가능한 성능 저하 범위를 먼저 정해..."
+      "title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
+      "link": "https://news.hada.io/topic?id=39093",
+      "date": "2026-12-16 11:02",
+      "summary": "기존 브라우저들의 과도한 메모리 점유율과 불필요한 백그라운드 AI/추적 기능을 덜어내기 위해 만든 크로미움 포크를 공개합니다. 주요 변경점: • 메모리 &amp; 리소스 다이어트: V8 semi-s..."
     },
     {
-      "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
-      "link": "https://news.hada.io/topic?id=39052",
-      "date": "2026-12-15 22:30",
-      "summary": "안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT (MIT)를 공개합니다. GitHub: https://..."
+      "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
+      "link": "https://news.hada.io/topic?id=39092",
+      "date": "2026-12-16 10:41",
+      "summary": "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호 를 촉구하고 현재 발의된 TRACE Act에 반대함 초당적으로 발의된 TRACE Act (H.R. 11301)는..."
     },
     {
-      "title": "LLM 메모리 계산기",
-      "link": "https://news.hada.io/topic?id=39051",
-      "date": "2026-12-15 21:32",
-      "summary": "모델의 가중치와 KV 캐시 가 차지하는 메모리를 합산해 LLM 추론에 필요한 GPU 메모리를 추정함 GPU 메모리 용량과 예비 공간을 지정하면, 해당 조건에 맞는 모델 중 선택한 평가 지표에서 점수..."
+      "title": "Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델",
+      "link": "https://news.hada.io/topic?id=39091",
+      "date": "2026-12-16 10:38",
+      "summary": "Google이 텍스트, 이미지, 오디오, 동영상, PDF를 직접 처리하는 의사결정 모델 Gemini Decision 2 를 출시하고 Google AI Studio와 Gemini for busines..."
     },
     {
-      "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
-      "link": "https://news.hada.io/topic?id=39050",
-      "date": "2026-12-15 20:33",
-      "summary": "취약점 발견과 공격이 자동화되면서 기업은 기존 네트워크 경계에 의존하는 대신 외부에 노출된 서비스와 VPN 포털 을 최소화해야 함 고객용 공개 서비스는 사내망과 완전히 분리된 인프라 에 구축해 네트..."
+      "title": "네이버 AI 에이전트 서비스, 버드 출시",
+      "link": "https://news.hada.io/topic?id=39090",
+      "date": "2026-12-16 10:34",
+      "summary": "네이버가 개발하여 오픈한 AI 에이전트, 버드 공개 대기열에 등록해두거나 초대장을 통해 회원가입 순차적으로 서비스 이용이 가능하도록 열림 이외 서비스 관련 URL https://bird.naver...."
     },
     {
-      "title": "Show GN: 모두다AI (모두다아이) - &#039;모두의 AI&#039;의 이음큐브·에이닷올·톡톡박사를 한 번에 질문하는 Chrome 확장도구",
-      "link": "https://news.hada.io/topic?id=39049",
-      "date": "2026-12-15 19:32",
-      "summary": "모두다아이는 오늘 출시된 '모두의 AI'의 세 서비스(KT 이음큐브, SKT 에이닷올, 카카오 톡톡박사)에 같은 질문을 보내고, 세 답변을 한 화면에서 나란히 비교하는 Chrome 확장 프로그램입니..."
+      "title": "AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?",
+      "link": "https://news.hada.io/topic?id=39088",
+      "date": "2026-12-16 10:30",
+      "summary": "AI 에이전트가 제품 개발과 데이터 이전에 드는 시간을 크게 줄이면서, 기능 선점과 플랫폼 종속 처럼 한 번 구축해 두면 오래 유지되던 경쟁 우위가 약해지고 있음 Podium은 경쟁사 Service..."
     },
     {
-      "title": "Show GN: Native Screen - Mac과 Windows용 무료 오픈소스 화면 녹화 및 데모 영상 편집기",
-      "link": "https://news.hada.io/topic?id=39048",
-      "date": "2026-12-15 19:10",
-      "summary": "제가 직접 만든 화면 녹화 및 데모 영상 편집 앱입니다. 녹화하면 자동 줌과 부드러운 커서가 적용된 데모 영상이 바로 만들어집니다. macOS(SwiftUI + Metal)와 Windows(WinU..."
+      "title": "CI 속도를 3배 높인 방법",
+      "link": "https://news.hada.io/topic?id=39085",
+      "date": "2026-12-16 10:00",
+      "summary": "Glass 개발팀은 두 달 만에 전체 CI 빌드 시간을 6분에서 1분 50초로 단축 했으며, 프론트엔드만 변경하면 약 50초 만에 모든 검사 결과를 받음 한 달치 실행 기록을 분석해 오래 걸리는 테..."
     },
     {
-      "title": "AI 에이전트에게 &#039;망상적(Delusional)&#039; 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
-      "link": "https://news.hada.io/topic?id=39046",
-      "date": "2026-12-15 18:16",
-      "summary": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가 기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이..."
+      "title": "AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다",
+      "link": "https://news.hada.io/topic?id=39083",
+      "date": "2026-12-16 09:50",
+      "summary": "《Staff Engineer》의 저자이자 Imprint CTO인 Will Larson은 AI의 발전으로 개별 취약점을 모두 수정하는 것보다 특정 유형의 취약점 자체를 설계로 없애는 게 더 쉬워졌다..."
     }
   ]
 };

@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-16 04:29",
+  "updated": "2026-12-16 20:42",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/16(수) 한은 추가 금리 인상 시사｜유럽판 IRA 한국산 부품 인정｜정기적금 역대 최대｜고령층 1인 가구 급증",
+      "date": "2026-12-16 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261216.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 한은 \"유가 잡혀도 물가 여전\".. 긴축 필요성 시사\n2) 유럽판 IRA 시행 추진.. 한국 자동차 업계 영향은?\n3) 5대 은행 정기적금 역대 최대.. 48조 몰렸다\n4) 1인 가구 비중 역대 최고.. 고령층 증가세 뚜렷\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n넷플릭스 구독료도 무역수지에 포함되나요?\n-청취자 김성혜 씨"
+    },
+    {
+      "title": "[플러스] 12/15(화) 역대급 엔저의 의미 - 홍춘욱 대표 (프리즘 투자자문)",
+      "date": "2026-12-15 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261215.mp3",
+      "description": "1,2부\n역대급 엔저의 의미\n- 홍춘욱 대표 (프리즘 투자자문)"
+    },
     {
       "title": "[손경제] 12/15(화) 국민연금 자동조정장치 논의｜65세 정년 연장｜AI 물가 착시｜가계부채",
       "date": "2026-12-15 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-11 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261211.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) '반도체 호황'에 이례적 경상흑자…한은 \"기업저축 주목\"\n2) LH 미분양 매입 확대·주담대 규제 강화.. 영향은?\n3) AI 사용량 급증에도 매출 성장 둔화.. 배경은?\n-이재연 한겨레신문 기자\n-이희수 매일경제신문 기자\n-조미현 한국경제신문 기자"
-    },
-    {
-      "title": "[플러스] 12/10(목) 미국 증시 100년사 지금은 어느 구간일까? - 김학균 신영증권 리서치센터장",
-      "date": "2026-12-10 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261210.mp3",
-      "description": "1,2부\n미국 증시 100년사 \n지금은 어느 구간일까? \n- 김학균 신영증권 리서치센터장"
-    },
-    {
-      "title": "[손경제] 12/10(목) 美 기준금리 0.25%p 인상｜2차 차이나 쇼크 우려｜앤트로픽 AI 암호 해독 금지",
-      "date": "2026-12-10 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261210.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 美 기준금리 0.25%p 인상.. 내년 추가 인상 전망\n2) 중국 수출 공세에 선진국 비상.. 2차 차이나 쇼크?\n3) 앤트로픽, AI로 암호 해독 연구 금지.. 실효성은?\n-하수정 경제 전문 기자\n-명지예 매일경제신문 기자\n-라예진 이코노미스트 기자"
     }
   ]
 };
