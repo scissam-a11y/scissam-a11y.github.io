@@ -1,10 +1,22 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-16 20:42",
+  "updated": "2026-12-17 14:44",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
     {
+      "title": "[손경제] 12/17(목) 미중 무역 휴전 시한 임박｜테크노 달러｜AI 콘텐츠의 역설",
+      "date": "2026-12-17 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261217.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 미중 무역 휴전 시한 임박.. 희토류 공급망 불안\n2) '테크노 달러' 부상…AI 거품론에 달러도 위기?\n3) AI 시대 콘텐츠의 역설.. 제작비↓ 마케팅비↑\n-하수정 경제 전문 기자\n-명지예 매일경제신문 기자\n-라예진 이코노미스트 기자"
+    },
+    {
+      "title": "[플러스] 12/16(수) 칩플레이션과 반도체 정점론 (하수정 기자) | K배터리 산업 전망 (이안나 유안타증권 연구원)",
+      "date": "2026-12-16 22:05",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261216.mp3",
+      "description": "1부\n[업되는 기업]\n칩플레이션과 반도체 정점론\n- 하수정 경제 전문 기자\n\n2부\nK배터리 산업 전망\n- 이안나 연구원 (유안타 증권)"
+    },
+    {
       "title": "[손경제] 12/16(수) 한은 추가 금리 인상 시사｜유럽판 IRA 한국산 부품 인정｜정기적금 역대 최대｜고령층 1인 가구 급증",
-      "date": "2026-12-16 22:00",
+      "date": "2026-12-16 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261216.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 한은 \"유가 잡혀도 물가 여전\".. 긴축 필요성 시사\n2) 유럽판 IRA 시행 추진.. 한국 자동차 업계 영향은?\n3) 5대 은행 정기적금 역대 최대.. 48조 몰렸다\n4) 1인 가구 비중 역대 최고.. 고령층 증가세 뚜렷\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n넷플릭스 구독료도 무역수지에 포함되나요?\n-청취자 김성혜 씨"
     },
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-11 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
       "description": "1,2부\n슈퍼 엘니뇨 맞힌 서울대 AI\n내년 역대급 폭염 온다?\n- 함유근 교수 (서울대 환경대학원)"
-    },
-    {
-      "title": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트",
-      "date": "2026-12-11 21:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1212.mp3",
-      "description": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트"
-    },
-    {
-      "title": "[손경제] 12/11(금) 반도체발 경상수지 흑자｜LH 미분양 매입 확대｜AI 개발사 매출 성장 둔화",
-      "date": "2026-12-11 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261211.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) '반도체 호황'에 이례적 경상흑자…한은 \"기업저축 주목\"\n2) LH 미분양 매입 확대·주담대 규제 강화.. 영향은?\n3) AI 사용량 급증에도 매출 성장 둔화.. 배경은?\n-이재연 한겨레신문 기자\n-이희수 매일경제신문 기자\n-조미현 한국경제신문 기자"
     }
   ]
 };
