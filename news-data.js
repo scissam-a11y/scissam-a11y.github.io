@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-17 14:44",
+  "updated": "2026-12-18 14:12",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/18(금) 원전 공론화｜AI칩 품귀｜보험사 해약환급금 준비금",
+      "date": "2026-12-18 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 시민 공론화 결과 발표.. 원전 유지·확대에 무게\n2) AI 토큰 단가 하락.. 반도체 임대료 급등 배경은?\n3) 보험사 준비금 규제 완화 추진.. 배당 늘어날까?\n-조미현 한국경제신문 기자\n-오찬종 매일경제신문 기자\n-이재연 한겨레신문 기자\n"
+    },
+    {
+      "title": "[플러스] 12/17(목) 10배 비싸도 팔리는 펫 사료 시장 - 서병수 PB (메리츠 증권）",
+      "date": "2026-12-17 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
+      "description": "1,2부\n10배 비싸도 팔리는\n펫 사료 시장\n- 서병수 PB (메리츠 증권)"
+    },
     {
       "title": "[손경제] 12/17(목) 미중 무역 휴전 시한 임박｜테크노 달러｜AI 콘텐츠의 역설",
       "date": "2026-12-17 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-13 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261213.mp3",
       "description": "1,2부\n돈이 녹고 있는 \n튀르키예 미친 물가\n- 오종진 교수 (한국외대)"
-    },
-    {
-      "title": "[플러스] 12/12(토) 앤트로픽의 선언, 우린 AI가 두렵다 - 박정호 명지대 교수",
-      "date": "2026-12-12 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/MBCURISORI_20261212.mp3",
-      "description": "1,2부\n[역시나 박정호]\n앤트로픽의 선언\n우린 AI가 두렵다\n-박정호 교수 (명지대)"
-    },
-    {
-      "title": "[플러스] 12/11(금) 슈퍼 엘니뇨 맞힌 서울대 AI - 함유근 교수 (서울대 환경대학원)",
-      "date": "2026-12-11 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
-      "description": "1,2부\n슈퍼 엘니뇨 맞힌 서울대 AI\n내년 역대급 폭염 온다?\n- 함유근 교수 (서울대 환경대학원)"
     }
   ]
 };

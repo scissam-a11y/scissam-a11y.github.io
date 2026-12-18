@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-17 14:44",
+  "updated": "2026-12-18 14:12",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: 드리프트 도전장 - 링크 하나로 친구 고스트와 겨루는 원버튼 레이싱 게임",
-      "link": "https://news.hada.io/topic?id=39156",
-      "date": "2026-12-17 13:48",
-      "summary": "원버튼 드리프트 레이싱 게임을 직접 만들었습니다. 누르고 있으면 차가 돌고, 떼면 직진하는 게 조작 전부이고, 한 판에 10초 정도 걸립니다. 가입이나 설치 없이 PC·모바일 브라우저에서 바로 해보..."
+      "title": "CVE-2026-128988: PHP 레거시 문자셋에서 셸 이스케이프 우회로 명령어 주입 가능",
+      "link": "https://news.hada.io/topic?id=39203",
+      "date": "2026-12-18 10:33",
+      "summary": "PHP가 멀티바이트 문자에 포함된 셸 특수문자를 이스케이프하지 않아, 인증되지 않은 공격자가 PHP 프로세스 권한으로 임의 명령을 실행 할 수 있는 치명적 취약점임 요청 데이터를 mail() 의 다..."
     },
     {
-      "title": "Tell HN: 캐나다에서 사생활 보호를 무너뜨리는 법안 C-22가 막 통과됐고, 기업들이 떠나고 있습니다",
-      "link": "https://news.hada.io/topic?id=39155",
-      "date": "2026-12-17 13:01",
-      "summary": "Canadian Civil Liberties Association에 따르면, 정부는 법원 허가 없이 모든 디지털 서비스 제공업체에 제품에 감시 도구를 내장하도록 명령할 수 있음 기업은 모든 사람의..."
+      "title": "영국, 귀족원을 폐지하고 선출직 상원으로 대체 추진",
+      "link": "https://news.hada.io/topic?id=39201",
+      "date": "2026-12-18 10:13",
+      "summary": "앤디 번햄 영국 총리가 10개년 국정 계획 을 발표하며, 현 의회 임기 중 입법을 마치고 다음 총선에서 영국의 각 구성국과 지역을 대표하는 상원을 선출하겠다고 밝힘 버킹엄궁 은 이례적으로 공식 성명..."
     },
     {
-      "title": "Show GN: BrowserDo·Embiody 0.9 – AI 에이전트 전용 브라우저",
-      "link": "https://news.hada.io/topic?id=39154",
-      "date": "2026-12-17 12:44",
-      "summary": "BrowserDo·Embiody 0.9 프리뷰가 11월 15일 공개 베타를 시작했어요. 2주 동안 비공개 베타를 진행하며 작은 업데이트를 다섯 번 거쳤고, 이제 누구나 설치할 수 있어요. Embio..."
+      "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
+      "link": "https://news.hada.io/topic?id=39200",
+      "date": "2026-12-18 10:10",
+      "summary": "Keycloak 인증 우회 및 계정 탈취 취약점"
     },
     {
-      "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
-      "link": "https://news.hada.io/topic?id=39152",
-      "date": "2026-12-17 10:06",
-      "summary": "이미 로그인해 둔 내 브라우저 가 수집을 대신 합니다. 무엇을 어떻게 모을지는 서버가 그때그때 내려 보냅니다. 북마크릿을 한 번 등록하면 다시 바꿀 일이 없고, 수집 로직을 고칠 때는 서버만 바꾸면..."
+      "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
+      "link": "https://news.hada.io/topic?id=39199",
+      "date": "2026-12-18 10:10",
+      "summary": "HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함 제품 시장 적합성(PMF)을 찾기 전에도 제품 사..."
     },
     {
-      "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
-      "link": "https://news.hada.io/topic?id=39150",
-      "date": "2026-12-17 10:00",
-      "summary": "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함 Lenny's Podcas..."
+      "title": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
+      "link": "https://news.hada.io/topic?id=39198",
+      "date": "2026-12-18 10:00",
+      "summary": "Smart Bear를 매각하고 WP Engine에서 여러 회사를 인수한 제이슨 코언 은 인수 제안이 한 번도 오지 않아도 계속 운영하고 싶은 회사를 만들라고 조언함 매출과 이익이 꾸준히 늘면 창업자..."
     },
     {
-      "title": "풀 리퀘스트를 없애고 장점만 남기기",
-      "link": "https://news.hada.io/topic?id=39149",
-      "date": "2026-12-17 09:50",
-      "summary": "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중 기존 PR 절차에서 가장 가치 있는 동료와 변경 사항..."
+      "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+      "link": "https://news.hada.io/topic?id=39197",
+      "date": "2026-12-18 09:40",
+      "summary": "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측 하는 시계열 파운데이션 모델 이번 버전에서는 과거 데이터만으로는 알 수 없는 미래..."
     },
     {
-      "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
-      "link": "https://news.hada.io/topic?id=39148",
-      "date": "2026-12-17 09:41",
-      "summary": "사람들이 Claude로 써서 보내는 장문의 글 이 감당할 수 없을 만큼 쏟아지고 있음 프롬프트 한두 문장 을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님 Claude가 쓴 글을 스스로..."
+      "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
+      "link": "https://news.hada.io/topic?id=39196",
+      "date": "2026-12-18 09:30",
+      "summary": "오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM) 의 사용 경험을 Rust로 처음부터 새롭게 구현 기존 IDM에 익숙한 다운로드 목록, 카테고리, 진행 상황..."
     },
     {
-      "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
-      "link": "https://news.hada.io/topic?id=39147",
-      "date": "2026-12-17 09:40",
-      "summary": "GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리할 수 있도록 설계한 3,200만 파라미터 규모의 초경량 문서 파싱 모델 문자 영역 감지와 인식을 담당하는 OCR 모델에 표와 문서 레이아웃을..."
+      "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
+      "link": "https://news.hada.io/topic?id=39195",
+      "date": "2026-12-18 09:20",
+      "summary": "Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 Realtime1-Mini 의 핵심 모델 2종과 가중치를 공개 상대가 “네, 네” 하고 맞장구를 치면 설명을 이어가고,..."
     },
     {
-      "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
-      "link": "https://news.hada.io/topic?id=39146",
-      "date": "2026-12-17 09:34",
-      "summary": "안녕하세요. 평소 메인 코딩은 codex나 antigravity cli로 하는데, 리뷰나 웹 리서치할 때 사이드킥으로 사용 가능한 AI 코딩 에이전트입니다. 또는 메인 모델 토큰이 바닥났을 때, g..."
+      "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
+      "link": "https://news.hada.io/topic?id=39194",
+      "date": "2026-12-18 08:32",
+      "summary": "1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점을 발견 보관함의 잠금이 풀려 있으면 웹페이지가 추천 메뉴의..."
     },
     {
-      "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
-      "link": "https://news.hada.io/topic?id=39145",
-      "date": "2026-12-17 09:30",
-      "summary": "AI 에이전트가 3D 모델을 생성하고, 검증하고, 수정하는 과정 을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진 기존에는 Blender를 설치하고 Python API( bpy )로..."
+      "title": "Google 데스크톱 검색, 이제 결과 4페이지부터 로그인 요구",
+      "link": "https://news.hada.io/topic?id=39193",
+      "date": "2026-12-18 07:38",
+      "summary": "Google이 12월 16일부터 데스크톱에서 검색 결과 4페이지 로 넘어갈 때 계정 로그인을 요구함 로그인하지 않아도 검색어마다 상위 30개 결과 는 볼 수 있으며, 더 보려면 사람인지 확인하기 위..."
     },
     {
-      "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
-      "link": "https://news.hada.io/topic?id=39142",
-      "date": "2026-12-17 07:47",
-      "summary": "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1 과 주로 영어에 최적화한 Gemini Live Duplex 1 을 공개함 Gemini Live..."
+      "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+      "link": "https://news.hada.io/topic?id=39192",
+      "date": "2026-12-18 07:35",
+      "summary": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra 로 재조립해 전체 종이 조각의 89.7% 를 배치함 FBI는 앞서 Matchmaker 소프트웨어..."
     },
     {
-      "title": "Redis, 침해 사고 확인…고객 데이터베이스 26개의 백업 데이터 8.4MB 탈취돼",
-      "link": "https://news.hada.io/topic?id=39141",
-      "date": "2026-12-17 07:44",
-      "summary": "공격자가 탈취한 GitHub 토큰 으로 Redis의 공개 및 내부 저장소에 악성 워크플로를 추가하고 빌드 및 테스트 시스템에서 무단으로 코드를 실행해 일부 인증 정보가 노출됨 백업 데이터 유출은 서..."
+      "title": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
+      "link": "https://news.hada.io/topic?id=39191",
+      "date": "2026-12-18 05:32",
+      "summary": "Mistral이 NVIDIA와 공동 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash 를 프리뷰로 공개함 두 모델 모두 100만 토큰 컨텍스트 와 한국어를 포함한 49개 언어를 지원하..."
     },
     {
-      "title": "iOS에서 ‘허용 안 함’을 눌러도 앱의 카메라 접근을 막지 못했던 버그",
-      "link": "https://news.hada.io/topic?id=39140",
-      "date": "2026-12-17 06:39",
-      "summary": "CVE-2026-86990 취약점으로 카메라 접근 권한이 거부된 앱이 Apple의 측정(Measure) 앱 권한을 이용해 실시간 카메라 영상을 수신할 수 있었음 카메라 데몬이 모든 앱의 카메라 소스..."
+      "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+      "link": "https://news.hada.io/topic?id=39190",
+      "date": "2026-12-18 04:41",
+      "summary": "Anthropic이 자사 과학자들과 Claude가 함께 세운 생물학 가설 270건 을 Claude Conjectures 에 공개함 두 달간 수천 개의 Claude 에이전트가 공개 유전체·단백질 구조..."
     },
     {
-      "title": "Own Your Phone - 스마트폰 부트로더 잠금 해제와 운영체제 선택권을 요구하는 시민운동",
-      "link": "https://news.hada.io/topic?id=39139",
-      "date": "2026-12-17 06:36",
-      "summary": "Own Your Phone 은 모든 소비자 기기에서 부트로더 잠금 해제와 소프트웨어 선택의 자유를 법으로 보장받기 위해 유럽시민발의(ECI) 를 준비 중임 제조사 허가 없이도 제품 보증을 유지한 채..."
+      "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+      "link": "https://news.hada.io/topic?id=39189",
+      "date": "2026-12-18 04:38",
+      "summary": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨 주차장 차..."
     },
     {
-      "title": "절대반지의 유혹 - 직접 고쳐 쓸 수 없다면 자유 소프트웨어일까?",
-      "link": "https://news.hada.io/topic?id=39138",
-      "date": "2026-12-17 06:02",
-      "summary": "Joey Hess는 코드가 명세대로 동작한다는 증명까지 갖춘 TLS 구현 이 오히려 자유 소프트웨어의 미래를 위협할 수 있다고 봄 어셈블리 코드와 증명을 모두 기계가 만든다면, 사람이 직접 읽고 고..."
+      "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+      "link": "https://news.hada.io/topic?id=39188",
+      "date": "2026-12-18 03:39",
+      "summary": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격"
     }
   ]
 };
