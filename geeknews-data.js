@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-18 14:12",
+  "updated": "2026-12-19 14:01",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "CVE-2026-128988: PHP 레거시 문자셋에서 셸 이스케이프 우회로 명령어 주입 가능",
-      "link": "https://news.hada.io/topic?id=39203",
-      "date": "2026-12-18 10:33",
-      "summary": "PHP가 멀티바이트 문자에 포함된 셸 특수문자를 이스케이프하지 않아, 인증되지 않은 공격자가 PHP 프로세스 권한으로 임의 명령을 실행 할 수 있는 치명적 취약점임 요청 데이터를 mail() 의 다..."
+      "title": "Immich v4.0 - FUTO Backups로 클라우드 백업 지원",
+      "link": "https://news.hada.io/topic?id=39290",
+      "date": "2026-12-19 13:33",
+      "summary": "FUTO Backups 공개 베타를 통합해 현재 무료로 클라우드 백업을 이용할 수 있으며, 2027년 1월 중 월 3달러부터 유료화할 예정임 패스키 로그인 을 지원하고, Apprise 연동으로 Si..."
     },
     {
-      "title": "영국, 귀족원을 폐지하고 선출직 상원으로 대체 추진",
-      "link": "https://news.hada.io/topic?id=39201",
-      "date": "2026-12-18 10:13",
-      "summary": "앤디 번햄 영국 총리가 10개년 국정 계획 을 발표하며, 현 의회 임기 중 입법을 마치고 다음 총선에서 영국의 각 구성국과 지역을 대표하는 상원을 선출하겠다고 밝힘 버킹엄궁 은 이례적으로 공식 성명..."
+      "title": "Redis, GitHub 침해 확인… 공격자가 탈취한 계정으로 패키지 서명 키 보관 환경까지 접근",
+      "link": "https://news.hada.io/topic?id=39289",
+      "date": "2026-12-19 12:33",
+      "summary": "공격자가 Redis 엔지니어 2명의 GitHub 계정 을 탈취해 공개 저장소 최소 9곳에 CI 시크릿을 빼내는 GitHub Actions 워크플로를 추가함 침해된 빌드 환경 중 한 곳에는 Redis..."
     },
     {
-      "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
-      "link": "https://news.hada.io/topic?id=39200",
-      "date": "2026-12-18 10:10",
-      "summary": "Keycloak 인증 우회 및 계정 탈취 취약점"
+      "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
+      "link": "https://news.hada.io/topic?id=39286",
+      "date": "2026-12-19 11:06",
+      "summary": "Claude에서 네이버 메일을 찾아 읽고, 네이버 캘린더 일정을 조회·등록하고, 일정 장소까지 몇 시에 나서야 하는지 물어볼 수 있게 해 주는 MCP 서버입니다. Claude 데스크톱에서는 Rele..."
     },
     {
-      "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
-      "link": "https://news.hada.io/topic?id=39199",
-      "date": "2026-12-18 10:10",
-      "summary": "HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함 제품 시장 적합성(PMF)을 찾기 전에도 제품 사..."
+      "title": "평범한 파일에 숨은 데이터 - 사진의 GPS 좌표부터 PNG 한 장에 담긴 게임까지",
+      "link": "https://news.hada.io/topic?id=39285",
+      "date": "2026-12-19 11:00",
+      "summary": "이미지 뷰어에서는 평범한 그림으로 보이는 PNG 파일에 화이트보드 편집 원본 이나 실행 가능한 게임 하나를 통째로 담을 수 있음 Excalidraw는 PNG가 텍스트를 저장할 수 있도록 마련한 공간..."
     },
     {
-      "title": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
-      "link": "https://news.hada.io/topic?id=39198",
-      "date": "2026-12-18 10:00",
-      "summary": "Smart Bear를 매각하고 WP Engine에서 여러 회사를 인수한 제이슨 코언 은 인수 제안이 한 번도 오지 않아도 계속 운영하고 싶은 회사를 만들라고 조언함 매출과 이익이 꾸준히 늘면 창업자..."
+      "title": "Swarmholler - Anna’s Archive와 다른 도서 및 논문 카탈로그를 오프라인으로 검색",
+      "link": "https://news.hada.io/topic?id=39284",
+      "date": "2026-12-19 10:53",
+      "summary": "Anna’s Archive 데이터베이스 덤프와 다른 카탈로그로 SQLite 인덱스 를 구축해 브라우저나 터미널에서 네트워크 연결 없이 검색할 수 있음 파일을 선택하면 해당 파일이 담긴 토렌트 를 찾..."
     },
     {
-      "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
-      "link": "https://news.hada.io/topic?id=39197",
-      "date": "2026-12-18 09:40",
-      "summary": "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측 하는 시계열 파운데이션 모델 이번 버전에서는 과거 데이터만으로는 알 수 없는 미래..."
+      "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
+      "link": "https://news.hada.io/topic?id=39283",
+      "date": "2026-12-19 10:50",
+      "summary": "chonk.cpp 는 llama.cpp를 수정해 49.72GiB 모델 중 44.6GiB의 전문가 가중치를 시스템 RAM에 두고, GPU에는 필요한 전문가를 캐싱해 추론하는 프로젝트 v1에서 초당 1..."
     },
     {
-      "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
-      "link": "https://news.hada.io/topic?id=39196",
-      "date": "2026-12-18 09:30",
-      "summary": "오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM) 의 사용 경험을 Rust로 처음부터 새롭게 구현 기존 IDM에 익숙한 다운로드 목록, 카테고리, 진행 상황..."
+      "title": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
+      "link": "https://news.hada.io/topic?id=39282",
+      "date": "2026-12-19 10:50",
+      "summary": "Eugene Yan이 NeurIPS 2026 워크숍 기조연설에서 AI에 일을 맡길 때 매번 성공하는 과제가 얼마나 되는지 , 결과를 검토하고 고치는 데 사람의 시간이 얼마나 드는지 평가하자고 제안함..."
     },
     {
-      "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
-      "link": "https://news.hada.io/topic?id=39195",
-      "date": "2026-12-18 09:20",
-      "summary": "Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 Realtime1-Mini 의 핵심 모델 2종과 가중치를 공개 상대가 “네, 네” 하고 맞장구를 치면 설명을 이어가고,..."
+      "title": "CockroachDB, 새 버전부터 소스 코드 비공개로 전환",
+      "link": "https://news.hada.io/topic?id=39281",
+      "date": "2026-12-19 10:47",
+      "summary": "Cockroach Labs가 CockroachDB 와 고성능 스토리지 엔진 Pebble 의 개발을 비공개 저장소로 옮기고, 새 버전의 소스 코드 공개를 중단함 AI로 공개 코드의 취약점을 발견하고..."
     },
     {
-      "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
-      "link": "https://news.hada.io/topic?id=39194",
-      "date": "2026-12-18 08:32",
-      "summary": "1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점을 발견 보관함의 잠금이 풀려 있으면 웹페이지가 추천 메뉴의..."
+      "title": "Anthropic이 형식 검증한 Rattle 파서의 버그 3가지",
+      "link": "https://news.hada.io/topic?id=39280",
+      "date": "2026-12-19 10:44",
+      "summary": "Anthropic의 Rust 계열 언어 Rattle 은 파서와 문법 명세의 일치 여부를 검증했지만, 명세 자체가 설계 의도와 달리 세 종류의 프로그램을 거부하는 것으로 보임 match 분기 앞에 힌..."
     },
     {
-      "title": "Google 데스크톱 검색, 이제 결과 4페이지부터 로그인 요구",
-      "link": "https://news.hada.io/topic?id=39193",
-      "date": "2026-12-18 07:38",
-      "summary": "Google이 12월 16일부터 데스크톱에서 검색 결과 4페이지 로 넘어갈 때 계정 로그인을 요구함 로그인하지 않아도 검색어마다 상위 30개 결과 는 볼 수 있으며, 더 보려면 사람인지 확인하기 위..."
+      "title": "GTA VI, 이제 Linux에서 30 FPS로 플레이 가능",
+      "link": "https://news.hada.io/topic?id=39279",
+      "date": "2026-12-19 10:41",
+      "summary": "PortWatch VI에는 GTA VI의 PC 실행 상태가 ‘ 아직 불가 ’로 표시되며, Hacker News 제목과 달리 본문에서는 Linux에서 30 FPS 로 실행한 결과를 확인할 수 없음 유..."
     },
     {
-      "title": "엡스타인 파일 속 파쇄 문서 복원하기",
-      "link": "https://news.hada.io/topic?id=39192",
-      "date": "2026-12-18 07:35",
-      "summary": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra 로 재조립해 전체 종이 조각의 89.7% 를 배치함 FBI는 앞서 Matchmaker 소프트웨어..."
+      "title": "AI 검색의 ‘새로운’ SEO 기법 7가지, 뿌리는 웹보다 오래됐다",
+      "link": "https://news.hada.io/topic?id=39278",
+      "date": "2026-12-19 10:40",
+      "summary": "AI 검색 최적화의 핵심 원리는 수십 년 전 도서관학, 인지심리학, 정보 검색 연구에서 나왔고, 달라진 건 이를 대규모로 적용할 수 있게 된 점 임 다른 출처의 인용을 바탕으로 신뢰도를 판단하는 방..."
     },
     {
-      "title": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
-      "link": "https://news.hada.io/topic?id=39191",
-      "date": "2026-12-18 05:32",
-      "summary": "Mistral이 NVIDIA와 공동 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash 를 프리뷰로 공개함 두 모델 모두 100만 토큰 컨텍스트 와 한국어를 포함한 49개 언어를 지원하..."
+      "title": "45분 만에 첫 웹사이트를 만든 DoorDash, AI 시대에는 어떻게 개발할까? [영상]",
+      "link": "https://news.hada.io/topic?id=39277",
+      "date": "2026-12-19 10:30",
+      "summary": "DoorDash 공동 창업자 Andy Fang 이 Y Combinator(YC) CEO Garry Tan 과 Startup School Taipei에서 초기 배달 수요를 검증한 과정과 AI가 바꾼..."
     },
     {
-      "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
-      "link": "https://news.hada.io/topic?id=39190",
-      "date": "2026-12-18 04:41",
-      "summary": "Anthropic이 자사 과학자들과 Claude가 함께 세운 생물학 가설 270건 을 Claude Conjectures 에 공개함 두 달간 수천 개의 Claude 에이전트가 공개 유전체·단백질 구조..."
+      "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
+      "link": "https://news.hada.io/topic?id=39276",
+      "date": "2026-12-19 10:20",
+      "summary": "금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 Abraham Thomas 가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리 Claude Cod..."
     },
     {
-      "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
-      "link": "https://news.hada.io/topic?id=39189",
-      "date": "2026-12-18 04:38",
-      "summary": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨 주차장 차..."
+      "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
+      "link": "https://news.hada.io/topic?id=39275",
+      "date": "2026-12-19 10:10",
+      "summary": "Battery Ventures의 2026 AI 현황 보고서 에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는..."
     },
     {
-      "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
-      "link": "https://news.hada.io/topic?id=39188",
-      "date": "2026-12-18 03:39",
-      "summary": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격"
+      "title": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
+      "link": "https://news.hada.io/topic?id=39274",
+      "date": "2026-12-19 10:00",
+      "summary": "HashiCorp 공동 창업자이자 Ghostty 개발자인 Mitchell Hashimoto는 AI 시대에는 신입 엔지니어도 관리자처럼 어떤 일을 맡기고 어디에 직접 개입할지 판단해야 한다고 봄 AI..."
     }
   ]
 };
