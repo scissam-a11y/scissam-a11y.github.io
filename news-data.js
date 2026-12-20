@@ -1,7 +1,13 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-19 14:01",
+  "updated": "2026-12-20 13:52",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
+      "date": "2026-12-19 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
+      "description": "1,2부\n[역시나 박정호]\nAI 해킹 사건의 전말\n-박정호 교수 (명지대)"
+    },
     {
       "title": "[플러스] 12/18(금) 네타냐후 실각 이스라엘 전환점? - 성일광 교수 (서강대)",
       "date": "2026-12-18 22:00",
@@ -55,12 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-15 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261215.mp3",
       "description": "1,2부\n역대급 엔저의 의미\n- 홍춘욱 대표 (프리즘 투자자문)"
-    },
-    {
-      "title": "[손경제] 12/15(화) 국민연금 자동조정장치 논의｜65세 정년 연장｜AI 물가 착시｜가계부채",
-      "date": "2026-12-15 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261215.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 국민연금 자동조정장치 도입 논의.. 수령액 줄어드나?\n2) 65세 정년 연장 놓고 노사 충돌.. 핵심 쟁점은?\n3) 美 물가 상승세.. AI가 불러온 착시 효과?\n4) 가계부채 비율 80% 아래로…반도체 호황 영향\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-이재연 한겨레신문 기자"
     }
   ]
 };

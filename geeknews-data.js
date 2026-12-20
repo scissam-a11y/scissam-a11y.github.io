@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-19 14:01",
+  "updated": "2026-12-20 13:52",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Immich v4.0 - FUTO Backups로 클라우드 백업 지원",
-      "link": "https://news.hada.io/topic?id=39290",
-      "date": "2026-12-19 13:33",
-      "summary": "FUTO Backups 공개 베타를 통합해 현재 무료로 클라우드 백업을 이용할 수 있으며, 2027년 1월 중 월 3달러부터 유료화할 예정임 패스키 로그인 을 지원하고, Apprise 연동으로 Si..."
+      "title": "2027년, AI 발전 속도 10배 빨라질 전망",
+      "link": "https://news.hada.io/topic?id=39336",
+      "date": "2026-12-20 13:04",
+      "summary": "AI 역량은 기하급수적으로 성장 하지만 정보 전달과 실제 도입은 선형적으로 진행돼, 최첨단 AI 연구소와 나머지 세상 사이의 이해도와 활용 격차가 커지고 있음 향후 2년간 AI를 일상적으로 쓰는 9..."
     },
     {
-      "title": "Redis, GitHub 침해 확인… 공격자가 탈취한 계정으로 패키지 서명 키 보관 환경까지 접근",
-      "link": "https://news.hada.io/topic?id=39289",
-      "date": "2026-12-19 12:33",
-      "summary": "공격자가 Redis 엔지니어 2명의 GitHub 계정 을 탈취해 공개 저장소 최소 9곳에 CI 시크릿을 빼내는 GitHub Actions 워크플로를 추가함 침해된 빌드 환경 중 한 곳에는 Redis..."
+      "title": "30년 넘게 겨울마다 ‘동면과 비슷한 상태’에 빠진 여성",
+      "link": "https://news.hada.io/topic?id=39335",
+      "date": "2026-12-20 10:31",
+      "summary": "암스테르담대 의료센터 연구진이 30년 넘게 겨울마다 저체온증과 활동량 감소 를 겪은 여성 환자 사례를 확인함 환자의 체온은 때때로 31°C 까지 떨어졌지만 매번 합병증 없이 회복함 부검 결과, 동면..."
     },
     {
-      "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
-      "link": "https://news.hada.io/topic?id=39286",
-      "date": "2026-12-19 11:06",
-      "summary": "Claude에서 네이버 메일을 찾아 읽고, 네이버 캘린더 일정을 조회·등록하고, 일정 장소까지 몇 시에 나서야 하는지 물어볼 수 있게 해 주는 MCP 서버입니다. Claude 데스크톱에서는 Rele..."
+      "title": "도시 위키가 인터넷을 다시 좀 재미있게 만들 수 있지 않을까",
+      "link": "https://news.hada.io/topic?id=39334",
+      "date": "2026-12-20 10:03",
+      "summary": "위키백과에 실리기 어려운 동네의 소소한 정보와 독특한 이야기를 주민들이 함께 기록하는 도시 위키 를 뉴욕에서 만들 계획임 미국 캘리포니아주 데이비스의 DavisWiki 는 전성기에 주민 약 70%가..."
     },
     {
-      "title": "평범한 파일에 숨은 데이터 - 사진의 GPS 좌표부터 PNG 한 장에 담긴 게임까지",
-      "link": "https://news.hada.io/topic?id=39285",
-      "date": "2026-12-19 11:00",
-      "summary": "이미지 뷰어에서는 평범한 그림으로 보이는 PNG 파일에 화이트보드 편집 원본 이나 실행 가능한 게임 하나를 통째로 담을 수 있음 Excalidraw는 PNG가 텍스트를 저장할 수 있도록 마련한 공간..."
+      "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
+      "link": "https://news.hada.io/topic?id=39333",
+      "date": "2026-12-20 09:40",
+      "summary": "하나로 합쳐진 이미지를 각각 독립적으로 편집할 수 있는 투명 배경의 RGBA 레이어 로 분리하는 60억 파라미터 모델 포스터, 상품 상세 이미지, 건축 그래픽 등에서 구성 요소를 개별적으로 추출 해..."
     },
     {
-      "title": "Swarmholler - Anna’s Archive와 다른 도서 및 논문 카탈로그를 오프라인으로 검색",
-      "link": "https://news.hada.io/topic?id=39284",
-      "date": "2026-12-19 10:53",
-      "summary": "Anna’s Archive 데이터베이스 덤프와 다른 카탈로그로 SQLite 인덱스 를 구축해 브라우저나 터미널에서 네트워크 연결 없이 검색할 수 있음 파일을 선택하면 해당 파일이 담긴 토렌트 를 찾..."
+      "title": "Claude API 요금을 내지 마세요",
+      "link": "https://news.hada.io/topic?id=39332",
+      "date": "2026-12-20 09:34",
+      "summary": "Artificial Analysis의 Intelligence Index에서 Claude Fable 5.2 를 제외한 모든 Claude 모델에는 비용이 더 낮으면서 점수도 높은 경쟁 모델이 있음 토큰..."
     },
     {
-      "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
-      "link": "https://news.hada.io/topic?id=39283",
-      "date": "2026-12-19 10:50",
-      "summary": "chonk.cpp 는 llama.cpp를 수정해 49.72GiB 모델 중 44.6GiB의 전문가 가중치를 시스템 RAM에 두고, GPU에는 필요한 전문가를 캐싱해 추론하는 프로젝트 v1에서 초당 1..."
+      "title": "go-linux - Go 프로세스 안에서 실제 Linux 커널을 실행하는 라이브러리",
+      "link": "https://news.hada.io/topic?id=39331",
+      "date": "2026-12-20 09:30",
+      "summary": "linux.New 를 호출할 때마다 Go 프로세스 안에서 Linux가 부팅 되고 각 인스턴스가 자체 커널과 파일 시스템, 네트워크 스택을 갖게 됨 macOS와 Linux에서 별도의 데몬, 루트 권한..."
     },
     {
-      "title": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
-      "link": "https://news.hada.io/topic?id=39282",
-      "date": "2026-12-19 10:50",
-      "summary": "Eugene Yan이 NeurIPS 2026 워크숍 기조연설에서 AI에 일을 맡길 때 매번 성공하는 과제가 얼마나 되는지 , 결과를 검토하고 고치는 데 사람의 시간이 얼마나 드는지 평가하자고 제안함..."
+      "title": "Show GN: 연봉체크 - 국민연금 데이터로 회사 추정 연봉과 퇴사율 찾아보기",
+      "link": "https://news.hada.io/topic?id=39330",
+      "date": "2026-12-20 09:10",
+      "summary": "토스 미니앱으로 만든 연봉체크입니다. 궁금한 회사의 추정 연봉과 입·퇴사 흐름을 로그인 없이 찾아볼 수 있습니다. 토스 앱에서 '연봉체크'를 검색하거나 아래 링크로 바로 열 수 있습니다. https..."
     },
     {
-      "title": "CockroachDB, 새 버전부터 소스 코드 비공개로 전환",
-      "link": "https://news.hada.io/topic?id=39281",
-      "date": "2026-12-19 10:47",
-      "summary": "Cockroach Labs가 CockroachDB 와 고성능 스토리지 엔진 Pebble 의 개발을 비공개 저장소로 옮기고, 새 버전의 소스 코드 공개를 중단함 AI로 공개 코드의 취약점을 발견하고..."
+      "title": "미 검찰 “캘리포니아 남부 경찰관, Flock 카메라로 2년간 아내 추적”",
+      "link": "https://news.hada.io/topic?id=39329",
+      "date": "2026-12-20 08:37",
+      "summary": "뉴포트비치 경찰관 Erik Geoffroy가 경찰서의 Flock 자동 차량번호판 인식 시스템 으로 이혼 절차 중인 아내와 10대 딸을 추적한 혐의로 기소됨 검찰에 따르면 2024년 6월부터 2026..."
     },
     {
-      "title": "Anthropic이 형식 검증한 Rattle 파서의 버그 3가지",
-      "link": "https://news.hada.io/topic?id=39280",
-      "date": "2026-12-19 10:44",
-      "summary": "Anthropic의 Rust 계열 언어 Rattle 은 파서와 문법 명세의 일치 여부를 검증했지만, 명세 자체가 설계 의도와 달리 세 종류의 프로그램을 거부하는 것으로 보임 match 분기 앞에 힌..."
+      "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+      "link": "https://news.hada.io/topic?id=39328",
+      "date": "2026-12-20 08:34",
+      "summary": "Dump Claude 는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임 캠페인에 따르면 차기 Opus 는 대규모 언어..."
     },
     {
-      "title": "GTA VI, 이제 Linux에서 30 FPS로 플레이 가능",
-      "link": "https://news.hada.io/topic?id=39279",
-      "date": "2026-12-19 10:41",
-      "summary": "PortWatch VI에는 GTA VI의 PC 실행 상태가 ‘ 아직 불가 ’로 표시되며, Hacker News 제목과 달리 본문에서는 Linux에서 30 FPS 로 실행한 결과를 확인할 수 없음 유..."
+      "title": "알리바바, 한 번에 최대 45초 영상을 생성하는 AI 모델 HappyWan 공개",
+      "link": "https://news.hada.io/topic?id=39327",
+      "date": "2026-12-20 08:00",
+      "summary": "알리바바가 기존 Wan과 HappyHorse를 기반으로 개발한 차세대 AI 영상 생성 모델 HappyWan 을 공개 한 번의 생성으로 최대 45초 분량의 영상과 대화, 배경음악, 효과음 을 함께 생..."
     },
     {
-      "title": "AI 검색의 ‘새로운’ SEO 기법 7가지, 뿌리는 웹보다 오래됐다",
-      "link": "https://news.hada.io/topic?id=39278",
-      "date": "2026-12-19 10:40",
-      "summary": "AI 검색 최적화의 핵심 원리는 수십 년 전 도서관학, 인지심리학, 정보 검색 연구에서 나왔고, 달라진 건 이를 대규모로 적용할 수 있게 된 점 임 다른 출처의 인용을 바탕으로 신뢰도를 판단하는 방..."
+      "title": "이제 Claude를 떠날 때다",
+      "link": "https://news.hada.io/topic?id=39326",
+      "date": "2026-12-20 07:30",
+      "summary": "Yann LeCun 이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema 를 태그함 “ Time to declaude ”라는 문구를 인용함 여기서 declaude 는..."
     },
     {
-      "title": "45분 만에 첫 웹사이트를 만든 DoorDash, AI 시대에는 어떻게 개발할까? [영상]",
-      "link": "https://news.hada.io/topic?id=39277",
-      "date": "2026-12-19 10:30",
-      "summary": "DoorDash 공동 창업자 Andy Fang 이 Y Combinator(YC) CEO Garry Tan 과 Startup School Taipei에서 초기 배달 수요를 검증한 과정과 AI가 바꾼..."
+      "title": "1Password, 가짜 채용 면접으로 인한 보안 침해 이후 사내 Linux 기기 사용 중단 예정",
+      "link": "https://news.hada.io/topic?id=39325",
+      "date": "2026-12-20 06:38",
+      "summary": "1Password 개발자가 가짜 채용 담당자에게 받은 악성 코딩 과제 를 개인 컴퓨터에서 실행한 뒤, 고객 데이터와 비공개 소스 코드가 유출됨 공격자는 기존 SSH 연결 을 통해 개인 컴퓨터에서 필..."
     },
     {
-      "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
-      "link": "https://news.hada.io/topic?id=39276",
-      "date": "2026-12-19 10:20",
-      "summary": "금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 Abraham Thomas 가 Anthropic과 OpenAI도 탐낼 만큼 큰 시장에서 스타트업이 경쟁할 방법을 정리 Claude Cod..."
+      "title": "Tell HN: LinkedIn이 Premium을 팔려고 사기 수법까지 쓰고 있습니다",
+      "link": "https://news.hada.io/topic?id=39324",
+      "date": "2026-12-20 06:35",
+      "summary": "LinkedIn에서 서비스 요청 알림 을 받은 지 약 10분 만에 Premium 최상위 요금제 를 결제했는데, 결제 직후 요청 목록이 텅 비었음 최근 LinkedIn은 서비스 요청 목록 을 Prem..."
     },
     {
-      "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
-      "link": "https://news.hada.io/topic?id=39275",
-      "date": "2026-12-19 10:10",
-      "summary": "Battery Ventures의 2026 AI 현황 보고서 에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는..."
+      "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+      "link": "https://news.hada.io/topic?id=39323",
+      "date": "2026-12-20 05:40",
+      "summary": "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분 을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고 있음 논문 수로 연구자를 평가하는..."
     },
     {
-      "title": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
-      "link": "https://news.hada.io/topic?id=39274",
-      "date": "2026-12-19 10:00",
-      "summary": "HashiCorp 공동 창업자이자 Ghostty 개발자인 Mitchell Hashimoto는 AI 시대에는 신입 엔지니어도 관리자처럼 어떤 일을 맡기고 어디에 직접 개입할지 판단해야 한다고 봄 AI..."
+      "title": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
+      "link": "https://news.hada.io/topic?id=39322",
+      "date": "2026-12-20 05:37",
+      "summary": "Google에서 사임한 Neel Nanda 는 AI 발전 속도 가 지나치게 빠르다고 판단함 현재 추세로는 AI 안전성과 해석 가능성 문제를 제때 해결하기 어렵다고 봄 AI 개발 속도 를 늦추는 일이..."
     }
   ]
 };
