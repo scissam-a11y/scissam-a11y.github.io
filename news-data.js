@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-20 13:52",
+  "updated": "2026-12-21 14:28",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
+      "date": "2026-12-21 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 美, 중국차 진입 제한법 통과.. 국내차 득실은?\n2) 무역흑자 압박하는 트럼프.. 또 대미 투자 요구?\n3) 새벽배송 근무 제한 논란.. 기사들 집단 반발도\n-김근희 머니투데이 기자\n-신재근 한국경제TV 기자\n\n[친절한 경제]\n수수료 없는 트래블카드는 어떻게 돈을 버나요?\n-청취자 이숙영 씨\n"
+    },
+    {
+      "title": "[플러스] 12/20(일) 한정선 논란과 한국 F&B 시장 - 유정수 대표 (글로우 서울)",
+      "date": "2026-12-20 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
+      "description": "1,2부\n한정선 논란과\n한국 F&B 시장\n- 유정수 대표 (글로우 서울)"
+    },
     {
       "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
       "date": "2026-12-19 22:00",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-16 22:05",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261216.mp3",
       "description": "1부\n[업되는 기업]\n칩플레이션과 반도체 정점론\n- 하수정 경제 전문 기자\n\n2부\nK배터리 산업 전망\n- 이안나 연구원 (유안타 증권)"
-    },
-    {
-      "title": "[손경제] 12/16(수) 한은 추가 금리 인상 시사｜유럽판 IRA 한국산 부품 인정｜정기적금 역대 최대｜고령층 1인 가구 급증",
-      "date": "2026-12-16 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261216.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 한은 \"유가 잡혀도 물가 여전\".. 긴축 필요성 시사\n2) 유럽판 IRA 시행 추진.. 한국 자동차 업계 영향은?\n3) 5대 은행 정기적금 역대 최대.. 48조 몰렸다\n4) 1인 가구 비중 역대 최고.. 고령층 증가세 뚜렷\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n넷플릭스 구독료도 무역수지에 포함되나요?\n-청취자 김성혜 씨"
-    },
-    {
-      "title": "[플러스] 12/15(화) 역대급 엔저의 의미 - 홍춘욱 대표 (프리즘 투자자문)",
-      "date": "2026-12-15 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261215.mp3",
-      "description": "1,2부\n역대급 엔저의 의미\n- 홍춘욱 대표 (프리즘 투자자문)"
     }
   ]
 };

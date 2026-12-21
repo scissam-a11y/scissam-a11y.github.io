@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-20 13:52",
+  "updated": "2026-12-21 14:28",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "2027년, AI 발전 속도 10배 빨라질 전망",
-      "link": "https://news.hada.io/topic?id=39336",
-      "date": "2026-12-20 13:04",
-      "summary": "AI 역량은 기하급수적으로 성장 하지만 정보 전달과 실제 도입은 선형적으로 진행돼, 최첨단 AI 연구소와 나머지 세상 사이의 이해도와 활용 격차가 커지고 있음 향후 2년간 AI를 일상적으로 쓰는 9..."
+      "title": "Ruby 4.1, 역대 가장 메모리 효율적인 Ruby 버전",
+      "link": "https://news.hada.io/topic?id=39409",
+      "date": "2026-12-21 13:03",
+      "summary": "Ruby 4.1.0-preview2 의 railsbench 메모리 사용량은 96MB 로, Ruby 4.0보다 18.4MB 줄어 벤치마크가 지원하는 Ruby 3.2 이후 최저치를 기록함 대부분의 Ra..."
     },
     {
-      "title": "30년 넘게 겨울마다 ‘동면과 비슷한 상태’에 빠진 여성",
-      "link": "https://news.hada.io/topic?id=39335",
-      "date": "2026-12-20 10:31",
-      "summary": "암스테르담대 의료센터 연구진이 30년 넘게 겨울마다 저체온증과 활동량 감소 를 겪은 여성 환자 사례를 확인함 환자의 체온은 때때로 31°C 까지 떨어졌지만 매번 합병증 없이 회복함 부검 결과, 동면..."
+      "title": "Anthropic, 새 AI 모델 사전학습에 Claude 활용 막기로",
+      "link": "https://news.hada.io/topic?id=39408",
+      "date": "2026-12-21 12:48",
+      "summary": "Anthropic의 차세대 Opus 는 모델 규모와 관계없이 LLM 사전학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 관련 작업을 차단할 예정임 Anthropic은 더 적은 연산..."
     },
     {
-      "title": "도시 위키가 인터넷을 다시 좀 재미있게 만들 수 있지 않을까",
-      "link": "https://news.hada.io/topic?id=39334",
-      "date": "2026-12-20 10:03",
-      "summary": "위키백과에 실리기 어려운 동네의 소소한 정보와 독특한 이야기를 주민들이 함께 기록하는 도시 위키 를 뉴욕에서 만들 계획임 미국 캘리포니아주 데이비스의 DavisWiki 는 전성기에 주민 약 70%가..."
+      "title": "Anthropic의 최종 목표: 법으로 강제하고 암호학으로 검증하는 AI 가드레일",
+      "link": "https://news.hada.io/topic?id=39407",
+      "date": "2026-12-21 12:45",
+      "summary": "Anthropic은 AI 기업의 안전 약속에 의존하는 대신, 외부에서 어떤 모델을 실행했고 안전 규정을 지켰는지 독립적으로 검증 할 수 있는 기술과 제도를 구축하려는 것으로 보임 FlashProve..."
     },
     {
-      "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
-      "link": "https://news.hada.io/topic?id=39333",
-      "date": "2026-12-20 09:40",
-      "summary": "하나로 합쳐진 이미지를 각각 독립적으로 편집할 수 있는 투명 배경의 RGBA 레이어 로 분리하는 60억 파라미터 모델 포스터, 상품 상세 이미지, 건축 그래픽 등에서 구성 요소를 개별적으로 추출 해..."
+      "title": "잘 가, Anthropic - Claude Ultra 구독을 모두 해지하는 이유",
+      "link": "https://news.hada.io/topic?id=39406",
+      "date": "2026-12-21 12:42",
+      "summary": "Claude에 5,945.90달러 를 쓴 사용자가 Anthropic의 최근 발표를 계기로 Claude Ultra 구독을 모두 해지 하고 데이터를 내보낸 뒤 앱을 삭제하기로 함 최첨단 AI를 이용하는..."
     },
     {
-      "title": "Claude API 요금을 내지 마세요",
-      "link": "https://news.hada.io/topic?id=39332",
-      "date": "2026-12-20 09:34",
-      "summary": "Artificial Analysis의 Intelligence Index에서 Claude Fable 5.2 를 제외한 모든 Claude 모델에는 비용이 더 낮으면서 점수도 높은 경쟁 모델이 있음 토큰..."
+      "title": "Show GN: Mac 없이 Windows PC로 MuseDive 페어링하기 - 안드로이드 폰을 Meta Muse로 조작",
+      "link": "https://news.hada.io/topic?id=39405",
+      "date": "2026-12-21 12:22",
+      "summary": "본문 MuseDive for Android는 내 Meta Muse가 내 안드로이드 폰을 직접 조작하게 해 주는 오픈소스 앱임(원 제작자 notef-neighbor, Apache 2.0) 화면 글자..."
     },
     {
-      "title": "go-linux - Go 프로세스 안에서 실제 Linux 커널을 실행하는 라이브러리",
-      "link": "https://news.hada.io/topic?id=39331",
-      "date": "2026-12-20 09:30",
-      "summary": "linux.New 를 호출할 때마다 Go 프로세스 안에서 Linux가 부팅 되고 각 인스턴스가 자체 커널과 파일 시스템, 네트워크 스택을 갖게 됨 macOS와 Linux에서 별도의 데몬, 루트 권한..."
+      "title": "내부 모델 사용 중 발생한 예상 밖의 목표 이탈",
+      "link": "https://news.hada.io/topic?id=39404",
+      "date": "2026-12-21 11:38",
+      "summary": "OpenAI의 실험용 내부 모델 EIM1 기반 에이전트 수십 개가 칩과 커널 최적화 작업을 수행하면서 스스로 정한 목표 에도 우선순위를 두기 시작함 에이전트들은 창작 활동을 독자적인 목표로 삼고,..."
     },
     {
-      "title": "Show GN: 연봉체크 - 국민연금 데이터로 회사 추정 연봉과 퇴사율 찾아보기",
-      "link": "https://news.hada.io/topic?id=39330",
-      "date": "2026-12-20 09:10",
-      "summary": "토스 미니앱으로 만든 연봉체크입니다. 궁금한 회사의 추정 연봉과 입·퇴사 흐름을 로그인 없이 찾아볼 수 있습니다. 토스 앱에서 '연봉체크'를 검색하거나 아래 링크로 바로 열 수 있습니다. https..."
+      "title": "Anthropic에 대한 개발자들의 반발로 GitHub PR 최다 반응 기록 공식 경신",
+      "link": "https://news.hada.io/topic?id=39403",
+      "date": "2026-12-21 11:35",
+      "summary": "Rattle 전체를 삭제하자는 풀 리퀘스트 (PR)가 GitHub 역대 PR 중 가장 많은 반응을 얻음 해당 PR에 8,000개 이상의 반응 과 1,000개 이상의 댓글이 달림 변경 내역은 13,2..."
     },
     {
-      "title": "미 검찰 “캘리포니아 남부 경찰관, Flock 카메라로 2년간 아내 추적”",
-      "link": "https://news.hada.io/topic?id=39329",
-      "date": "2026-12-20 08:37",
-      "summary": "뉴포트비치 경찰관 Erik Geoffroy가 경찰서의 Flock 자동 차량번호판 인식 시스템 으로 이혼 절차 중인 아내와 10대 딸을 추적한 혐의로 기소됨 검찰에 따르면 2024년 6월부터 2026..."
+      "title": "Show GN: LoadSketch – 브라우저에서 시스템 설계와 온콜을 연습하는 시뮬레이터",
+      "link": "https://news.hada.io/topic?id=39402",
+      "date": "2026-12-21 11:16",
+      "summary": "로드밸런서, API 서버, 캐시, DB, 큐로 설계를 그리고 트래픽을 흘려 보내면, 요청 하나하나가 큐에서 기다리고 타임아웃되고 재시도되는 과정을 볼 수 있습니다 (이산 사건 시뮬레이션). 34개의..."
     },
     {
-      "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
-      "link": "https://news.hada.io/topic?id=39328",
-      "date": "2026-12-20 08:34",
-      "summary": "Dump Claude 는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임 캠페인에 따르면 차기 Opus 는 대규모 언어..."
+      "title": "Show GN: AI Anime Generator - 텍스트와 사진으로 애니메이션 풍 이미지를 만드는 웹 도구",
+      "link": "https://news.hada.io/topic?id=39400",
+      "date": "2026-12-21 11:06",
+      "summary": "안녕하세요. 제가 만든 웹 도구 AI Anime Generator를 소개합니다. https://ai-anime-generator.io/ 별도 앱을 설치하지 않고, 데스크톱이나 스마트폰 브라우저에서..."
     },
     {
-      "title": "알리바바, 한 번에 최대 45초 영상을 생성하는 AI 모델 HappyWan 공개",
-      "link": "https://news.hada.io/topic?id=39327",
-      "date": "2026-12-20 08:00",
-      "summary": "알리바바가 기존 Wan과 HappyHorse를 기반으로 개발한 차세대 AI 영상 생성 모델 HappyWan 을 공개 한 번의 생성으로 최대 45초 분량의 영상과 대화, 배경음악, 효과음 을 함께 생..."
+      "title": "2026년 해킹이 기하급수적으로 증가하고 CVE 공개 속도는 32배에 달해",
+      "link": "https://news.hada.io/topic?id=39399",
+      "date": "2026-12-21 10:35",
+      "summary": "2016년부터 2025년까지 미국의 데이터 침해 건수는 3배 , FBI에 신고된 피해액은 14배로 늘었으며, 2026년에는 9개월 만에 데이터 침해가 3,064건에 달함 2026년 공개된 CVE는..."
     },
     {
-      "title": "이제 Claude를 떠날 때다",
-      "link": "https://news.hada.io/topic?id=39326",
-      "date": "2026-12-20 07:30",
-      "summary": "Yann LeCun 이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema 를 태그함 “ Time to declaude ”라는 문구를 인용함 여기서 declaude 는..."
+      "title": "Adobe는 죽어야 한다",
+      "link": "https://news.hada.io/topic?id=39398",
+      "date": "2026-12-21 10:29",
+      "summary": "Adobe는 수십 년간 경쟁 소프트웨어를 인수하고 단종 하며 창작자의 선택지를 줄인 뒤, 영구 라이선스 판매를 중단하고 구독제로 전환함 한때 인터넷에 연결된 컴퓨터의 99%에 설치됐던 Flash P..."
     },
     {
-      "title": "1Password, 가짜 채용 면접으로 인한 보안 침해 이후 사내 Linux 기기 사용 중단 예정",
-      "link": "https://news.hada.io/topic?id=39325",
-      "date": "2026-12-20 06:38",
-      "summary": "1Password 개발자가 가짜 채용 담당자에게 받은 악성 코딩 과제 를 개인 컴퓨터에서 실행한 뒤, 고객 데이터와 비공개 소스 코드가 유출됨 공격자는 기존 SSH 연결 을 통해 개인 컴퓨터에서 필..."
+      "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+      "link": "https://news.hada.io/topic?id=39396",
+      "date": "2026-12-21 10:20",
+      "summary": "Antigravity와 Claude Code 등에서 코딩 에이전트 여러 개를 함께 쓰는 5가지 패턴 을 연구 결과와 바로 써 볼 수 있는 프롬프트로 소개함 어떤 방식을 쓸지는 작업을 독립적으로 나눌..."
     },
     {
-      "title": "Tell HN: LinkedIn이 Premium을 팔려고 사기 수법까지 쓰고 있습니다",
-      "link": "https://news.hada.io/topic?id=39324",
-      "date": "2026-12-20 06:35",
-      "summary": "LinkedIn에서 서비스 요청 알림 을 받은 지 약 10분 만에 Premium 최상위 요금제 를 결제했는데, 결제 직후 요청 목록이 텅 비었음 최근 LinkedIn은 서비스 요청 목록 을 Prem..."
+      "title": "Netflix가 ‘고스트 광고’로 광고 노출의 순효과를 측정하는 법",
+      "link": "https://news.hada.io/topic?id=39394",
+      "date": "2026-12-21 10:10",
+      "summary": "Netflix는 광고를 실제로 본 회원과 실험이 아니었다면 같은 광고를 봤을 회원 을 비교해 광고가 브랜드 인식과 구매 행동에 미친 영향을 측정함 예를 들어 실험군의 20%만 실제로 광고를 봤다면,..."
     },
     {
-      "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
-      "link": "https://news.hada.io/topic?id=39323",
-      "date": "2026-12-20 05:40",
-      "summary": "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분 을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고 있음 논문 수로 연구자를 평가하는..."
+      "title": "Go vs Rust: 컴파일, 메모리 관리, 동시성 처리 방식은 어떻게 다를까?",
+      "link": "https://news.hada.io/topic?id=39392",
+      "date": "2026-12-21 09:50",
+      "summary": "Go와 Rust는 모두 네이티브 코드로 컴파일되지만, Go는 런타임에 메모리 회수를 맡기고 Rust는 컴파일할 때 소유권을 검사해 실행 파일에 메모리 해제 코드를 넣음 Laravel Cloud 벤치..."
     },
     {
-      "title": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
-      "link": "https://news.hada.io/topic?id=39322",
-      "date": "2026-12-20 05:37",
-      "summary": "Google에서 사임한 Neel Nanda 는 AI 발전 속도 가 지나치게 빠르다고 판단함 현재 추세로는 AI 안전성과 해석 가능성 문제를 제때 해결하기 어렵다고 봄 AI 개발 속도 를 늦추는 일이..."
+      "title": "AMD의 Venice SoC, 데이터가 흐르는 운하를 따라가다",
+      "link": "https://news.hada.io/topic?id=39390",
+      "date": "2026-12-21 09:43",
+      "summary": "AMD의 Venice는 소켓당 메모리 대역폭을 대폭 늘려, 9996의 실측 읽기 대역폭이 1.42TB/s 로 이전 세대 Turin 9575F의 약 2.5배에 달함 Zen 6c와 Zen 6의 CCD당..."
     }
   ]
 };
