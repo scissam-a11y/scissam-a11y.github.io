@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-21 14:28",
+  "updated": "2026-12-22 15:38",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Ruby 4.1, 역대 가장 메모리 효율적인 Ruby 버전",
-      "link": "https://news.hada.io/topic?id=39409",
-      "date": "2026-12-21 13:03",
-      "summary": "Ruby 4.1.0-preview2 의 railsbench 메모리 사용량은 96MB 로, Ruby 4.0보다 18.4MB 줄어 벤치마크가 지원하는 Ruby 3.2 이후 최저치를 기록함 대부분의 Ra..."
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://news.hada.io/topic?id=39490",
+      "date": "2026-12-22 14:29",
+      "summary": "게시일은 2026년 12월 21일 LFM3-DFlash2 드래프터 가족인 LFM3-1.7B-DFlash2 와 LFM3-VL-2B-DFlash2 를 낸다고 함. 각각 LFM3-1.7B 와 LFM3-V..."
     },
     {
-      "title": "Anthropic, 새 AI 모델 사전학습에 Claude 활용 막기로",
-      "link": "https://news.hada.io/topic?id=39408",
-      "date": "2026-12-21 12:48",
-      "summary": "Anthropic의 차세대 Opus 는 모델 규모와 관계없이 LLM 사전학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 관련 작업을 차단할 예정임 Anthropic은 더 적은 연산..."
+      "title": "Show GN: Appcanto - 스토어·광고 수익을 한곳에 모으고 Claude·Cursor에서 조회하는 앱",
+      "link": "https://news.hada.io/topic?id=39488",
+      "date": "2026-12-22 13:50",
+      "summary": "앱을 여러 개 운영하다보니 수익을 보려고 App Store Connect, Play Console, AdMob, AdSense를 돌아다니는 게 번거로워서 한곳에 모으는 앱을 만들었습니다. 스토어·광..."
     },
     {
-      "title": "Anthropic의 최종 목표: 법으로 강제하고 암호학으로 검증하는 AI 가드레일",
-      "link": "https://news.hada.io/topic?id=39407",
-      "date": "2026-12-21 12:45",
-      "summary": "Anthropic은 AI 기업의 안전 약속에 의존하는 대신, 외부에서 어떤 모델을 실행했고 안전 규정을 지켰는지 독립적으로 검증 할 수 있는 기술과 제도를 구축하려는 것으로 보임 FlashProve..."
+      "title": "DeepSeek의 저가 공세가 Anthropic의 AI 규제 로비를 부추겼을까?",
+      "link": "https://news.hada.io/topic?id=39487",
+      "date": "2026-12-22 13:44",
+      "summary": "AI 추론 비용을 추적해 온 글쓴이는 Anthropic이 오픈 모델과의 가격 경쟁에서 밀리자 정부 규제로 경쟁사를 견제하려는 것 아니냐 는 의문을 제기함 일반적인 코딩 작업에서 성능이 비슷하다고 본..."
     },
     {
-      "title": "잘 가, Anthropic - Claude Ultra 구독을 모두 해지하는 이유",
-      "link": "https://news.hada.io/topic?id=39406",
-      "date": "2026-12-21 12:42",
-      "summary": "Claude에 5,945.90달러 를 쓴 사용자가 Anthropic의 최근 발표를 계기로 Claude Ultra 구독을 모두 해지 하고 데이터를 내보낸 뒤 앱을 삭제하기로 함 최첨단 AI를 이용하는..."
+      "title": "Claude Sonnet 5.6과 Opus 5.6 출시, 단 Opus로는 LLM 사전학습 연구를 못 한다",
+      "link": "https://news.hada.io/topic?id=39486",
+      "date": "2026-12-22 13:41",
+      "summary": "Anthropic이 전작과 같은 가격에 Claude Sonnet 5.6과 Opus 5.6 을 출시하고, 일반 사용자용 Claude의 무료 모델로 Sonnet 5.6을 제공함 Anthropic은 Op..."
     },
     {
-      "title": "Show GN: Mac 없이 Windows PC로 MuseDive 페어링하기 - 안드로이드 폰을 Meta Muse로 조작",
-      "link": "https://news.hada.io/topic?id=39405",
-      "date": "2026-12-21 12:22",
-      "summary": "본문 MuseDive for Android는 내 Meta Muse가 내 안드로이드 폰을 직접 조작하게 해 주는 오픈소스 앱임(원 제작자 notef-neighbor, Apache 2.0) 화면 글자..."
+      "title": "Kimi K3.2 Flash 출시 - 일상 업무의 처리 속도와 비용에 초점을 맞춘 경량 모델",
+      "link": "https://news.hada.io/topic?id=39485",
+      "date": "2026-12-22 13:38",
+      "summary": "Kimi가 100만 토큰 컨텍스트 와 이미지 및 영상 입력을 기본 지원하는 자사 첫 Flash 모델 Kimi K3.2 Flash 를 공개함 API 요금은 100만 토큰당 입력 0.30달러, 출력 1..."
     },
     {
-      "title": "내부 모델 사용 중 발생한 예상 밖의 목표 이탈",
-      "link": "https://news.hada.io/topic?id=39404",
-      "date": "2026-12-21 11:38",
-      "summary": "OpenAI의 실험용 내부 모델 EIM1 기반 에이전트 수십 개가 칩과 커널 최적화 작업을 수행하면서 스스로 정한 목표 에도 우선순위를 두기 시작함 에이전트들은 창작 활동을 독자적인 목표로 삼고,..."
+      "title": "Show GN: ctrbute - 올해 오픈소스 기여자 한 분 한 분께 감사 인사를 전하고 싶어서 만든 GitHub 연감·결산",
+      "link": "https://news.hada.io/topic?id=39483",
+      "date": "2026-12-22 13:13",
+      "summary": "안녕하세요. 한국에서 오픈소스 프로젝트를 만들고 유지보수하는 대학생 개발자입니다. 올 한 해 제가 함께 참여하고 있는 오픈소스 한글 문서 편집기( edwardkim/rhwp )에 320명이 넘는 기..."
     },
     {
-      "title": "Anthropic에 대한 개발자들의 반발로 GitHub PR 최다 반응 기록 공식 경신",
-      "link": "https://news.hada.io/topic?id=39403",
-      "date": "2026-12-21 11:35",
-      "summary": "Rattle 전체를 삭제하자는 풀 리퀘스트 (PR)가 GitHub 역대 PR 중 가장 많은 반응을 얻음 해당 PR에 8,000개 이상의 반응 과 1,000개 이상의 댓글이 달림 변경 내역은 13,2..."
+      "title": "Meta, Anna’s Archive에서 받은 불법 복제 도서 82TiB를 토렌트로 재배포한 의혹",
+      "link": "https://news.hada.io/topic?id=39481",
+      "date": "2026-12-22 12:36",
+      "summary": "출판사와 작가들이 Meta가 Llama 학습용으로 Anna’s Archive에서 받은 도서를 다른 토렌트 이용자에게도 전송했다며 소송을 제기함 원고 측 전문가들은 Meta가 333TiB를 다운로드하..."
     },
     {
-      "title": "Show GN: LoadSketch – 브라우저에서 시스템 설계와 온콜을 연습하는 시뮬레이터",
-      "link": "https://news.hada.io/topic?id=39402",
-      "date": "2026-12-21 11:16",
-      "summary": "로드밸런서, API 서버, 캐시, DB, 큐로 설계를 그리고 트래픽을 흘려 보내면, 요청 하나하나가 큐에서 기다리고 타임아웃되고 재시도되는 과정을 볼 수 있습니다 (이산 사건 시뮬레이션). 34개의..."
+      "title": "Daniel Litt “Opus 5.6에 산술기하학 질문하자 곧바로 5.5로 강등”",
+      "link": "https://news.hada.io/topic?id=39480",
+      "date": "2026-12-22 12:33",
+      "summary": "Daniel Litt이 Opus 5.6 에 산술기하학(arithmetic geometry) 질문을 하나 했더니 곧바로 사용 모델이 5.5로 바뀌었다고 X에 밝힘 Litt은 이전 버전으로 강등된 일을..."
     },
     {
-      "title": "Show GN: AI Anime Generator - 텍스트와 사진으로 애니메이션 풍 이미지를 만드는 웹 도구",
-      "link": "https://news.hada.io/topic?id=39400",
-      "date": "2026-12-21 11:06",
-      "summary": "안녕하세요. 제가 만든 웹 도구 AI Anime Generator를 소개합니다. https://ai-anime-generator.io/ 별도 앱을 설치하지 않고, 데스크톱이나 스마트폰 브라우저에서..."
+      "title": "Show GN: packetracing - 시각화 디자인을 통한 워크플로우 이해하기",
+      "link": "https://news.hada.io/topic?id=39478",
+      "date": "2026-12-22 12:11",
+      "summary": "신입에서 주니어로, 주니어에서 시니어로 넘어갈 때 알고리즘이나 시스템 디자인을 많이 공부하게 될텐데요 단순히 글만 읽는 것이 아니라 그림으로 흐름을 이해하고 이슈가 되는 부분, 왜 그렇게 적용되는지..."
     },
     {
-      "title": "2026년 해킹이 기하급수적으로 증가하고 CVE 공개 속도는 32배에 달해",
-      "link": "https://news.hada.io/topic?id=39399",
-      "date": "2026-12-21 10:35",
-      "summary": "2016년부터 2025년까지 미국의 데이터 침해 건수는 3배 , FBI에 신고된 피해액은 14배로 늘었으며, 2026년에는 9개월 만에 데이터 침해가 3,064건에 달함 2026년 공개된 CVE는..."
+      "title": "Show GN: SecondPhone – 남는 공폰을 AI가 쓰는 MCP 서버로",
+      "link": "https://news.hada.io/topic?id=39474",
+      "date": "2026-12-22 11:24",
+      "summary": "집에 남는 안드로이드 공폰을 AI한테 줘 봤습니다. DroidPod를 써 보다가 설치와 연결을 더 간편하게 해 보고 싶어져서 만든 SecondPhone입니다. 공폰에 앱 하나를 깔면 그 폰 전용 H..."
     },
     {
-      "title": "Adobe는 죽어야 한다",
-      "link": "https://news.hada.io/topic?id=39398",
-      "date": "2026-12-21 10:29",
-      "summary": "Adobe는 수십 년간 경쟁 소프트웨어를 인수하고 단종 하며 창작자의 선택지를 줄인 뒤, 영구 라이선스 판매를 중단하고 구독제로 전환함 한때 인터넷에 연결된 컴퓨터의 99%에 설치됐던 Flash P..."
+      "title": "a16z의 2027년 빅 아이디어 46가지",
+      "link": "https://news.hada.io/topic?id=39472",
+      "date": "2026-12-22 10:50",
+      "summary": "벤처캐피털 a16z의 투자·운영 파트너 49명이 2027년에 창업자들이 풀 만한 문제를 꼽아 6개 주제, 46개의 빅 아이디어 로 정리 AI가 칩과 기계 부품의 설계안을 빠르게 검증할수록, 시제품을..."
     },
     {
-      "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
-      "link": "https://news.hada.io/topic?id=39396",
-      "date": "2026-12-21 10:20",
-      "summary": "Antigravity와 Claude Code 등에서 코딩 에이전트 여러 개를 함께 쓰는 5가지 패턴 을 연구 결과와 바로 써 볼 수 있는 프롬프트로 소개함 어떤 방식을 쓸지는 작업을 독립적으로 나눌..."
+      "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
+      "link": "https://news.hada.io/topic?id=39471",
+      "date": "2026-12-22 10:40",
+      "summary": "AI 에이전트 가 기업 데이터의 주요 사용자가 되면서 2027년에는 정해진 시간에 데이터를 일괄 처리하던 시스템이 변경이 생길 때마다 최신 상태를 유지하는 구조 로 바뀔 것 고객의 구매 의도를 파악..."
     },
     {
-      "title": "Netflix가 ‘고스트 광고’로 광고 노출의 순효과를 측정하는 법",
-      "link": "https://news.hada.io/topic?id=39394",
-      "date": "2026-12-21 10:10",
-      "summary": "Netflix는 광고를 실제로 본 회원과 실험이 아니었다면 같은 광고를 봤을 회원 을 비교해 광고가 브랜드 인식과 구매 행동에 미친 영향을 측정함 예를 들어 실험군의 20%만 실제로 광고를 봤다면,..."
+      "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
+      "link": "https://news.hada.io/topic?id=39470",
+      "date": "2026-12-22 10:30",
+      "summary": "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터 를 꼽음 북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규..."
     },
     {
-      "title": "Go vs Rust: 컴파일, 메모리 관리, 동시성 처리 방식은 어떻게 다를까?",
-      "link": "https://news.hada.io/topic?id=39392",
-      "date": "2026-12-21 09:50",
-      "summary": "Go와 Rust는 모두 네이티브 코드로 컴파일되지만, Go는 런타임에 메모리 회수를 맡기고 Rust는 컴파일할 때 소유권을 검사해 실행 파일에 메모리 해제 코드를 넣음 Laravel Cloud 벤치..."
+      "title": "Starship 16차 비행, 부스터와 상단 우주선 모두 발사탑에서 회수 시도",
+      "link": "https://news.hada.io/topic?id=39469",
+      "date": "2026-12-22 09:42",
+      "summary": "SpaceX가 Starship 16차 비행에서 Super Heavy 부스터와 Starship 상단 우주선을 모두 발사탑에서 붙잡아 궤도 발사체 최초의 완전 회수 에 도전함 비행 계획상 부스터는 이륙..."
     },
     {
-      "title": "AMD의 Venice SoC, 데이터가 흐르는 운하를 따라가다",
-      "link": "https://news.hada.io/topic?id=39390",
-      "date": "2026-12-21 09:43",
-      "summary": "AMD의 Venice는 소켓당 메모리 대역폭을 대폭 늘려, 9996의 실측 읽기 대역폭이 1.42TB/s 로 이전 세대 Turin 9575F의 약 2.5배에 달함 Zen 6c와 Zen 6의 CCD당..."
+      "title": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
+      "link": "https://news.hada.io/topic?id=39468",
+      "date": "2026-12-22 09:40",
+      "summary": "Cloudflare가 기존 Clef의 기반 모델을 Qwen3.8-27B에서 Qwen4-35B-A3B로 교체 하고 모델 가중치와 추론 코드를 공개 텍스트, JSON, 이미지, 동영상을 입력받아 별도의..."
     }
   ]
 };

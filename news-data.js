@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-21 14:28",
+  "updated": "2026-12-22 15:38",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/22(화) 노동 시장 인력 불균형｜구리·로봇 급락｜소프트뱅크 자금난",
+      "date": "2026-12-22 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261222.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 20년 뒤 노동시장.. 지역·산업별 인력 불균형 심화\n2) 구리·로봇 시장 동반 하락.. AI 투자 열기 식었나?\n3) AI에 승부 건 소프트뱅크 위기.. 자금 조달 부담\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-정지서 연합인포맥스 기자\n"
+    },
+    {
+      "title": "[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)",
+      "date": "2026-12-21 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
+      "description": "1부\n[텍코노미]\n오픈 AI 신작\n스카이다이브 공개\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍\n- 이혜인 기자 (한국경제신문)"
+    },
     {
       "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
       "date": "2026-12-21 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-17 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
       "description": "1,2부\n10배 비싸도 팔리는\n펫 사료 시장\n- 서병수 PB (메리츠 증권)"
-    },
-    {
-      "title": "[손경제] 12/17(목) 미중 무역 휴전 시한 임박｜테크노 달러｜AI 콘텐츠의 역설",
-      "date": "2026-12-17 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261217.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 미중 무역 휴전 시한 임박.. 희토류 공급망 불안\n2) '테크노 달러' 부상…AI 거품론에 달러도 위기?\n3) AI 시대 콘텐츠의 역설.. 제작비↓ 마케팅비↑\n-하수정 경제 전문 기자\n-명지예 매일경제신문 기자\n-라예진 이코노미스트 기자"
-    },
-    {
-      "title": "[플러스] 12/16(수) 칩플레이션과 반도체 정점론 (하수정 기자) | K배터리 산업 전망 (이안나 유안타증권 연구원)",
-      "date": "2026-12-16 22:05",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261216.mp3",
-      "description": "1부\n[업되는 기업]\n칩플레이션과 반도체 정점론\n- 하수정 경제 전문 기자\n\n2부\nK배터리 산업 전망\n- 이안나 연구원 (유안타 증권)"
     }
   ]
 };
