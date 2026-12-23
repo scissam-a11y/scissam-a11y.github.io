@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-22 15:38",
+  "updated": "2026-12-23 14:53",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/23(수) 50조 민생 대책｜'GPT-에이다' 공개",
+      "date": "2026-12-23 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261223.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 정부, 50조 민생 대책 발표.. 내수 회복 효과는?\n2) 오픈AI, 최신 AI 일부 기업에만 공급.. 양극화 우려\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n-청취자 OOO 씨"
+    },
+    {
+      "title": "[플러스] 12/22(화) 고금리 시대의 투자전략 - 이선엽 AFW파트너스 대표",
+      "date": "2026-12-22 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261222.mp3",
+      "description": "1,2부\n고금리 시대의 투자 전략\n- 이선엽 AFW파트너스 대표"
+    },
     {
       "title": "[손경제] 12/22(화) 노동 시장 인력 불균형｜구리·로봇 급락｜소프트뱅크 자금난",
       "date": "2026-12-22 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-18 20:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/sponsorship_brizm.mp3",
       "description": "브리즘"
-    },
-    {
-      "title": "[손경제] 12/18(금) 원전 공론화｜AI칩 품귀｜보험사 해약환급금 준비금",
-      "date": "2026-12-18 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 시민 공론화 결과 발표.. 원전 유지·확대에 무게\n2) AI 토큰 단가 하락.. 반도체 임대료 급등 배경은?\n3) 보험사 준비금 규제 완화 추진.. 배당 늘어날까?\n-조미현 한국경제신문 기자\n-오찬종 매일경제신문 기자\n-이재연 한겨레신문 기자\n"
-    },
-    {
-      "title": "[플러스] 12/17(목) 10배 비싸도 팔리는 펫 사료 시장 - 서병수 PB (메리츠 증권）",
-      "date": "2026-12-17 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
-      "description": "1,2부\n10배 비싸도 팔리는\n펫 사료 시장\n- 서병수 PB (메리츠 증권)"
     }
   ]
 };
