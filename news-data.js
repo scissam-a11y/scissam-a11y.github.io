@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-23 14:53",
+  "updated": "2026-12-24 14:57",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
+      "date": "2026-12-24 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 한은, 금리 인상 효과 분석.. 집값 안정 가능할까?\n2) AI 결제 시대 눈앞.. 결제 사고 책임은 누가?\n3) 재판소원 첫 인용.. '녹십자 입찰담합' 대법 판결 취소 결정\n-정지서 연합인포맥스 기자\n-명지예 매일경제신문 기자\n-하수정 경제 전문 기자\n"
+    },
+    {
+      "title": "[플러스] 12/23(수) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
+      "date": "2026-12-23 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261223.mp3",
+      "description": "1부\n[업되는 기업]\n프랑스 실물 경제 위기\n- 하수정 경제 전문 기자\n\n2부\n제 5차 철도망 계획\n- 최진석 소장 (철도경제연구소)"
+    },
     {
       "title": "[손경제] 12/23(수) 50조 민생 대책｜'GPT-에이다' 공개",
       "date": "2026-12-23 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-18 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261218.mp3",
       "description": "1,2부\n네타냐후 실각\n이스라엘 전환점 될까\n- 성일광 교수 (서강대)"
-    },
-    {
-      "title": "커피타임 - 저는 사회성이 떨어지는 사람입니다",
-      "date": "2026-12-18 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1220.mp3",
-      "description": "커피타임 - 저는 사회성이 떨어지는 사람입니다"
-    },
-    {
-      "title": "협찬인가 - 벌써 3번째지만 안경 팔러 온 거 아닙니다",
-      "date": "2026-12-18 20:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/sponsorship_brizm.mp3",
-      "description": "브리즘"
     }
   ]
 };
