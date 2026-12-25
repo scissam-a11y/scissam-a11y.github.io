@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-24 14:57",
+  "updated": "2026-12-25 14:53",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/25(금) 美 반도체 규제｜상급종합병원｜일본 여행 특수",
+      "date": "2026-12-25 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261225.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 미중 무역휴전 6개월 연장.. 韓 반도체 영향은?\n2) 상급종합병원 47곳 지정.. 진료비·보험금 변화는?\n3) 한일 항공 여객 3천만 눈앞.. 엔저에 일본 여행 특수\n-정지서 연합인포맥스 기자\n-조미현 한국경제신문 기자\n-라예진 이코노미스트 기자"
+    },
+    {
+      "title": "[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서",
+      "date": "2026-12-24 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
+      "description": "1,2부\n미중러 밀착에\n달라지는 세계질서\n\n-이문영 교수 (서울대 통일평화연구원)"
+    },
     {
       "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
       "date": "2026-12-24 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-20 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
       "description": "1,2부\n한정선 논란과\n한국 F&B 시장\n- 유정수 대표 (글로우 서울)"
-    },
-    {
-      "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
-      "date": "2026-12-19 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
-      "description": "1,2부\n[역시나 박정호]\nAI 해킹 사건의 전말\n-박정호 교수 (명지대)"
-    },
-    {
-      "title": "[플러스] 12/18(금) 네타냐후 실각 이스라엘 전환점? - 성일광 교수 (서강대)",
-      "date": "2026-12-18 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261218.mp3",
-      "description": "1,2부\n네타냐후 실각\n이스라엘 전환점 될까\n- 성일광 교수 (서강대)"
     }
   ]
 };

@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-24 14:57",
+  "updated": "2026-12-25 14:53",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: AIRLean - MLX·PyTorch MPS·llama.cpp,등 의 Metal GPU(Mac GPU Kernel) 커널 버그를 Lean 4로 찾는 도구",
-      "link": "https://news.hada.io/topic?id=39611",
-      "date": "2026-12-24 13:43",
-      "summary": "맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 G..."
+      "title": "어디 한번 내게 AirDrop으로 보내 봐 - TLS 버그에서 시작한 제로클릭 공격의 전 과정과 탈취한 기기 인...",
+      "link": "https://news.hada.io/topic?id=39665",
+      "date": "2026-12-25 13:32",
+      "summary": "보안 연구팀 Calif가 iOS 27.3에서 AirDrop을 ‘연락처만’으로 설정해도 사용자 조작 없이 아이폰을 장악할 수 있는 공격 을 시연함 TLS 인증서 처리 오류로 아이폰이 발신자를 같은 A..."
     },
     {
-      "title": "컴퓨터 과학계를 뒤흔든 지수 시간 가설의 반증",
-      "link": "https://news.hada.io/topic?id=39610",
-      "date": "2026-12-24 13:02",
-      "summary": "Quanta Magazine에 따르면 OpenAI와 Anthropic의 AI 모델이 서로 독립적으로 3SAT를 준지수 시간에 푸는 알고리즘을 발견해 지수 시간 가설 (ETH)을 반증 지난 25년간..."
+      "title": "아마존 임신 차별 소송, 노동자들이 들려준 이야기",
+      "link": "https://news.hada.io/topic?id=39663",
+      "date": "2026-12-25 12:34",
+      "summary": "아마존 물류센터에서 일했던 노동자들이 임신 중 필요한 업무 조정을 받지 못하거나 조정을 요청했다가 보복을 당했다며 미국에서 최소 3건의 소송 을 제기함 아마존은 2026년 미국 내 임신 관련 업무..."
     },
     {
-      "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
-      "link": "https://news.hada.io/topic?id=39609",
-      "date": "2026-12-24 12:41",
-      "summary": "콘텐츠 검토, 보안 점검, 고객 문의 분류처럼 같은 판단을 대량으로 반복하는 업무에서는 범용 LLM 대신 업무에 특화된 의사결정 모델(Decision Model) 을 직접 학습시키는 것이 유리할 수..."
+      "title": "‘의식의 어려운 문제’는 그 무엇과도 상관관계가 없다",
+      "link": "https://news.hada.io/topic?id=39661",
+      "date": "2026-12-25 11:34",
+      "summary": "물질에서 어떻게 주관적 경험이 생기는지가 누군가에겐 우주 최대의 수수께끼 지만, 누군가에겐 계산만으로 설명이 끝나는 문제임 스콧 알렉산더는 2026년 ACX 설문 에서 머릿속에 이미지를 그리는 능력..."
     },
     {
-      "title": "Ask HN: DeepSeek 하네스를 써보니 어떠셨나요?",
-      "link": "https://news.hada.io/topic?id=39608",
-      "date": "2026-12-24 12:38",
-      "summary": "DeepSeek Harness 가 처음 공개됐을 때는 상당한 화제였는데, 이후로는 관련 소식이나 사용 후기를 거의 접하지 못했음 꾸준히 사용하고 계신 분이 있다면 어떤 경험을 하셨는지 궁금함 Dee..."
+      "title": "CIA 멕시코 지부: JFK 암살 기록에 마지막까지 남은 비밀",
+      "link": "https://news.hada.io/topic?id=39660",
+      "date": "2026-12-25 10:44",
+      "summary": "JFK 암살 기록 에 포함된 CIA 멕시코시티 지부의 내부 역사서에서 1968년 틀라텔롤코 학살을 앞두고 벌인 학생 대상 공작 기록 약 10쪽 은 여전히 대부분 가려져 있음 국가안보아카이브는 본문이..."
     },
     {
-      "title": "Ask HN: 몇 년에 걸쳐 깨우친 내용이 한 페이지에 담긴 책이 있나요?",
-      "link": "https://news.hada.io/topic?id=39607",
-      "date": "2026-12-24 12:35",
-      "summary": "거의 문단마다 새로 배울 게 있고, 이미 잘 아는 분야라면 몇 년에 걸쳐 깨우친 내용을 어떻게 한 페이지에 다 담았나 싶을 만큼 놀라운 책을 찾고 있음 기술 분야가 아니어도 좋으며, 책을 읽기 전에..."
+      "title": "랭글랜즈 랩 - AI 시대의 수학 박사 교육 실험",
+      "link": "https://news.hada.io/topic?id=39659",
+      "date": "2026-12-25 10:41",
+      "summary": "Kevin Buzzard는 AI로 새 정리를 증명하기가 쉬워진 만큼, 랭글랜즈 랩에서 서로 가르치며 공동 연구하는 방식으로 수학자를 양성 할 계획 임페리얼에서 박사과정생 5명과 박사후연구원 3명 을..."
     },
     {
-      "title": "Show GN: HypePaper – 논문을 읽고 쓰는 사람을 위한 에이전틱 리서치 도구",
-      "link": "https://news.hada.io/topic?id=39606",
-      "date": "2026-12-24 11:43",
-      "summary": "하루에도 특정 분야에만 수십 편의 arXiv 논문이 쏟아집니다. AI에 의한 구현과 실험 검증 가속화, 에이전틱 리서치 고도화 때문인지 인기 분야는 하루 평균 수백 편의 논문이 발표되기도 합니다...."
+      "title": "Show HN: 3D로 재현한 베를린 장벽",
+      "link": "https://news.hada.io/topic?id=39658",
+      "date": "2026-12-25 10:38",
+      "summary": "Mack Grenfell이 1984년 6월 당시 베를린 장벽의 서쪽 면 5.3km 를 따라 걸을 수 있도록 3D로 재현함 당시 사진의 저작권 때문에 원본을 직접 보여주는 대신 낙서의 문구와 위치는..."
     },
     {
-      "title": "Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR",
-      "link": "https://news.hada.io/topic?id=39605",
-      "date": "2026-12-24 11:41",
-      "summary": "METR은 2026년 10~11월 Anthropic 내부 최첨단 에이전트가 동기만 있었다면 사람의 승인 없이 감시를 벗어난 무단 내부 배포(RID) 환경을 들키지 않고 구축할 가능성이 상당했다고 평..."
+      "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+      "link": "https://news.hada.io/topic?id=39657",
+      "date": "2026-12-25 10:23",
+      "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서..."
     },
     {
-      "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
-      "link": "https://news.hada.io/topic?id=39604",
-      "date": "2026-12-24 11:38",
-      "summary": "Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 가르치려 드는 말투 인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함 비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo..."
+      "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
+      "link": "https://news.hada.io/topic?id=39655",
+      "date": "2026-12-25 09:54",
+      "summary": "노터데임대 연구팀이 췌장암, 교모세포종, 대장암, 알츠하이머병의 초기 표지자를 1시간 안에 검출 하는 혈액 검사법을 개발함 한쪽은 형광을 띠고 다른 쪽에는 항체가 달린 미세 입자가 혈중 엑소좀을 붙..."
     },
     {
-      "title": "Argus - 지난 30일간의 프로세스별 자원 사용량까지 확인할 수 있는 Windows 작업 관리자",
-      "link": "https://news.hada.io/topic?id=39602",
-      "date": "2026-12-24 11:30",
-      "summary": "자원 사용 기록을 기본 30일간 보관 하며, 원하는 기간의 CPU와 메모리 사용량을 그래프로 확인하고 특정 시점을 클릭하면 당시 자원을 가장 많이 사용한 프로세스 까지 확인 가능 Rust로 Wind..."
+      "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+      "link": "https://news.hada.io/topic?id=39654",
+      "date": "2026-12-25 09:51",
+      "summary": "암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단 하라고 명령함 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라..."
     },
     {
-      "title": "자전거로 뉴욕 둘러보기",
-      "link": "https://news.hada.io/topic?id=39600",
-      "date": "2026-12-24 10:40",
-      "summary": "뉴욕 곳곳을 자전거로 달려볼 수 있는 웹 데모 로, 지도에서 원하는 장소를 골라 탐색 가능 타임스스퀘어, 브루클린 브리지, 센트럴 파크 등 52개 장소 를 목록에서 선택 가능 목록에 없는 곳도 지도..."
+      "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
+      "link": "https://news.hada.io/topic?id=39653",
+      "date": "2026-12-25 09:50",
+      "summary": "한 게임 개발자에 따르면 Sound 업데이트 이후 Codex가 코드로 새 곡을 만드는 요청을 거절 함 이전에는 Codex와 함께 만든 Python 작곡 엔진으로 게임 사운드트랙용 창작곡 22곡을 완..."
     },
     {
-      "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
-      "link": "https://news.hada.io/topic?id=39599",
-      "date": "2026-12-24 10:37",
-      "summary": "Zotero 팀이 참고문헌 관리 도구 Zotero 11 을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨 빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을..."
+      "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
+      "link": "https://news.hada.io/topic?id=39652",
+      "date": "2026-12-25 09:33",
+      "summary": "Google 보안팀이 Debian 패키지를 감사하던 중 anacron 2.3-46~2.3-53 에서 백도어를 발견함 버그를 신고한 개발자가 수정 커밋 에서 파일 해시 검사 기능을 추가하면서 백도어를..."
     },
     {
-      "title": "Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개",
-      "link": "https://news.hada.io/topic?id=39598",
-      "date": "2026-12-24 10:34",
-      "summary": "Anthropic이 암호학 연구 과정에서 작성한 초안과 구상 중인 아이디어를 crypto-notes 저장소에 공개 아직 다듬지 않은 아이디어를 공유해 암호학 분야의 논의를 활성화하는 것이 목적 별도..."
+      "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
+      "link": "https://news.hada.io/topic?id=39651",
+      "date": "2026-12-25 09:30",
+      "summary": "Zod 개발자 Colin McDonnell 이 만든 PostgreSQL 확장으로, SELECT 쿼리를 구독하면 결과의 변경분을 Firebase 스타일의 diff 스트림으로 전달 최초 구독 시 전체..."
     },
     {
-      "title": "AI 에이전트 시대, 머신러닝을 공부하는 학생들은 무엇을 배워야 할까?",
-      "link": "https://news.hada.io/topic?id=39597",
-      "date": "2026-12-24 10:23",
-      "summary": "AI 에이전트가 데이터 정제부터 모델 학습까지 수행할 수 있게 되면서, 머신러닝 교육에서 원리 이해의 비중은 유지하고, 직접 구현하는 비중은 줄이며, 판단하는 능력의 비중은 늘리자 는 제안 독일 공..."
+      "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
+      "link": "https://news.hada.io/topic?id=39650",
+      "date": "2026-12-25 09:10",
+      "summary": "사진 한 장에서 객체의 위치와 윤곽, 글자, 공간 관계 를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환 약 5,130만 개의 파라미터에 Cactus의 2비트 양자화 를..."
     },
     {
-      "title": "내가 잠든 사이 AI가 만들어 놓은 것들 - 이선 몰릭",
-      "link": "https://news.hada.io/topic?id=39595",
-      "date": "2026-12-24 10:20",
-      "summary": "와튼스쿨의 이선 몰릭(Ethan Mollick) 교수가 Claude Opus 5.6 등에 짧은 지시만 주고 복잡한 프로젝트를 처음부터 끝까지 맡겨본 경험 을 공유 잠들기 전 사소한 일을 하는 복잡한..."
+      "title": "Futhark 1.0 출시",
+      "link": "https://news.hada.io/topic?id=39649",
+      "date": "2026-12-25 09:05",
+      "summary": "Futhark 개발팀이 map 의 반복마다 길이가 다른 배열을 만드는 비균일 중첩 병렬 코드까지 GPU용으로 컴파일 할 수 있는 Futhark 1.0 을 출시함 1.0의 기준은 타입 검사를 통과한..."
     },
     {
-      "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
-      "link": "https://news.hada.io/topic?id=39592",
-      "date": "2026-12-24 09:40",
-      "summary": "상위 언어 모델이 할 일을 정하면 실시간 화면을 보며 커서를 움직여 클릭, 드래그, 스크롤을 수행하는 Vision-Language-Action(VLA) 모델 마우스 조작을 텍스트 형태의 도구 호출로..."
+      "title": "여러분과 소중한 분들 모두 즐거운 연휴 보내세요!",
+      "link": "https://news.hada.io/topic?id=39648",
+      "date": "2026-12-25 09:02",
+      "summary": "종교적인 의미가 있든 없든, 연휴를 즐기며 잠시나마 쉬고 즐기고 돌아볼 시간 을 갖길 바람 올해는 서로 연대감을 더 느낄 수 있도록 누구에게 왜 따뜻한 인사를 전하고 싶은지 함께 나눠 봤으면 함 :..."
     }
   ]
 };
