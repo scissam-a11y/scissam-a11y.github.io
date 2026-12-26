@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-25 14:53",
+  "updated": "2026-12-26 14:45",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[플러스] 12/25(금) 산타클로스의 경제학",
+      "date": "2026-12-25 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261225.mp3",
+      "description": "1,2부\n산타클로스의 경제학\n- 이종훈 작가"
+    },
+    {
+      "title": "커피타임 - 크리스마스엔 노래방에 가볼까요",
+      "date": "2026-12-25 20:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
+      "description": "커피타임 - 크리스마스엔 노래방에 가볼까요"
+    },
     {
       "title": "[손경제] 12/25(금) 美 반도체 규제｜상급종합병원｜일본 여행 특수",
       "date": "2026-12-25 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-21 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
       "description": "1부\n[텍코노미]\n오픈 AI 신작\n스카이다이브 공개\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍\n- 이혜인 기자 (한국경제신문)"
-    },
-    {
-      "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
-      "date": "2026-12-21 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 美, 중국차 진입 제한법 통과.. 국내차 득실은?\n2) 무역흑자 압박하는 트럼프.. 또 대미 투자 요구?\n3) 새벽배송 근무 제한 논란.. 기사들 집단 반발도\n-김근희 머니투데이 기자\n-신재근 한국경제TV 기자\n\n[친절한 경제]\n수수료 없는 트래블카드는 어떻게 돈을 버나요?\n-청취자 이숙영 씨\n"
-    },
-    {
-      "title": "[플러스] 12/20(일) 한정선 논란과 한국 F&B 시장 - 유정수 대표 (글로우 서울)",
-      "date": "2026-12-20 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
-      "description": "1,2부\n한정선 논란과\n한국 F&B 시장\n- 유정수 대표 (글로우 서울)"
     }
   ]
 };
