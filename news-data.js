@@ -1,7 +1,13 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-26 14:45",
+  "updated": "2026-12-27 14:36",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[플러스] 12/26(토) 미국의 달라진 안보 전략",
+      "date": "2026-12-26 22:05",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261226.mp3",
+      "description": "1,2부\n[역시나 박정호]\n미국의 달라진 안보 전략\n- 박정호 교수 (명지대)"
+    },
     {
       "title": "[플러스] 12/25(금) 산타클로스의 경제학",
       "date": "2026-12-25 22:00",
@@ -55,12 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-22 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261222.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 20년 뒤 노동시장.. 지역·산업별 인력 불균형 심화\n2) 구리·로봇 시장 동반 하락.. AI 투자 열기 식었나?\n3) AI에 승부 건 소프트뱅크 위기.. 자금 조달 부담\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-정지서 연합인포맥스 기자\n"
-    },
-    {
-      "title": "[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)",
-      "date": "2026-12-21 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
-      "description": "1부\n[텍코노미]\n오픈 AI 신작\n스카이다이브 공개\n- 김덕진 소장 (IT커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍\n- 이혜인 기자 (한국경제신문)"
     }
   ]
 };
