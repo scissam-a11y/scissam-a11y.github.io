@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-27 14:36",
+  "updated": "2026-12-28 15:14",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/28(월) 국민연금 국장 한도 축소｜AI 해킹｜AI 슈링크플레이션",
+      "date": "2026-12-28 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261228.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 국민연금 국내주식 보유 한도 축소.. 증시 영향은?\n2) AI 해킹 급증.. 한국이 유독 취약한 이유는?\n3) 같은 구독료에 토큰 덜 준다 .. AI 슈링크플레이션\n-조미현 한국경제신문 기자\n-김근희 머니투데이 기자\n\n[친절한 경제]\n언제까지 주식을 사야 연말"
+    },
+    {
+      "title": "[플러스] 12/27(일) 대한항공·아시아나 통합의 의미 - 양성진 작가",
+      "date": "2026-12-27 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261227.mp3",
+      "description": "1,2부\n대한항공·아시아나 \n통합의 의미\n- 양성진 작가"
+    },
     {
       "title": "[플러스] 12/26(토) 미국의 달라진 안보 전략",
       "date": "2026-12-26 22:05",
@@ -17,7 +29,7 @@ window.NEWS_DATA = {
     {
       "title": "커피타임 - 크리스마스엔 노래방에 가볼까요",
       "date": "2026-12-25 20:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1226.mp3",
       "description": "커피타임 - 크리스마스엔 노래방에 가볼까요"
     },
     {
@@ -48,19 +60,7 @@ window.NEWS_DATA = {
       "title": "[손경제] 12/23(수) 50조 민생 대책｜'GPT-에이다' 공개",
       "date": "2026-12-23 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261223.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 정부, 50조 민생 대책 발표.. 내수 회복 효과는?\n2) 오픈AI, 최신 AI 일부 기업에만 공급.. 양극화 우려\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n-청취자 OOO 씨"
-    },
-    {
-      "title": "[플러스] 12/22(화) 고금리 시대의 투자전략 - 이선엽 AFW파트너스 대표",
-      "date": "2026-12-22 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261222.mp3",
-      "description": "1,2부\n고금리 시대의 투자 전략\n- 이선엽 AFW파트너스 대표"
-    },
-    {
-      "title": "[손경제] 12/22(화) 노동 시장 인력 불균형｜구리·로봇 급락｜소프트뱅크 자금난",
-      "date": "2026-12-22 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261222.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 20년 뒤 노동시장.. 지역·산업별 인력 불균형 심화\n2) 구리·로봇 시장 동반 하락.. AI 투자 열기 식었나?\n3) AI에 승부 건 소프트뱅크 위기.. 자금 조달 부담\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-정지서 연합인포맥스 기자\n"
+      "description": "[깊이 있는 경제뉴스]\n1) 정부, 50조 민생 대책 발표.. 내수 회복 효과는?\n2) 오픈AI, 최신 AI 일부 기업에만 공급.. 양극화 우려\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n생산가능인구는 왜 15세부터 64세까지인가요?\n-청취자 하태경 씨"
     }
   ]
 };

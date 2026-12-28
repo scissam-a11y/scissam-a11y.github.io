@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-27 14:36",
+  "updated": "2026-12-28 15:14",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: 여긴안전 - 재난문자 끄고, 당일 내역만 확인하는 아이폰 앱",
-      "link": "https://news.hada.io/topic?id=39775",
-      "date": "2026-12-27 14:34",
-      "summary": "재난문자 알림은 시끄러워서 끄고 싶은데, 막상 꺼두면 무슨 일 있었는지 찝찝할 때가 많아서 직접 아이폰 앱 하나 만들었습니다. &lt;여긴안전 - 위치기반 안전재난문자 &amp; 대피소&gt; •..."
+      "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
+      "link": "https://news.hada.io/topic?id=39851",
+      "date": "2026-12-28 13:00",
+      "summary": "AI로 무엇이든 만들 수 있게 되면서 “기술만 있으면 나도 만들 수 있을 텐데”라는 마지막 핑계 가 사라지고 있음 막상 무엇이든 이뤄 주는 마법 지팡이를 손에 쥐고 보니, 자신에게는 애초에 어떻게든..."
     },
     {
-      "title": "UK Pirate Radio - 영국 해적 라디오 방송국 1,400곳의 기록",
-      "link": "https://news.hada.io/topic?id=39774",
-      "date": "2026-12-27 14:31",
-      "summary": "UK Pirate Radio는 1964년 Radio Caroline부터 지금도 간헐적으로 FM 전파를 타는 방송국까지 영국 해적 방송국 1,400곳 을 기록한 독립 아카이브 청취자들이 라디오 방송을..."
+      "title": "Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함",
+      "link": "https://news.hada.io/topic?id=39850",
+      "date": "2026-12-28 12:49",
+      "summary": "Claude 훈련에 참여하는 Michael Graczyk이 경찰과 군인의 총기 소지에 빗대 특정 상황에서는 Claude에 살상 권한을 줘야 한다 는 개인 의견을 X에 올렸다가 삭제함 자율적 살상 권..."
     },
     {
-      "title": "Show GN: KYRA AI Guardrail – AI 프롬프트의 개인정보·API 키 유출을 방지하는 오픈소스 Chrome 확장 프로그램",
-      "link": "https://news.hada.io/topic?id=39773",
-      "date": "2026-12-27 14:07",
-      "summary": "ChatGPT나 Claude에 소스 코드, 에러 로그, 업무 문서를 붙여넣을 때 API 키나 개인정보가 함께 들어간 적 있으신가요? 생성형 AI를 업무에 활용하면서 민감한 정보가 외부로 전송되는 문..."
+      "title": "Anthropic이 Claude Desktop에서 이용 권한 재판매를 탐지하는 테스트를 종료함",
+      "link": "https://news.hada.io/topic?id=39849",
+      "date": "2026-12-28 12:46",
+      "summary": "Anthropic이 Claude Desktop 일부 계정 을 대상으로 진행한 악용 탐지 테스트를 종료함 계정을 대량으로 운영하는 계정 팜과 Claude 이용 권한을 되파는 사람을 적발하기 위한 테스..."
     },
     {
-      "title": "Project Skymetal: Bazel의 Java 코드를 Rust로 단계적으로 옮긴다",
-      "link": "https://news.hada.io/topic?id=39772",
-      "date": "2026-12-27 13:38",
-      "summary": "Bazel 팀이 대규모 모노레포의 빌드 비용을 줄이기 위해 같은 프로세스 안에서 Java 구현을 Rust로 단계적으로 교체 하는 Project Skymetal에 착수함 대부분의 빌드 작업이 원격 캐..."
+      "title": "Anthropic 직원 “특정 상황에선 Claude가 사람을 죽이는 것도 허용해야”",
+      "link": "https://news.hada.io/topic?id=39848",
+      "date": "2026-12-28 12:43",
+      "summary": "Anthropic 엔지니어가 지금은 삭제된 X 게시물에서 특정 상황에선 Claude가 사람을 죽이는 것도 허용해야 한다 는 개인 의견을 밝힘 Claude 헌법 이 인류의 상당수나 전체를 죽이는 행위..."
     },
     {
-      "title": "Proxmox VE 컨테이너 콘솔 취약점으로 호스트에서 루트 명령 실행 가능",
-      "link": "https://news.hada.io/topic?id=39771",
-      "date": "2026-12-27 13:35",
-      "summary": "Proxmox VE에서 컨테이너 하나에만 콘솔 권한이 있는 사용자도 호스트에서 루트 권한으로 명령을 실행 할 수 있는 취약점 CVE-2026-157312가 발견됨 컨테이너 내부의 셸과 Proxmox..."
+      "title": "“이런 발언이 괜찮다고 보시나요? 우려를 넘어 섬뜩합니다”",
+      "link": "https://news.hada.io/topic?id=39847",
+      "date": "2026-12-28 12:40",
+      "summary": "X에서 다른 게시물을 인용하며 이런 발언을 용인할 수 있는지 공개적으로 질문함 해당 발언이 단순히 우려스러운 수준을 넘어 섬뜩하다 고 비판함 두 게시물의 텍스트만으로는 문제 삼은 발언의 구체적인 내..."
     },
     {
-      "title": "Show GN: ViewShelf – 꿀뷰·반디뷰 대안, 설치 없이 exe 하나로 쓰는 이미지 컬렉션 및 문서 뷰어 (오픈소스, Rus...",
-      "link": "https://news.hada.io/topic?id=39769",
-      "date": "2026-12-27 12:36",
-      "summary": "압축파일(ZIP/RAR/7z/TAR 계열, 분할·중첩 포함)과 이미지 폴더, EPUB/TXT/DOCX/HWPX를 책장처럼 훑어보고 페이지 넘김/세로 스크롤로 읽는 Windows 포터블 뷰어입니다...."
+      "title": "Anthropic이 Claude의 살상 권한을 다룬 HN 글을 숨기려 한다는 주장",
+      "link": "https://news.hada.io/topic?id=39846",
+      "date": "2026-12-28 12:37",
+      "summary": "Hacker News(HN) 이용자가 Anthropic이 Claude의 살상 권한(kill authority) 을 다룬 게시물을 숨기려 한다는 의혹을 제기함 제보에 따르면 관련 게시물 3건 가운데..."
     },
     {
-      "title": "정적 사이트 생성기로 개인 웹사이트에 Git 저장소 공개하기",
-      "link": "https://news.hada.io/topic?id=39767",
-      "date": "2026-12-27 12:02",
-      "summary": "개인 Git 저장소를 GitHub에서 로컬로 옮기고, 공개할 프로젝트는 개인 웹사이트 에 블로그 글과 같은 템플릿을 쓰는 정적 페이지 로 게시함 외부 기여를 받기보다 다른 사람이 코드를 읽고 배울..."
+      "title": "Show GN: infinitegame - 내 상황으로 신청할 수 있는 크레딧·해커톤·지원사업 찾기",
+      "link": "https://news.hada.io/topic?id=39844",
+      "date": "2026-12-28 11:59",
+      "summary": "안녕하세요!! 사업자 없어도 신청할 수 있는 크레딧이 생각보다 많더라고요. (특히 글로벌 회사들. 굉장히 관대합니다..) 저도 처음엔 프로젝트 아이디어 몇 개만 가지고 신청해 봤는데, 실제로 되는..."
     },
     {
-      "title": "Show GN: 원리펀드(OneRefund) - 일본 면세 환급 QR 기록과 세관 확인 장소 안내",
-      "link": "https://news.hada.io/topic?id=39766",
-      "date": "2026-12-27 11:12",
-      "summary": "안녕하세요. 일본 면세점에서 받은 환급 QR을 찍어 기록하고, 해당 환급 서비스를 여는 앱 원리펀드(OneRefund)를 소개합니다. 저는 이 앱 제작에 직접 참여했습니다. iOS와 Android에..."
+      "title": "Blackboard가 보안 사고로 전 세계에서 LMS 서비스를 중단함",
+      "link": "https://news.hada.io/topic?id=39843",
+      "date": "2026-12-28 11:42",
+      "summary": "Blackboard가 보안 사고를 조사하기 위해 2026년 12월 26일 전 세계 학습관리시스템(LMS) 서비스를 중단 함 Blackboard는 무단 접근을 확인했으며, 직접 영향을 받은 고객은 일..."
     },
     {
-      "title": "골드만삭스, 월 1,500만 명이 쓰는 티맵 경영권 6,000억원에 인수",
-      "link": "https://news.hada.io/topic?id=39765",
-      "date": "2026-12-27 11:00",
-      "summary": "골드만삭스의 대체투자 부문이 티맵모빌리티(TMAP) 지분 81.5%를 약 6,000억원에 인수 하는 계약을 체결 SK스퀘어는 지분 10%를 보유한 2대 주주로 남을 예정이며, 이번 거래에서 평가된..."
+      "title": "M4 Max용 리눅스, 창 모드 영상 재생 시간은 최적화 전의 최대 2.8배로 추정",
+      "link": "https://news.hada.io/topic?id=39842",
+      "date": "2026-12-28 11:39",
+      "summary": "Aurora 프로젝트가 M4 Max에서 리눅스 7.4의 전력 관리를 개선해 mpv 창 모드 영상 재생 시 소비 전력 을 8.83W에서 3.16W로 낮춤 소비 전력을 기준으로 환산한 영상 재생 시간은..."
     },
     {
-      "title": "네이버클라우드, 공공기관용 NKS 관리자 정보 일부 유출…전 고객 긴급 보안 조치",
-      "link": "https://news.hada.io/topic?id=39764",
-      "date": "2026-12-27 10:50",
-      "summary": "네이버클라우드의 공공기관용 관리형 쿠버네티스 서비스(NKS)에서 일부 고객사 관리자의 이메일 주소와 전화번호 일부가 유출됨 네이버클라우드는 12월 25일 민간·금융·공공 클라우드 전체 고객 을 대상..."
+      "title": "웹사이트에서 봇을 막는 애니메이션 소녀, Anubis",
+      "link": "https://news.hada.io/topic?id=39841",
+      "date": "2026-12-28 11:36",
+      "summary": "Anubis는 사람에게 이미지 퍼즐을 내는 대신 브라우저에 작업 증명(PoW)을 요구 하는 오픈소스 봇 차단 도구 일반 방문자는 몇 초만 기다리면 되지만, 그동안 기기가 퍼즐을 푸느라 전력을 소모함..."
     },
     {
-      "title": "아리스토텔레스가 알렉산드로스를 가르친 학교에서 150㎡ 자갈 모자이크가 나왔다",
-      "link": "https://news.hada.io/topic?id=39763",
-      "date": "2026-12-27 10:32",
-      "summary": "고고학자들이 그리스 북부 미에자의 왕립 학교 연회장에서 기원전 4세기 중엽에 만든 150㎡ 규모의 자갈 모자이크 를 발견함 장인들은 여러 색의 자갈 수천 개로 중앙의 흰 꽃과 주변의 꽃, 줄기, 잎..."
+      "title": "서울대 연구팀이 Claude를 떠나는 이유 - 오픈소스를 활용하면서 연구를 제한하는 Anthropic",
+      "link": "https://news.hada.io/topic?id=39840",
+      "date": "2026-12-28 11:10",
+      "summary": "서울대 생명과학부 마틴 슈타이네거(Martin Steinegger) 교수가 연구실에서 Claude 사용을 중단할 계획 이라고 밝힘 Anthropic이 학계에서 공개한 데이터와 오픈소스의 혜택을 누리..."
     },
     {
-      "title": "Show GN: killerwhale - 코딩 에이전트 돌려 놓고 자리 비워도 되는 데스크톱 앱 / ADE",
-      "link": "https://news.hada.io/topic?id=39762",
-      "date": "2026-12-27 09:46",
-      "summary": "안녕하세요. 코딩 에이전트를 여러 개 띄워 두고 쓰는 앱을 만들고 있는데, 이번에 첫 버전(0.1.0)을 냈습니다. 처음엔 Ghostty를 이것저것 고쳐서 쓰려고 했는데 그걸로는 안 되는 게 너무..."
+      "title": "Show GN: 주머니 오르골 - 태엽을 감아 듣고 핀을 꽂아 작곡하는 오르골 앱 (iOS·Android)",
+      "link": "https://news.hada.io/topic?id=39838",
+      "date": "2026-12-28 11:05",
+      "summary": "직접 만든 오르골 앱입니다. 화면의 태엽을 돌리면 노래가 나오고, 원통 칸을 눌러 핀을 꽂으면 내 곡을 만들 수 있습니다. 가입 없이 설치하면 바로 써 볼 수 있습니다. 소리는 녹음을 쓰지 않고 앱..."
     },
     {
-      "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
-      "link": "https://news.hada.io/topic?id=39761",
-      "date": "2026-12-27 09:20",
-      "summary": "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구 하나의 C..."
+      "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+      "link": "https://news.hada.io/topic?id=39836",
+      "date": "2026-12-28 10:21",
+      "summary": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다. 저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code 세..."
     },
     {
-      "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
-      "link": "https://news.hada.io/topic?id=39760",
-      "date": "2026-12-27 09:10",
-      "summary": "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정 물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 D..."
+      "title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+      "link": "https://news.hada.io/topic?id=39833",
+      "date": "2026-12-28 09:50",
+      "summary": "AI 에이전트가 요구사항 분석부터 배포까지 맡는 소프트웨어 공장 에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 함 PR이 100배, 1,000배로 늘면 어떻게 리뷰할지 논의하..."
     },
     {
-      "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
-      "link": "https://news.hada.io/topic?id=39759",
-      "date": "2026-12-27 09:00",
-      "summary": "Rust와 CUDA로 구현한 오픈소스 LLM 추론 엔진으로, Python, PyTorch, Triton은 물론 NVIDIA의 cuBLAS, cuDNN에도 의존하지 않고 GPU 연산 커널을 직접 구현..."
+      "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+      "link": "https://news.hada.io/topic?id=39832",
+      "date": "2026-12-28 09:40",
+      "summary": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할..."
     }
   ]
 };
