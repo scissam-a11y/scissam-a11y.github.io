@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-28 15:14",
+  "updated": "2026-12-29 15:58",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/29(화) 대만 증시｜폐배터리｜日 LNG선",
+      "date": "2026-12-29 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261229.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 韓 경제 절반인 대만.. 증시 시총 더 큰 이유는?\n2) 폐배터리 규제 완화 5년.. 재활용 산업의 딜레마\n3) 日 LNG 운반선 재도전.. 한중일 조선업 경쟁은?\n-김치형 경제뉴스 큐레이터\n-이혜인 한국경제신문 기자\n-전소연 전자신문 기자"
+    },
+    {
+      "title": "[플러스] 12/28(월)  AI 결혼식의 전말 (김덕진 소장) | 아일랜드 통일 논의 | 中 남극 패권 경쟁 | 中 인터넷 검열 완화 (이혜인 기자)",
+      "date": "2026-12-28 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261228(1).mp3",
+      "description": "1부\n[텍코노미]\n일 시켰더니 결혼식 올린 AI들\n-김덕진 소장 (IT 커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n아일랜드 통일 논의 | 中 남극 패권 경쟁 | 中 인터넷 검열 완화\n-이혜인 기자"
+    },
     {
       "title": "[손경제] 12/28(월) 국민연금 국장 한도 축소｜AI 해킹｜AI 슈링크플레이션",
       "date": "2026-12-28 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-24 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 한은, 금리 인상 효과 분석.. 집값 안정 가능할까?\n2) AI 결제 시대 눈앞.. 결제 사고 책임은 누가?\n3) 재판소원 첫 인용.. '녹십자 입찰담합' 대법 판결 취소 결정\n-정지서 연합인포맥스 기자\n-명지예 매일경제신문 기자\n-하수정 경제 전문 기자\n"
-    },
-    {
-      "title": "[플러스] 12/23(수) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
-      "date": "2026-12-23 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261223.mp3",
-      "description": "1부\n[업되는 기업]\n프랑스 실물 경제 위기\n- 하수정 경제 전문 기자\n\n2부\n제 5차 철도망 계획\n- 최진석 소장 (철도경제연구소)"
-    },
-    {
-      "title": "[손경제] 12/23(수) 50조 민생 대책｜'GPT-에이다' 공개",
-      "date": "2026-12-23 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261223.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 정부, 50조 민생 대책 발표.. 내수 회복 효과는?\n2) 오픈AI, 최신 AI 일부 기업에만 공급.. 양극화 우려\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n생산가능인구는 왜 15세부터 64세까지인가요?\n-청취자 하태경 씨"
     }
   ]
 };

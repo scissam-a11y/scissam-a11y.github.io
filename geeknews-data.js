@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-28 15:14",
+  "updated": "2026-12-29 15:58",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
-      "link": "https://news.hada.io/topic?id=39851",
-      "date": "2026-12-28 13:00",
-      "summary": "AI로 무엇이든 만들 수 있게 되면서 “기술만 있으면 나도 만들 수 있을 텐데”라는 마지막 핑계 가 사라지고 있음 막상 무엇이든 이뤄 주는 마법 지팡이를 손에 쥐고 보니, 자신에게는 애초에 어떻게든..."
+      "title": "OpenBSD가 Game of Trees를 기본 시스템으로 옮기고 포트를 제거",
+      "link": "https://news.hada.io/topic?id=39921",
+      "date": "2026-12-29 15:01",
+      "summary": "OpenBSD가 버전 관리 시스템 Game of Trees( got )를 기본 시스템에 통합 해 별도 패키지 설치 없이 사용 할 수 있게 됨 기존 devel/got 포트와 패키지는 제거되며, 통합된..."
     },
     {
-      "title": "Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함",
-      "link": "https://news.hada.io/topic?id=39850",
-      "date": "2026-12-28 12:49",
-      "summary": "Claude 훈련에 참여하는 Michael Graczyk이 경찰과 군인의 총기 소지에 빗대 특정 상황에서는 Claude에 살상 권한을 줘야 한다 는 개인 의견을 X에 올렸다가 삭제함 자율적 살상 권..."
+      "title": "Claude Desktop에서 부정 사용 방지용 기기 검사 코드 제거",
+      "link": "https://news.hada.io/topic?id=39920",
+      "date": "2026-12-29 14:31",
+      "summary": "Anthropic이 Claude Desktop에서 기기 정보 수집 테스트를 전면 중단 하고 관련 코드를 제거한 업데이트를 배포함 2026년 12월 15일부터 27일까지 Claude Desktop을..."
     },
     {
-      "title": "Anthropic이 Claude Desktop에서 이용 권한 재판매를 탐지하는 테스트를 종료함",
-      "link": "https://news.hada.io/topic?id=39849",
-      "date": "2026-12-28 12:46",
-      "summary": "Anthropic이 Claude Desktop 일부 계정 을 대상으로 진행한 악용 탐지 테스트를 종료함 계정을 대량으로 운영하는 계정 팜과 Claude 이용 권한을 되파는 사람을 적발하기 위한 테스..."
+      "title": "OpenAI용 Amazon Bedrock 관리형 에이전트 (preview)",
+      "link": "https://news.hada.io/topic?id=39919",
+      "date": "2026-12-29 14:23",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI(BMA)를 사용하면 OpenAI 모델을 사용하는 상태 저장형 장기 실행 에이전트를 구축하고 실행할 수 있습니다. 추론 및 세..."
     },
     {
-      "title": "Anthropic 직원 “특정 상황에선 Claude가 사람을 죽이는 것도 허용해야”",
-      "link": "https://news.hada.io/topic?id=39848",
-      "date": "2026-12-28 12:43",
-      "summary": "Anthropic 엔지니어가 지금은 삭제된 X 게시물에서 특정 상황에선 Claude가 사람을 죽이는 것도 허용해야 한다 는 개인 의견을 밝힘 Claude 헌법 이 인류의 상당수나 전체를 죽이는 행위..."
+      "title": "Show GN: 콜비 - 통화가 끝나면 예약 내용을 정리해 캘린더에 넣어 주는 안드로이드 비서 앱",
+      "link": "https://news.hada.io/topic?id=39918",
+      "date": "2026-12-29 14:00",
+      "summary": "에이닷 전화를 쓰다가 통화 녹음 결제하라길래 귀찮아서 직접 만들었네요... 통화가 끝나면 통화 녹음을 글로 바꿔 예약 내용을 정리하고 캘린더에 넣어 주는 안드로이드 앱입니다. 이름은 콜 비서 줄여서..."
     },
     {
-      "title": "“이런 발언이 괜찮다고 보시나요? 우려를 넘어 섬뜩합니다”",
-      "link": "https://news.hada.io/topic?id=39847",
-      "date": "2026-12-28 12:40",
-      "summary": "X에서 다른 게시물을 인용하며 이런 발언을 용인할 수 있는지 공개적으로 질문함 해당 발언이 단순히 우려스러운 수준을 넘어 섬뜩하다 고 비판함 두 게시물의 텍스트만으로는 문제 삼은 발언의 구체적인 내..."
+      "title": "FreeInkType - 한글 11,172자를 포함한 28,515자를 1.12MB에 담은 ESP32용 폰트 엔진",
+      "link": "https://news.hada.io/topic?id=39917",
+      "date": "2026-12-29 13:45",
+      "summary": "ESP32 기반 전자책 리더를 위해 개발한 경량 벡터 폰트 엔진 1.12MB의 폰트 데이터로 28,515개 문자를 자유롭게 크기 조절하며 렌더링 가능 동일한 문자를 15가지 크기의 비압축 2비트 비..."
     },
     {
-      "title": "Anthropic이 Claude의 살상 권한을 다룬 HN 글을 숨기려 한다는 주장",
-      "link": "https://news.hada.io/topic?id=39846",
-      "date": "2026-12-28 12:37",
-      "summary": "Hacker News(HN) 이용자가 Anthropic이 Claude의 살상 권한(kill authority) 을 다룬 게시물을 숨기려 한다는 의혹을 제기함 제보에 따르면 관련 게시물 3건 가운데..."
+      "title": "거의 모든 인간이 영구적으로 고용 불가능한 상태가 될 것",
+      "link": "https://news.hada.io/topic?id=39916",
+      "date": "2026-12-29 13:08",
+      "summary": "개요 Anthropic에서 AI 정렬(Alignment), 통제(Control), 안전장치(Safeguards) 연구를 담당해 온 Tao Lin이 Palisade Research와의 인터뷰에서 초지..."
     },
     {
-      "title": "Show GN: infinitegame - 내 상황으로 신청할 수 있는 크레딧·해커톤·지원사업 찾기",
-      "link": "https://news.hada.io/topic?id=39844",
-      "date": "2026-12-28 11:59",
-      "summary": "안녕하세요!! 사업자 없어도 신청할 수 있는 크레딧이 생각보다 많더라고요. (특히 글로벌 회사들. 굉장히 관대합니다..) 저도 처음엔 프로젝트 아이디어 몇 개만 가지고 신청해 봤는데, 실제로 되는..."
+      "title": "Show GN: Social Bench - 실제 사용 후기로 매긴 AI 모델 순위",
+      "link": "https://news.hada.io/topic?id=39915",
+      "date": "2026-12-29 12:58",
+      "summary": "AI 모델을 직접 써 본 사람들의 후기를 모아 점수와 순위로 보여 주는 사이트입니다. AI 모델 여론 조사 느낌으로 봐 주시면 될 것 같아요. 가입 없이 바로 보실 수 있습니다. 새 모델이 나올 때..."
     },
     {
-      "title": "Blackboard가 보안 사고로 전 세계에서 LMS 서비스를 중단함",
-      "link": "https://news.hada.io/topic?id=39843",
-      "date": "2026-12-28 11:42",
-      "summary": "Blackboard가 보안 사고를 조사하기 위해 2026년 12월 26일 전 세계 학습관리시스템(LMS) 서비스를 중단 함 Blackboard는 무단 접근을 확인했으며, 직접 영향을 받은 고객은 일..."
+      "title": "카카오클라우드, 관리자 계정 탈취로 개인정보 유출 - 액세스 키 등 인증정보도 유출 정황",
+      "link": "https://news.hada.io/topic?id=39913",
+      "date": "2026-12-29 11:20",
+      "summary": "카카오엔터프라이즈가 운영하는 카카오클라우드에서 외부 공격에 의한 내부 시스템 무단 접근과 개인정보 유출 이 발생 12월 24일 오후 8시 16분경 비정상적인 외부 접근을 통해 관리자 계정이 탈취된..."
     },
     {
-      "title": "M4 Max용 리눅스, 창 모드 영상 재생 시간은 최적화 전의 최대 2.8배로 추정",
-      "link": "https://news.hada.io/topic?id=39842",
-      "date": "2026-12-28 11:39",
-      "summary": "Aurora 프로젝트가 M4 Max에서 리눅스 7.4의 전력 관리를 개선해 mpv 창 모드 영상 재생 시 소비 전력 을 8.83W에서 3.16W로 낮춤 소비 전력을 기준으로 환산한 영상 재생 시간은..."
+      "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+      "link": "https://news.hada.io/topic?id=39910",
+      "date": "2026-12-29 10:56",
+      "summary": "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으로 변환해 주는 도구입니다. 회원가입이..."
     },
     {
-      "title": "웹사이트에서 봇을 막는 애니메이션 소녀, Anubis",
-      "link": "https://news.hada.io/topic?id=39841",
-      "date": "2026-12-28 11:36",
-      "summary": "Anubis는 사람에게 이미지 퍼즐을 내는 대신 브라우저에 작업 증명(PoW)을 요구 하는 오픈소스 봇 차단 도구 일반 방문자는 몇 초만 기다리면 되지만, 그동안 기기가 퍼즐을 푸느라 전력을 소모함..."
+      "title": "자금 부족으로 Linux man-pages의 유지보수가 중단됐다",
+      "link": "https://news.hada.io/topic?id=39909",
+      "date": "2026-12-29 09:55",
+      "summary": "Linux man-pages 유지보수 담당자가 자금 부족으로 man-pages와 shadow에서 맡은 작업을 무기한 중단 하기로 함 지난 2년간 물가는 올랐지만 후원금 인상은 없었고, 후원사가 5곳..."
     },
     {
-      "title": "서울대 연구팀이 Claude를 떠나는 이유 - 오픈소스를 활용하면서 연구를 제한하는 Anthropic",
-      "link": "https://news.hada.io/topic?id=39840",
-      "date": "2026-12-28 11:10",
-      "summary": "서울대 생명과학부 마틴 슈타이네거(Martin Steinegger) 교수가 연구실에서 Claude 사용을 중단할 계획 이라고 밝힘 Anthropic이 학계에서 공개한 데이터와 오픈소스의 혜택을 누리..."
+      "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
+      "link": "https://news.hada.io/topic?id=39904",
+      "date": "2026-12-29 09:20",
+      "summary": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산..."
     },
     {
-      "title": "Show GN: 주머니 오르골 - 태엽을 감아 듣고 핀을 꽂아 작곡하는 오르골 앱 (iOS·Android)",
-      "link": "https://news.hada.io/topic?id=39838",
-      "date": "2026-12-28 11:05",
-      "summary": "직접 만든 오르골 앱입니다. 화면의 태엽을 돌리면 노래가 나오고, 원통 칸을 눌러 핀을 꽂으면 내 곡을 만들 수 있습니다. 가입 없이 설치하면 바로 써 볼 수 있습니다. 소리는 녹음을 쓰지 않고 앱..."
+      "title": "FLiTo - 사진 한 장에서 한 번의 생성 단계로 3D 물체를 만드는 Apple의 모델",
+      "link": "https://news.hada.io/topic?id=39903",
+      "date": "2026-12-29 09:10",
+      "summary": "기존 LiTo 모델의 25단계 생성 과정을 지식 증류를 통해 한 단계로 압축 해 애플실리콘 Mac에서도 몇 초 만에 3D 물체 생성 가능 이미지에서 물체의 형태와 외관을 표현하는 토큰을 예측하고,..."
     },
     {
-      "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-      "link": "https://news.hada.io/topic?id=39836",
-      "date": "2026-12-28 10:21",
-      "summary": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다. 저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code 세..."
+      "title": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
+      "link": "https://news.hada.io/topic?id=39902",
+      "date": "2026-12-29 09:02",
+      "summary": "1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심 2027년부터 서버 두 대를..."
     },
     {
-      "title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
-      "link": "https://news.hada.io/topic?id=39833",
-      "date": "2026-12-28 09:50",
-      "summary": "AI 에이전트가 요구사항 분석부터 배포까지 맡는 소프트웨어 공장 에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 함 PR이 100배, 1,000배로 늘면 어떻게 리뷰할지 논의하..."
+      "title": "Traccar - 2,000종 넘는 GPS 기기의 위치 데이터를 한 서버와 API로 관리하는 플랫폼",
+      "link": "https://news.hada.io/topic?id=39900",
+      "date": "2026-12-29 09:00",
+      "summary": "제조사마다 다른 200여 개 GPS 통신 프로토콜 을 Java 서버에서 처리해 여러 기종을 섞어 써도 하나의 REST API로 위치 조회 가능 전용 추적기와 함께 스마트폰에 Traccar Clien..."
     },
     {
-      "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-      "link": "https://news.hada.io/topic?id=39832",
-      "date": "2026-12-28 09:40",
-      "summary": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할..."
+      "title": "Show GN: tinykey - 모바일 로컬추론 음성인식 키보드",
+      "link": "https://news.hada.io/topic?id=39899",
+      "date": "2026-12-29 08:48",
+      "summary": "안녕하세요, 이전에 vvrite 라는 음성인식 맥 앱을 만들었었습니다(https://news.hada.io/topic?id=27728). 어제 긱뉴스에서 소개해주신 tinyasr(https://ne..."
     }
   ]
 };
