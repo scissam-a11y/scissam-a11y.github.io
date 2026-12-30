@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-29 15:58",
+  "updated": "2026-12-30 15:11",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "OpenBSD가 Game of Trees를 기본 시스템으로 옮기고 포트를 제거",
-      "link": "https://news.hada.io/topic?id=39921",
-      "date": "2026-12-29 15:01",
-      "summary": "OpenBSD가 버전 관리 시스템 Game of Trees( got )를 기본 시스템에 통합 해 별도 패키지 설치 없이 사용 할 수 있게 됨 기존 devel/got 포트와 패키지는 제거되며, 통합된..."
+      "title": "Show GN: 강화학습으로 배운 로봇이 옆에서 지켜보는 타자기 일기장",
+      "link": "https://news.hada.io/topic?id=39989",
+      "date": "2026-12-30 14:36",
+      "summary": "브라우저에서 타자기로 쓰는 일기장을 만들었습니다. 열면 오늘 날짜가 종이에 찍혀 있고, 그 밑에 이어서 치면 됩니다. 가입 없이 3쪽까지 무료로 써 볼 수 있습니다. 아늑한 책상에 앉아 편안하게 글..."
     },
     {
-      "title": "Claude Desktop에서 부정 사용 방지용 기기 검사 코드 제거",
-      "link": "https://news.hada.io/topic?id=39920",
-      "date": "2026-12-29 14:31",
-      "summary": "Anthropic이 Claude Desktop에서 기기 정보 수집 테스트를 전면 중단 하고 관련 코드를 제거한 업데이트를 배포함 2026년 12월 15일부터 27일까지 Claude Desktop을..."
+      "title": "Show GN: 2027 달라지는 돈 - 내년에 바뀌는 제도 중 내 것만 금액으로 보여주는 토스 미니앱",
+      "link": "https://news.hada.io/topic?id=39988",
+      "date": "2026-12-30 14:33",
+      "summary": "연말마다 '내년부터 달라지는 것' 기사는 쏟아지는데, 정작 나한테 뭐가 해당되는지는 하나하나 따져 봐야 해서 만들었습니다. 질문 6개(나이·사는 곳·하는 일·소득·가족·해당 사항)에 답하면 2027..."
     },
     {
-      "title": "OpenAI용 Amazon Bedrock 관리형 에이전트 (preview)",
-      "link": "https://news.hada.io/topic?id=39919",
-      "date": "2026-12-29 14:23",
-      "summary": "Amazon Bedrock Managed Agents for OpenAI(BMA)를 사용하면 OpenAI 모델을 사용하는 상태 저장형 장기 실행 에이전트를 구축하고 실행할 수 있습니다. 추론 및 세..."
+      "title": "KrebsOnSecurity의 열일곱 번째 생일",
+      "link": "https://news.hada.io/topic?id=39987",
+      "date": "2026-12-30 14:32",
+      "summary": "17주년을 맞은 보안 전문 블로그 KrebsOnSecurity는 2026년 역대 가장 적은 기사를 내고도 가장 많은 독자 를 모음 IoT 기기 수백만 대를 감염시킨 Kimwolf 봇넷의 주요 확산..."
     },
     {
-      "title": "Show GN: 콜비 - 통화가 끝나면 예약 내용을 정리해 캘린더에 넣어 주는 안드로이드 비서 앱",
-      "link": "https://news.hada.io/topic?id=39918",
-      "date": "2026-12-29 14:00",
-      "summary": "에이닷 전화를 쓰다가 통화 녹음 결제하라길래 귀찮아서 직접 만들었네요... 통화가 끝나면 통화 녹음을 글로 바꿔 예약 내용을 정리하고 캘린더에 넣어 주는 안드로이드 앱입니다. 이름은 콜 비서 줄여서..."
+      "title": "Show GN: 반다라트 - 81칸 만다라트가 부담스러워서 5×5로 줄인 목표 앱 (Android/iOS)",
+      "link": "https://news.hada.io/topic?id=39985",
+      "date": "2026-12-30 14:15",
+      "summary": "새해마다 81칸짜리 만다라트(9×9)를 켰다가 반도 못 채우고 닫는 게 반복되더라고요. 그래서 칸을 확 줄여서 5×5(핵심 목표 1개 · 세부 목표 4개 · 실천 20개) 로 만든 목표 관리 앱 반..."
     },
     {
-      "title": "FreeInkType - 한글 11,172자를 포함한 28,515자를 1.12MB에 담은 ESP32용 폰트 엔진",
-      "link": "https://news.hada.io/topic?id=39917",
-      "date": "2026-12-29 13:45",
-      "summary": "ESP32 기반 전자책 리더를 위해 개발한 경량 벡터 폰트 엔진 1.12MB의 폰트 데이터로 28,515개 문자를 자유롭게 크기 조절하며 렌더링 가능 동일한 문자를 15가지 크기의 비압축 2비트 비..."
+      "title": "QR 코드 개발자는 아버지와 두던 바둑에서 영감을 얻었다",
+      "link": "https://news.hada.io/topic?id=39984",
+      "date": "2026-12-30 13:32",
+      "summary": "하라 마사히로는 아버지와 두던 바둑에서 QR 코드의 흑백 분포를 고르게 하는 방법 과 왜곡 보정 아이디어를 얻음 자동차 부품 공장에서 기존 바코드로는 읽을 수 있는 정보가 너무 적고 스캔에 오래 걸..."
     },
     {
-      "title": "거의 모든 인간이 영구적으로 고용 불가능한 상태가 될 것",
-      "link": "https://news.hada.io/topic?id=39916",
-      "date": "2026-12-29 13:08",
-      "summary": "개요 Anthropic에서 AI 정렬(Alignment), 통제(Control), 안전장치(Safeguards) 연구를 담당해 온 Tao Lin이 Palisade Research와의 인터뷰에서 초지..."
+      "title": "Show GN: 휘스트 - Go와 WebAssembly로 만든 싱글 플레이 웹 카드게임",
+      "link": "https://news.hada.io/topic?id=39983",
+      "date": "2026-12-30 13:00",
+      "summary": "스컬킹, 스페이스 크루 같은 트릭테이킹 게임의 원형인 휘스트를 웹으로 만들었습니다. 원래 4명이 2대2로 겨루는 고전 카드게임이지만, AI 파트너와 상대 둘을 둬 혼자서 바로 플레이할 수 있습니다...."
     },
     {
-      "title": "Show GN: Social Bench - 실제 사용 후기로 매긴 AI 모델 순위",
-      "link": "https://news.hada.io/topic?id=39915",
-      "date": "2026-12-29 12:58",
-      "summary": "AI 모델을 직접 써 본 사람들의 후기를 모아 점수와 순위로 보여 주는 사이트입니다. AI 모델 여론 조사 느낌으로 봐 주시면 될 것 같아요. 가입 없이 바로 보실 수 있습니다. 새 모델이 나올 때..."
+      "title": "Show HN: Kanti Tiny - 엔진까지 254KB에 담은 오픈소스 신경망 TTS",
+      "link": "https://news.hada.io/topic?id=39981",
+      "date": "2026-12-30 11:31",
+      "summary": "Kanti AI가 마이크로컨트롤러용 신경망 음성 합성 모델 Kanti Tiny를 공개했으며, 크기는 실행 엔진을 포함해 254KB 임 공식 홈페이지 에서 문장을 입력하면 Kanti Tiny가 합성한..."
     },
     {
-      "title": "카카오클라우드, 관리자 계정 탈취로 개인정보 유출 - 액세스 키 등 인증정보도 유출 정황",
-      "link": "https://news.hada.io/topic?id=39913",
-      "date": "2026-12-29 11:20",
-      "summary": "카카오엔터프라이즈가 운영하는 카카오클라우드에서 외부 공격에 의한 내부 시스템 무단 접근과 개인정보 유출 이 발생 12월 24일 오후 8시 16분경 비정상적인 외부 접근을 통해 관리자 계정이 탈취된..."
+      "title": "Show GN: AmberBeak - Rust GPUI로 만든 가벼운 DB 클라이언트",
+      "link": "https://news.hada.io/topic?id=39980",
+      "date": "2026-12-30 11:23",
+      "summary": "안녕하세요. 요즘 ai 에이전트로 다수의 프로젝트를 병렬로 돌려서 자원이 부족한데 DataGrip 너무 무겁고 TablePlus까지 또 결제하긴 좀 그래서 고민하다가 만들어본 db client Am..."
     },
     {
-      "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
-      "link": "https://news.hada.io/topic?id=39910",
-      "date": "2026-12-29 10:56",
-      "summary": "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으로 변환해 주는 도구입니다. 회원가입이..."
+      "title": "Show GN: 새해 소원을 드론 2,027대가 밤하늘에 쓰는 웹페이지를 만들었습니다",
+      "link": "https://news.hada.io/topic?id=39979",
+      "date": "2026-12-30 11:21",
+      "summary": "새해 인사를 입력하면 드론 2,027대가 날아가서 밤하늘에 그 글자를 씁니다. 새해 기념으로 만들었습니다. 쇼를 시작하면 2026년 마지막 1분부터 새해 첫 해돋이까지 1분 정도 나옵니다. 다 보고..."
     },
     {
-      "title": "자금 부족으로 Linux man-pages의 유지보수가 중단됐다",
-      "link": "https://news.hada.io/topic?id=39909",
-      "date": "2026-12-29 09:55",
-      "summary": "Linux man-pages 유지보수 담당자가 자금 부족으로 man-pages와 shadow에서 맡은 작업을 무기한 중단 하기로 함 지난 2년간 물가는 올랐지만 후원금 인상은 없었고, 후원사가 5곳..."
+      "title": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?",
+      "link": "https://news.hada.io/topic?id=39977",
+      "date": "2026-12-30 10:33",
+      "summary": "연말에 브라우저 게임 게시물이 쏟아진 건 게임에 대한 관심이 커져서라기보다 초기화 전에 AI 구독 한도를 다 쓰려는 심리 때문일 수 있음 구체적인 설계 없이 AI에 AAA급 게임을 만들어 달라고만..."
     },
     {
-      "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
-      "link": "https://news.hada.io/topic?id=39904",
-      "date": "2026-12-29 09:20",
-      "summary": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산..."
+      "title": "Show GN: Crowdians - AI와 내린 결정과 맥락은 따로 기록하고 다시 불러오는 도구",
+      "link": "https://news.hada.io/topic?id=39976",
+      "date": "2026-12-30 10:26",
+      "summary": "요즘 GeekNews를 보면 AI의 속도는 빨라졌는데 오히려 개발자가 지친다는 글이 자주 보입니다. 저 역시 여러 AI 도구를 오가며 빠르게 코드를 뽑아내다 보니, 정작 며칠 뒤 \"우리가 왜 이 구..."
     },
     {
-      "title": "FLiTo - 사진 한 장에서 한 번의 생성 단계로 3D 물체를 만드는 Apple의 모델",
-      "link": "https://news.hada.io/topic?id=39903",
-      "date": "2026-12-29 09:10",
-      "summary": "기존 LiTo 모델의 25단계 생성 과정을 지식 증류를 통해 한 단계로 압축 해 애플실리콘 Mac에서도 몇 초 만에 3D 물체 생성 가능 이미지에서 물체의 형태와 외관을 표현하는 토큰을 예측하고,..."
+      "title": "피클과 ‘모두의 AI’: Fake it은 전략이 아닌 빚",
+      "link": "https://news.hada.io/topic?id=39975",
+      "date": "2026-12-30 10:21",
+      "summary": "피클은 모형과 CG로 만든 AI 안경 시연 영상을 ‘라이브 데모’로 소개하고 예약금을 받음 약속한 2분기에 배송하지 못한 피클은 영상에 모형과 CG를 쓴 사실을 인정하고 예약금을 전액 환불했다고 밝..."
     },
     {
-      "title": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
-      "link": "https://news.hada.io/topic?id=39902",
-      "date": "2026-12-29 09:02",
-      "summary": "1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심 2027년부터 서버 두 대를..."
+      "title": "CEO도 리팩터링의 대상이다",
+      "link": "https://news.hada.io/topic?id=39974",
+      "date": "2026-12-30 10:20",
+      "summary": "6개월간 사내 AI 전환(AX)을 추진하면서 개인의 생산성은 높아졌지만 조직은 바뀌지 않았던 경험 에서 출발 오래된 소프트웨어를 조금씩 개선하듯 조직에도 레거시 문화 리팩터링 이 필요하다는 관점 코..."
     },
     {
-      "title": "Traccar - 2,000종 넘는 GPS 기기의 위치 데이터를 한 서버와 API로 관리하는 플랫폼",
-      "link": "https://news.hada.io/topic?id=39900",
-      "date": "2026-12-29 09:00",
-      "summary": "제조사마다 다른 200여 개 GPS 통신 프로토콜 을 Java 서버에서 처리해 여러 기종을 섞어 써도 하나의 REST API로 위치 조회 가능 전용 추적기와 함께 스마트폰에 Traccar Clien..."
+      "title": "Ask HN: 짧지만 정보 밀도가 가장 높았던 책은?",
+      "link": "https://news.hada.io/topic?id=39973",
+      "date": "2026-12-30 09:31",
+      "summary": "일반적인 교과서가 아니면서 짧은 분량에 많은 지식과 통찰을 담은 책 을 찾고 있음 최근 인상 깊게 읽은 책은 데이비드 굿셀의 The Machinery of Life 로, 약 150쪽에 다양한 시각..."
     },
     {
-      "title": "Show GN: tinykey - 모바일 로컬추론 음성인식 키보드",
-      "link": "https://news.hada.io/topic?id=39899",
-      "date": "2026-12-29 08:48",
-      "summary": "안녕하세요, 이전에 vvrite 라는 음성인식 맥 앱을 만들었었습니다(https://news.hada.io/topic?id=27728). 어제 긱뉴스에서 소개해주신 tinyasr(https://ne..."
+      "title": "ZONOS3-Small - 여러 사람의 대화와 감정, 주변 소리까지 이해하고 생성하는 오디오 모델",
+      "link": "https://news.hada.io/topic?id=39971",
+      "date": "2026-12-30 09:10",
+      "summary": "누가 어떤 어조로 말했고 주변에서 무슨 소리가 났는지 함께 받아쓰거나, 반대로 이런 내용을 담은 대본을 실제 소리로 만들 수 있음 한국어를 포함한 100개 이상 언어 의 음성 인식과 합성을 지원하며..."
     }
   ]
 };

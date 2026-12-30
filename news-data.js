@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-29 15:58",
+  "updated": "2026-12-30 15:11",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 12/30(수) 내수 부진｜주담대 규제｜소득세 개편",
+      "date": "2026-12-30 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261230.mp3",
+      "description": "[깊이 있는 경제뉴스]\n1) 연말 대목에도 카드 매출 급감.. 내수 부진 심화\n2) 李, 부동산·기업 대출금리 지적.. 주담대 더 조이나?\n3) 소득세 과표 조정 추진.. '스텔스 증세' 손본다\n-김치형 경제뉴스 큐레이터\n-라예진 이코노미스트 기자\n\n[친절한 경제]\n-청취자 OOO씨"
+    },
+    {
+      "title": "[플러스] 12/29(화) 죽어가는 일본 소도시 부활한 이유 - 박희윤 본부장 (IPARK 현대산업개발)",
+      "date": "2026-12-29 22:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261229.mp3",
+      "description": "1,2부\n죽어가던 일본 소도시\n어떻게 되살아났나?\n-박희윤 본부장 (IPART 현대산업개발)"
+    },
     {
       "title": "[손경제] 12/29(화) 대만 증시｜폐배터리｜日 LNG선",
       "date": "2026-12-29 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-25 08:30",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261225.mp3",
       "description": "[깊이 있는 경제뉴스]\n1) 미중 무역휴전 6개월 연장.. 韓 반도체 영향은?\n2) 상급종합병원 47곳 지정.. 진료비·보험금 변화는?\n3) 한일 항공 여객 3천만 눈앞.. 엔저에 일본 여행 특수\n-정지서 연합인포맥스 기자\n-조미현 한국경제신문 기자\n-라예진 이코노미스트 기자"
-    },
-    {
-      "title": "[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서",
-      "date": "2026-12-24 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
-      "description": "1,2부\n미중러 밀착에\n달라지는 세계질서\n\n-이문영 교수 (서울대 통일평화연구원)"
-    },
-    {
-      "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
-      "date": "2026-12-24 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 한은, 금리 인상 효과 분석.. 집값 안정 가능할까?\n2) AI 결제 시대 눈앞.. 결제 사고 책임은 누가?\n3) 재판소원 첫 인용.. '녹십자 입찰담합' 대법 판결 취소 결정\n-정지서 연합인포맥스 기자\n-명지예 매일경제신문 기자\n-하수정 경제 전문 기자\n"
     }
   ]
 };
