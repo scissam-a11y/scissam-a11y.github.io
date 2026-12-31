@@ -1,96 +1,96 @@
 window.GEEKNEWS_DATA = {
-  "updated": "2026-12-30 15:11",
+  "updated": "2026-12-31 15:09",
   "link": "https://news.hada.io",
   "posts": [
     {
-      "title": "Show GN: 강화학습으로 배운 로봇이 옆에서 지켜보는 타자기 일기장",
-      "link": "https://news.hada.io/topic?id=39989",
-      "date": "2026-12-30 14:36",
-      "summary": "브라우저에서 타자기로 쓰는 일기장을 만들었습니다. 열면 오늘 날짜가 종이에 찍혀 있고, 그 밑에 이어서 치면 됩니다. 가입 없이 3쪽까지 무료로 써 볼 수 있습니다. 아늑한 책상에 앉아 편안하게 글..."
+      "title": "AI 업계가 약속한 이런 미래를 원한 사람은 없다",
+      "link": "https://news.hada.io/topic?id=40057",
+      "date": "2026-12-31 14:35",
+      "summary": "AI 연구소가 약속하는 최선의 시나리오 가 실현되더라도 대다수는 일이 사라진 세상을 원하지 않음 AI의 도움으로 더 창의적이고 보람 있게 일하는 것과 AI가 창업자보다도 사업을 더 잘해 인간을 대체..."
     },
     {
-      "title": "Show GN: 2027 달라지는 돈 - 내년에 바뀌는 제도 중 내 것만 금액으로 보여주는 토스 미니앱",
-      "link": "https://news.hada.io/topic?id=39988",
-      "date": "2026-12-30 14:33",
-      "summary": "연말마다 '내년부터 달라지는 것' 기사는 쏟아지는데, 정작 나한테 뭐가 해당되는지는 하나하나 따져 봐야 해서 만들었습니다. 질문 6개(나이·사는 곳·하는 일·소득·가족·해당 사항)에 답하면 2027..."
+      "title": "과학 계산을 하며 Julia에 반한 7가지 이유",
+      "link": "https://news.hada.io/topic?id=40056",
+      "date": "2026-12-31 14:02",
+      "summary": "Julia의 매력은 과학 계산에서 수식처럼 읽히는 코드와 빠른 실행 속도 를 함께 누릴 수 있다는 점 내장 패키지 관리자 Pkg 로 프로젝트별 실행 환경을 구성하고, 다른 컴퓨터에서도 스크립트 실행..."
     },
     {
-      "title": "KrebsOnSecurity의 열일곱 번째 생일",
-      "link": "https://news.hada.io/topic?id=39987",
-      "date": "2026-12-30 14:32",
-      "summary": "17주년을 맞은 보안 전문 블로그 KrebsOnSecurity는 2026년 역대 가장 적은 기사를 내고도 가장 많은 독자 를 모음 IoT 기기 수백만 대를 감염시킨 Kimwolf 봇넷의 주요 확산..."
+      "title": "Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다",
+      "link": "https://news.hada.io/topic?id=40054",
+      "date": "2026-12-31 13:30",
+      "summary": "Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다"
     },
     {
-      "title": "Show GN: 반다라트 - 81칸 만다라트가 부담스러워서 5×5로 줄인 목표 앱 (Android/iOS)",
-      "link": "https://news.hada.io/topic?id=39985",
-      "date": "2026-12-30 14:15",
-      "summary": "새해마다 81칸짜리 만다라트(9×9)를 켰다가 반도 못 채우고 닫는 게 반복되더라고요. 그래서 칸을 확 줄여서 5×5(핵심 목표 1개 · 세부 목표 4개 · 실천 20개) 로 만든 목표 관리 앱 반..."
+      "title": "성당과 시장, 29년 만의 두 번째 전쟁",
+      "link": "https://news.hada.io/topic?id=40053",
+      "date": "2026-12-31 12:53",
+      "summary": "『성당과 시장』의 저자이자 오픈소스 이니셔티브(OSI) 공동 설립자인 에릭 레이먼드(ESR)가 앤트로픽에 대한 대응 계획을 발표 앤트로픽은 차기 Claude Opus부터 LLM 사전학습 데이터, 토..."
     },
     {
-      "title": "QR 코드 개발자는 아버지와 두던 바둑에서 영감을 얻었다",
-      "link": "https://news.hada.io/topic?id=39984",
-      "date": "2026-12-30 13:32",
-      "summary": "하라 마사히로는 아버지와 두던 바둑에서 QR 코드의 흑백 분포를 고르게 하는 방법 과 왜곡 보정 아이디어를 얻음 자동차 부품 공장에서 기존 바코드로는 읽을 수 있는 정보가 너무 적고 스캔에 오래 걸..."
+      "title": "2026년, 개발자들은 AI의 시대를 어떻게 받아들이고 있을까?",
+      "link": "https://news.hada.io/article/developers-and-ai-2026",
+      "date": "2026-12-31 12:46",
+      "summary": "올해 2월 긱뉴스에 7살에 프로그래밍을 시작해 50세가 된 지금, 내가 사랑했던 것이 변했어요 라는 글이 올라왔습니다. AI 덕분에 어느 때보다 빨리 소프트웨어를 만들고 있지만, 직접 코드를 짜며..."
     },
     {
-      "title": "Show GN: 휘스트 - Go와 WebAssembly로 만든 싱글 플레이 웹 카드게임",
-      "link": "https://news.hada.io/topic?id=39983",
-      "date": "2026-12-30 13:00",
-      "summary": "스컬킹, 스페이스 크루 같은 트릭테이킹 게임의 원형인 휘스트를 웹으로 만들었습니다. 원래 4명이 2대2로 겨루는 고전 카드게임이지만, AI 파트너와 상대 둘을 둬 혼자서 바로 플레이할 수 있습니다...."
+      "title": "밀과 사과, 당근의 일부 영양소 함량이 60년 전의 절반까지 줄어",
+      "link": "https://news.hada.io/topic?id=40051",
+      "date": "2026-12-31 12:32",
+      "summary": "Deep Science Ventures(DSV)의 연구 보고서 에 따르면 곡물과 당근, 사과, 완두콩 등에서 일부 주요 영양소 함량이 1960년대보다 20~50% 감소 연구진은 수십 년간 수확량을..."
     },
     {
-      "title": "Show HN: Kanti Tiny - 엔진까지 254KB에 담은 오픈소스 신경망 TTS",
-      "link": "https://news.hada.io/topic?id=39981",
-      "date": "2026-12-30 11:31",
-      "summary": "Kanti AI가 마이크로컨트롤러용 신경망 음성 합성 모델 Kanti Tiny를 공개했으며, 크기는 실행 엔진을 포함해 254KB 임 공식 홈페이지 에서 문장을 입력하면 Kanti Tiny가 합성한..."
+      "title": "정부, 2조 파라미터급 프론티어 AI 개발에 4조 6450억 원 출자 추진",
+      "link": "https://news.hada.io/topic?id=40050",
+      "date": "2026-12-31 11:36",
+      "summary": "과학기술정보통신부가 프론티어 AI 사업 추진계획을 의결하고, 2027년 7월 민간 주도의 AI 기업 출범 을 목표로 사업자 선정에 나섬 여러 기업에 GPU와 학습 데이터를 나눠 지원하던 기존 방식에..."
     },
     {
-      "title": "Show GN: AmberBeak - Rust GPUI로 만든 가벼운 DB 클라이언트",
-      "link": "https://news.hada.io/topic?id=39980",
-      "date": "2026-12-30 11:23",
-      "summary": "안녕하세요. 요즘 ai 에이전트로 다수의 프로젝트를 병렬로 돌려서 자원이 부족한데 DataGrip 너무 무겁고 TablePlus까지 또 결제하긴 좀 그래서 고민하다가 만들어본 db client Am..."
+      "title": "거짓말, 새빨간 거짓말, 그리고 TERM=xterm-256color - 터미널 지문 채취",
+      "link": "https://news.hada.io/topic?id=40049",
+      "date": "2026-12-31 11:32",
+      "summary": "Ryan Castellucci의 초기 실험에서 SSH 세션의 약 78% 가 TERM=xterm-256color 를 썼지만, 다른 속성까지 합치면 거의 모든 세션을 구별할 수 있었음 24비트 색상 지..."
     },
     {
-      "title": "Show GN: 새해 소원을 드론 2,027대가 밤하늘에 쓰는 웹페이지를 만들었습니다",
-      "link": "https://news.hada.io/topic?id=39979",
-      "date": "2026-12-30 11:21",
-      "summary": "새해 인사를 입력하면 드론 2,027대가 날아가서 밤하늘에 그 글자를 씁니다. 새해 기념으로 만들었습니다. 쇼를 시작하면 2026년 마지막 1분부터 새해 첫 해돋이까지 1분 정도 나옵니다. 다 보고..."
+      "title": "NIST, 384비트 미만 타원곡선 암호 사용 중단 권고",
+      "link": "https://news.hada.io/topic?id=40047",
+      "date": "2026-12-31 10:32",
+      "summary": "미국 국립표준기술연구소(NIST)가 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호 를 사용 비권장(deprecated)으로 분류하고 지금부터 교체할 것을 권고함 2028년부터 해..."
     },
     {
-      "title": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?",
-      "link": "https://news.hada.io/topic?id=39977",
-      "date": "2026-12-30 10:33",
-      "summary": "연말에 브라우저 게임 게시물이 쏟아진 건 게임에 대한 관심이 커져서라기보다 초기화 전에 AI 구독 한도를 다 쓰려는 심리 때문일 수 있음 구체적인 설계 없이 AI에 AAA급 게임을 만들어 달라고만..."
+      "title": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+      "link": "https://news.hada.io/topic?id=40046",
+      "date": "2026-12-31 10:01",
+      "summary": "양자내성 SSH 키를 아직 만들 수 없다면 P-384를 우선 고려 하고, 사용 중인 도구가 P-384를 지원하지 않으면 RSA-4096을 대안으로 쓸 수 있음 GitHub의 SSH 키 생성 가이드..."
     },
     {
-      "title": "Show GN: Crowdians - AI와 내린 결정과 맥락은 따로 기록하고 다시 불러오는 도구",
-      "link": "https://news.hada.io/topic?id=39976",
-      "date": "2026-12-30 10:26",
-      "summary": "요즘 GeekNews를 보면 AI의 속도는 빨라졌는데 오히려 개발자가 지친다는 글이 자주 보입니다. 저 역시 여러 AI 도구를 오가며 빠르게 코드를 뽑아내다 보니, 정작 며칠 뒤 \"우리가 왜 이 구..."
+      "title": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+      "link": "https://news.hada.io/topic?id=40044",
+      "date": "2026-12-31 09:49",
+      "summary": "제가 쓰려고 만들다가 일이 좀 커졌습니다. 챗봇은 답만 해주고 일은 결국 제가 하길래, 남는 ChatGPT 구독으로 그냥 제 컴퓨터에서 직접 일하게 만들었습니다. 로그인해 둔 제 크롬으로 웹 작업을..."
     },
     {
-      "title": "피클과 ‘모두의 AI’: Fake it은 전략이 아닌 빚",
-      "link": "https://news.hada.io/topic?id=39975",
-      "date": "2026-12-30 10:21",
-      "summary": "피클은 모형과 CG로 만든 AI 안경 시연 영상을 ‘라이브 데모’로 소개하고 예약금을 받음 약속한 2분기에 배송하지 못한 피클은 영상에 모형과 CG를 쓴 사실을 인정하고 예약금을 전액 환불했다고 밝..."
+      "title": "Comfy Tatami - 표면 사진 한 장을 조명에 따라 달라지는 3D 재질로 바꾸는 ComfyUI 모델",
+      "link": "https://news.hada.io/topic?id=40043",
+      "date": "2026-12-31 09:10",
+      "summary": "벽돌이나 나무 바닥을 찍은 사진에서 표면의 색, 요철, 빛을 반사하는 정도 를 추정해 게임이나 3D 장면에 입힐 재질을 만들 수 있음 원본에 찍힌 조명과 그림자를 덜어낸 기본색, 표면 방향, 높이,..."
     },
     {
-      "title": "CEO도 리팩터링의 대상이다",
-      "link": "https://news.hada.io/topic?id=39974",
-      "date": "2026-12-30 10:20",
-      "summary": "6개월간 사내 AI 전환(AX)을 추진하면서 개인의 생산성은 높아졌지만 조직은 바뀌지 않았던 경험 에서 출발 오래된 소프트웨어를 조금씩 개선하듯 조직에도 레거시 문화 리팩터링 이 필요하다는 관점 코..."
+      "title": "GitHub을 떠납니다, 회사 일은 빼고요",
+      "link": "https://news.hada.io/topic?id=40042",
+      "date": "2026-12-31 09:07",
+      "summary": "2027년 1월 1일부터 GitHub은 업무에만 쓰고 개인 작업은 Tangled 로 옮길 예정 수년간 업무에 GitHub을 써 본 경험에 비춰 보면 코드 리뷰와 이슈 관리 등 핵심 기능 은 잘해야..."
     },
     {
-      "title": "Ask HN: 짧지만 정보 밀도가 가장 높았던 책은?",
-      "link": "https://news.hada.io/topic?id=39973",
-      "date": "2026-12-30 09:31",
-      "summary": "일반적인 교과서가 아니면서 짧은 분량에 많은 지식과 통찰을 담은 책 을 찾고 있음 최근 인상 깊게 읽은 책은 데이비드 굿셀의 The Machinery of Life 로, 약 150쪽에 다양한 시각..."
+      "title": "Gleam v1.20.0 - v0 패키지 배포는 차단하고 SemVer 위반은 경고",
+      "link": "https://news.hada.io/topic?id=40041",
+      "date": "2026-12-31 09:04",
+      "summary": "Gleam v1.20.0 부터 gleam publish 로 Hex 패키지 저장소에 v1 이상인 패키지만 배포 할 수 있음 gleam publish 가 공개 API를 이전 버전과 비교해 변경 내용과..."
     },
     {
-      "title": "ZONOS3-Small - 여러 사람의 대화와 감정, 주변 소리까지 이해하고 생성하는 오디오 모델",
-      "link": "https://news.hada.io/topic?id=39971",
-      "date": "2026-12-30 09:10",
-      "summary": "누가 어떤 어조로 말했고 주변에서 무슨 소리가 났는지 함께 받아쓰거나, 반대로 이런 내용을 담은 대본을 실제 소리로 만들 수 있음 한국어를 포함한 100개 이상 언어 의 음성 인식과 합성을 지원하며..."
+      "title": "Motty - SSH, SFTP, 원격 데스크톱을 한 창에 통합한 오픈소스 서버 관리 앱",
+      "link": "https://news.hada.io/topic?id=40040",
+      "date": "2026-12-31 09:00",
+      "summary": "하나의 SSH 연결로 터미널과 SFTP 파일 탐색기를 나란히 열고, 터미널에서 디렉터리를 이동하면 파일 창도 자동으로 이동 Go와 네이티브 GUI 프레임워크 Viva 로 구현해 빠른 실행 및 자원..."
     }
   ]
 };
