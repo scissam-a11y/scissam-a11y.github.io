@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2026-12-31 15:09",
+  "updated": "2027-01-01 15:43",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[손경제] 1/1(금)",
+      "date": "2027-01-01 08:30",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20270101.mp3",
+      "description": " "
+    },
+    {
+      "title": "[플러스] 12/31(목)",
+      "date": "2026-12-31 22:05",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261231(1).mp3",
+      "description": " "
+    },
     {
       "title": "[손경제] 12/31(목) 네이버·두나무 합병 무산｜美 AI 규제｜탈석탄｜친환경 항공유",
       "date": "2026-12-31 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-27 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261227.mp3",
       "description": "1,2부\n대한항공·아시아나 \n통합의 의미\n- 양성진 작가"
-    },
-    {
-      "title": "[플러스] 12/26(토) 미국의 달라진 안보 전략",
-      "date": "2026-12-26 22:05",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261226.mp3",
-      "description": "1,2부\n[역시나 박정호]\n미국의 달라진 안보 전략\n- 박정호 교수 (명지대)"
-    },
-    {
-      "title": "[플러스] 12/25(금) 산타클로스의 경제학",
-      "date": "2026-12-25 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261225.mp3",
-      "description": "1,2부\n산타클로스의 경제학\n- 이종훈 작가"
     }
   ]
 };
