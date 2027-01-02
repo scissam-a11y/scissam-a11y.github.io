@@ -1,7 +1,19 @@
 window.NEWS_DATA = {
-  "updated": "2027-01-01 15:43",
+  "updated": "2027-01-02 14:59",
   "link": "https://miniwebapp.imbc.com/index?service=podcast&program=1000671100000100000",
   "episodes": [
+    {
+      "title": "[플러스] 1/1(금)",
+      "date": "2027-01-01 22:05",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20270101.mp3",
+      "description": " "
+    },
+    {
+      "title": "커피타임 - 최우수상 수상소감 풀버전 공개합니다",
+      "date": "2027-01-01 19:00",
+      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_0102.mp3",
+      "description": "커피타임 - 최우수상 수상소감 풀버전 공개합니다"
+    },
     {
       "title": "[손경제] 1/1(금)",
       "date": "2027-01-01 08:30",
@@ -49,18 +61,6 @@ window.NEWS_DATA = {
       "date": "2026-12-28 22:00",
       "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261228(1).mp3",
       "description": "1부\n[텍코노미]\n일 시켰더니 결혼식 올린 AI들\n-김덕진 소장 (IT 커뮤니케이션 연구소)\n\n2부\n[글로벌리포트]\n아일랜드 통일 논의 | 中 남극 패권 경쟁 | 中 인터넷 검열 완화\n-이혜인 기자"
-    },
-    {
-      "title": "[손경제] 12/28(월) 국민연금 국장 한도 축소｜AI 해킹｜AI 슈링크플레이션",
-      "date": "2026-12-28 08:30",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261228.mp3",
-      "description": "[깊이 있는 경제뉴스]\n1) 국민연금 국내주식 보유 한도 축소.. 증시 영향은?\n2) AI 해킹 급증.. 한국이 유독 취약한 이유는?\n3) 같은 구독료에 토큰 덜 준다 .. AI 슈링크플레이션\n-조미현 한국경제신문 기자\n-김근희 머니투데이 기자\n\n[친절한 경제]\n언제까지 주식을 사야 연말"
-    },
-    {
-      "title": "[플러스] 12/27(일) 대한항공·아시아나 통합의 의미 - 양성진 작가",
-      "date": "2026-12-27 22:00",
-      "audio": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261227.mp3",
-      "description": "1,2부\n대한항공·아시아나 \n통합의 의미\n- 양성진 작가"
     }
   ]
 };
